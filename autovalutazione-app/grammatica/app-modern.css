@@ -242,3 +242,8 @@ header>.statusbar{max-width:1124px;margin:0 auto 12px;border-radius:12px}header>
 .final-check-entry{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px;border:2px solid var(--line);border-radius:20px;background:var(--card);margin:24px 0}.final-check-entry p{font-size:.9rem;margin:4px 0 0;color:var(--muted)}.final-check-entry button{flex-shrink:0}@media(max-width:599px){.final-check-entry{align-items:stretch;flex-direction:column}}
 #nextExercise{min-width:144px;white-space:nowrap;margin-inline-start:auto}
 @media(min-width:900px){#trackChoice .track-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+@media (max-width:340px) {
+  #trackChoice .track-card[data-track] { overflow-wrap:break-word; padding-inline-start:16px; }
+  #trackChoice .track-card[data-track] svg { position:static; width:36px; height:36px; }
+}
