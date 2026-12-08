@@ -512,9 +512,9 @@
     if (missing.length) trainingDeclared = false;
     const declaration = !missing.length ? `<label class="teach-options"><input type="checkbox" id="trainingDeclaration" ${trainingDeclared ? 'checked' : ''}><span>Dichiaro di aver svolto personalmente il percorso complessivo previsto di 4 ore, incluse letture ed esercitazioni. La durata non è misurata automaticamente.</span></label>` : '';
     const certificate = missing.length ? `<div class="teacher-certificate-login"><strong>Completa il percorso di autoformazione</strong><p>Prima dell’attestato: ${missing.join(' · ')}.</p><p>Il report PDF dei risultati parziali resta disponibile. Per le 4 ore il riconoscimento è subordinato alla validazione dell’Istituto.</p></div>` : (authenticated
-      ? `<div class="teacher-certificate-ready"><div><span>Attestazione disponibile</span><strong>Corso di aggiornamento DigComp 3.0 · 4 ore</strong><p>Il PDF riporterà intestazione dell’Istituto, identità del docente, data e partecipazione dichiarata al percorso di 4 ore.</p><p><strong>Hai completato il corso!</strong> Scarica l’attestato e caricalo nel <a href="https://formazione-interna.stradilab.org/" target="_blank" rel="noopener noreferrer">portale Formazione interna</a> tramite <a href="https://docs.google.com/forms/d/e/1FAIpQLScctSPVyIyqqdnyfwjoeN6bdRLV0XRqA3O9c1xs7E-Vy0icTg/viewform" target="_blank" rel="noopener noreferrer">Inserisci le ore di formazione</a>.</p></div><button class="btn teacher-certificate-btn" id="teacherCertificatePdf" type="button">Crea attestato PDF</button></div>`
+      ? `<div class="teacher-certificate-ready"><div><span>Attestazione disponibile</span><strong>Corso di aggiornamento DigComp 3.0 · 4 ore</strong><p>Il PDF riporterà intestazione dell’Istituto, identità del docente, data e partecipazione dichiarata al percorso di 4 ore.</p><p><strong>Hai completato il corso.</strong> Usa il pulsante per scaricare l’attestato in PDF.</p></div><button class="btn teacher-certificate-btn" id="teacherCertificatePdf" type="button">Scarica attestato PDF</button></div>`
       : `<div class="teacher-certificate-login"><strong>Percorso completato.</strong><p>Per creare l’attestazione nominale accedi con l’account istituzionale autorizzato. Gli esterni possono conservare il report PDF; il corso resta aperto.</p></div>`);
-    const result = `${teacherTestResult ? `<div class="teacher-test-result ${teacherTestResult.status}"><strong>Ripasso completato</strong><span>${teacherTestResult.message}</span><small>Le risposte restano salvate in questo browser.</small></div>` : ''}${declaration}${certificate.replace('Crea attestato PDF', 'Crea e archivia attestazione PDF')}`;
+    const result = `${teacherTestResult ? `<div class="teacher-test-result ${teacherTestResult.status}"><strong>Ripasso completato</strong><span>${teacherTestResult.message}</span><small>Le risposte restano salvate in questo browser.</small></div>` : ''}${declaration}${certificate}`;
     document.getElementById('teacherTestContent').innerHTML = `<div class="teacher-test-meta"><span>Domande per ripassare i contenuti, senza voto.</span><b>${teacherTestAnswers.filter(answer => answer !== null).length}/30 risposte</b></div>${teacherQuestions.map((question, index) => `<article class="teacher-question"><div><span>${String(index + 1).padStart(2, '0')}</span><small>${question[3]}</small></div><p>${question[0]}</p>${question[1].map((option, optionIndex) => `<label><input type="radio" name="teacher-test-${index}" value="${optionIndex}" ${teacherTestAnswers[index] === optionIndex ? 'checked' : ''}><span>${option}</span></label>`).join('')}</article>`).join('')}<div class="teacher-test-actions"><button class="btn" id="teacherTestSubmit" type="button">Completa il ripasso</button><button class="btn secondary" id="teacherTestReset" type="button">Ricomincia</button></div>${result}`;
   }
 
@@ -540,24 +540,41 @@
     let status = document.getElementById('certificateArchiveStatus');
     if (!status && card) { status = document.createElement('p'); status.id = 'certificateArchiveStatus'; status.setAttribute('role', 'status'); card.appendChild(status); }
     if (button) button.disabled = true;
-    if (status) status.textContent = 'Creazione e archiviazione dell’attestazione di autoformazione…';
+    let downloadStarted = false;
     try {
+      // Start the download synchronously from the user's click. A slow or
+      // unavailable archive service must not prevent the teacher getting the PDF.
+      const bytes = window.StradilabCertificateArchive.pdfBytes(report);
+      const url = URL.createObjectURL(new Blob([bytes], {type: 'application/pdf'}));
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = 'Attestato-DigComp-3.0-2026-27.pdf';
+      link.hidden = true;
+      document.body.appendChild(link);
+      link.click();
+      downloadStarted = true;
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 60000);
+      if (status) status.textContent = 'Download avviato. Salvataggio della copia nell’archivio…';
       const {module: currentChapter, title: currentTitle, ...course} = courseResults();
       const snapshot = {schoolYear: '2026/27', name: teacherName, course, finalTest: {completed: Boolean(teacherTestResult)},
         method: window.StradivariTeaching?.getResults?.(), declaration: trainingDeclared, completedAt: courseCompletedAt};
-      const archive = await window.StradilabCertificateArchive.archive(snapshot,
-        () => window.StradilabCertificateArchive.pdfBytes(report));
-      if (status) status.textContent = 'Attestazione salvata nell’Archivio generale 2026/27, in Formazione e attestati → Corso DigComp 3.0. Scarica il PDF qui sotto e allegalo al modulo di Formazione interna per registrare le 4 ore.';
+      const archive = await window.StradilabCertificateArchive.archive(snapshot, () => bytes);
+      if (status) status.textContent = 'PDF scaricato e copia salvata nell’Archivio generale 2026/27, in Formazione e attestati → Corso DigComp 3.0.';
       let download = document.getElementById('downloadArchivedCertificate');
-      if (!download && card) { download = document.createElement('button'); download.id = 'downloadArchivedCertificate'; download.className = 'btn'; download.type = 'button'; card.appendChild(download); }
+      if (!download && card) { download = document.createElement('button'); download.id = 'downloadArchivedCertificate'; download.className = 'btn secondary'; download.type = 'button'; card.appendChild(download); }
       if (download) {
-        download.textContent = 'Scarica attestazione archiviata';
+        download.textContent = 'Scarica di nuovo la copia archiviata';
         download.onclick = async () => {
           try { await window.StradilabCertificateArchive.download(archive.key); }
           catch (error) { if (status) status.textContent = error.message; }
         };
       }
-    } catch (error) { if (status) status.textContent = error.message; }
+    } catch (error) {
+      if (status) status.textContent = downloadStarted
+        ? `PDF scaricato. Archiviazione non confermata: ${error.message}`
+        : error.message;
+    }
     finally { if (button) button.disabled = false; report.setAttribute('aria-hidden', 'true'); }
   }
 
