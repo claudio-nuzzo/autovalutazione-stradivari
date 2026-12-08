@@ -113,3 +113,10 @@ footer{padding:25px 0;border-top:1px solid var(--line);background:#efebe4;color:
 .misconception{margin:0 40px 28px;padding:18px 22px;border-left:5px solid var(--orange);border-radius:12px;background:#fbefe4}.misconception p{margin:4px 0 0;color:#5b3a1c}
 @media(max-width:700px){.dc-framework-row,.dc-triangle>div,.class-activity dl{grid-template-columns:1fr}.dc-competences,.class-activity,.misconception{margin-left:22px;margin-right:22px}.class-activity-head{display:block}}
 @media print{.dc-framework:not([open]) .dc-framework-body{display:block}}
+/* Corsi docenti da 10 ore (dic 2026) */
+.corsi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:18px}
+.corso-card{display:flex;flex-direction:column;gap:12px;padding:22px;border:1px solid var(--line);border-top:5px solid var(--red);border-radius:16px;background:#fff}
+.corso-card h3{margin:6px 0 4px;font:400 24px/1.15 Georgia,serif}.corso-card p{margin:0;color:#453f38}
+.corso-card-areas{font-size:13px;color:var(--muted)!important}
+.corso-card-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.corso-status{padding:5px 10px;border-radius:99px;background:var(--paper);color:var(--muted);font-size:12px;font-weight:700}.corso-status.ok{background:#e7f2e8;color:#2f5333}

@@ -1,0 +1,401 @@
+[
+{
+"type": "single",
+"q": "Una docente di italiano vuole usare una piattaforma di IA per correggere i temi della classe ed elaborare direttamente i voti finali da trascrivere nel registro elettronico. Alla luce del D.M. 215/2026 e dell'AI Act, quale affermazione è corretta?",
+"options": [
+"L'uso dell'IA per valutare i risultati di apprendimento rientra tra le applicazioni ad alto rischio e la responsabilità valutativa finale non può essere delegata all'algoritmo.",
+"La procedura è legittima perché la valutazione dei compiti scritti rientra tra le attività a rischio minimo, previa informativa ai genitori.",
+"È consentito delegare la valutazione all'IA solo se la scuola ha raccolto il consenso orale degli studenti a inizio anno.",
+"La valutazione automatica è vietata in assoluto dall'art. 5 dell'AI Act come pratica a rischio inaccettabile, al pari del social scoring."
+],
+"answer": [
+0
+],
+"explain": "AI Act (Allegato III) e D.M. 215/2026 classificano ad alto rischio i sistemi usati per valutare l'apprendimento; le Linee guida MIM lasciano la responsabilità valutativa finale al docente."
+},
+{
+"type": "single",
+"q": "Un dirigente vuole installare nelle aule un software che analizza via webcam le espressioni facciali degli studenti per misurarne l'attenzione durante le spiegazioni. Come va valutata la proposta?",
+"options": [
+"Si può approvare con l'autorizzazione preventiva del Collegio dei docenti e del Consiglio d'istituto.",
+"Va respinta: l'inferenza delle emozioni negli istituti di istruzione è vietata dall'art. 5 dell'AI Act e dal D.M. 215/2026, salvo motivi medici o di sicurezza.",
+"Si può approvare solo se le immagini vengono inviate a un server situato nell'Unione europea.",
+"Si può approvare se i volti vengono anonimizzati prima dell'invio dei dati al fornitore."
+],
+"answer": [
+1
+],
+"explain": "L'art. 5 dell'AI Act e il D.M. 215/2026 vietano i sistemi di inferenza delle emozioni nei luoghi di istruzione, con limitate eccezioni mediche o di sicurezza."
+},
+{
+"type": "single",
+"q": "Il consiglio di classe vuole far usare agli alunni un chatbot di IA generativa per una ricerca guidata in aula. Come devono accedere gli studenti secondo il D.M. 215/2026?",
+"options": [
+"Con le proprie credenziali Google o Microsoft for Education, comprensive di nome, cognome e data di nascita.",
+"Con un unico account anonimo condiviso da tutto l'istituto, senza tracciabilità.",
+"Con utenze pseudonimizzate, i cui dati identificativi sono custoditi in archivi protetti dalla scuola e cancellati a fine anno.",
+"Con qualsiasi indirizzo email personale, senza registrare i dati di accesso."
+],
+"answer": [
+2
+],
+"explain": "Il D.M. 215/2026 prevede per i minori utenze pseudonimizzate, con i dati identificativi custoditi separatamente e distrutti a fine anno scolastico."
+},
+{
+"type": "single",
+"q": "In un incontro di formazione un collega afferma che l'obbligo di alfabetizzazione all'IA previsto dall'art. 4 dell'AI Act decorrerà solo dal 2 agosto 2026. Qual è la precisazione corretta?",
+"options": [
+"L'obbligo per il personale decorre dal 2 agosto 2027, insieme alle regole sui dispositivi medici.",
+"L'alfabetizzazione è una semplice raccomandazione non vincolante delle Linee guida MIM.",
+"L'obbligo riguarda solo i docenti delle discipline STEM e il DSGA.",
+"L'obbligo di garantire al personale un livello sufficiente di alfabetizzazione all'IA si applica già dal 2 febbraio 2025."
+],
+"answer": [
+3
+],
+"explain": "L'art. 4 dell'AI Act impone a fornitori e deployer l'alfabetizzazione all'IA dal 2 febbraio 2025: è già in vigore."
+},
+{
+"type": "single",
+"q": "Un docente di sostegno vorrebbe inserire in un prompt di un chatbot commerciale il PEI di un alunno per ottenere suggerimenti didattici. Qual è la condotta corretta?",
+"options": [
+"Non è consentito: nei sistemi di IA generativa non si caricano documenti con dati personali, sanitari e diagnosi come PEI e PDP.",
+"È consentito sostituendo il nome dell'alunno con un codice inventato sul momento.",
+"È consentito con un'autorizzazione verbale dei genitori raccolta durante il GLO.",
+"È sempre consentito perché i dati inseriti nei prompt sono cifrati secondo la privacy by design."
+],
+"answer": [
+0
+],
+"explain": "L'allegato tecnico al D.M. 215/2026 e il GDPR escludono il caricamento di documenti con dati personali e sensibili di minori, inclusi PEI e PDP; togliere il nome non basta a rendere anonimo un PEI."
+},
+{
+"type": "single",
+"q": "Secondo l'AI Act, quale ruolo assume una scuola che adotta sotto la propria autorità un software di IA commerciale per attività didattiche o amministrative?",
+"options": [
+"Fornitore, perché personalizza gli output per i propri utenti.",
+"Deployer (utilizzatore), cioè il soggetto che usa un sistema di IA sotto la propria autorità.",
+"Importatore, perché i server del software sono spesso fuori dall'UE.",
+"Distributore, perché mette a disposizione degli studenti le licenze."
+],
+"answer": [
+1
+],
+"explain": "Ai sensi dell'art. 3 dell'AI Act, la scuola che impiega un sistema sviluppato da altri nella propria attività è deployer."
+},
+{
+"type": "single",
+"q": "Un docente realizza un video didattico di storia con immagini e voci sintetiche generate dall'IA. Quale obbligo di trasparenza prevede l'AI Act?",
+"options": [
+"Nessuno, perché l'uso resta nella propria aula e ha scopo didattico.",
+"Registrare il video nella banca dati europea prima di mostrarlo.",
+"Rendere riconoscibile che i contenuti audiovisivi sono stati generati o manipolati artificialmente.",
+"Chiedere al fornitore una licenza d'uso commerciale."
+],
+"answer": [
+2
+],
+"explain": "L'AI Act chiede che audio, immagini e video generati o manipolati artificialmente siano riconoscibili come tali."
+},
+{
+"type": "single",
+"q": "Qual è la sanzione massima prevista dall'AI Act per la violazione dei divieti dell'art. 5?",
+"options": [
+"Fino a 10 milioni di euro o il 2% del fatturato annuo mondiale.",
+"Fino a 15 milioni di euro o il 3% del fatturato annuo mondiale.",
+"Fino a 20 milioni di euro o il 4% del fatturato, come nel GDPR.",
+"Fino a 35 milioni di euro o il 7% del fatturato annuo mondiale, se superiore."
+],
+"answer": [
+3
+],
+"explain": "L'art. 99 dell'AI Act fissa a 35 milioni di euro o al 7% del fatturato mondiale il tetto per le pratiche vietate."
+},
+{
+"type": "single",
+"q": "Secondo le fonti del corso, entro quale data le scuole devono aver mappato gli strumenti di IA in uso e adottato il proprio piano o policy per l'IA?",
+"options": [
+"2 agosto 2026.",
+"1° agosto 2024.",
+"2 febbraio 2025.",
+"2 agosto 2027."
+],
+"answer": [
+0
+],
+"explain": "Il 2 agosto 2026 è indicato come termine per l'adeguamento organizzativo delle scuole: mappatura, policy interne e presidio."
+},
+{
+"type": "single",
+"q": "Una scuola acquista una piattaforma che automatizza la selezione degli studenti per un corso a numero chiuso. Come si colloca secondo l'Allegato III dell'AI Act?",
+"options": [
+"Pratica vietata a rischio inaccettabile (art. 5).",
+"Sistema ad alto rischio, con obblighi di conformità e supervisione umana.",
+"Sistema a rischio limitato, con soli obblighi di trasparenza.",
+"Sistema a rischio minimo, utilizzabile senza adempimenti."
+],
+"answer": [
+1
+],
+"explain": "I sistemi che determinano l'ammissione o l'assegnazione degli studenti sono espressamente ad alto rischio (Allegato III)."
+},
+{
+"type": "single",
+"q": "Un docente usa un chatbot autorizzato per semplificare un testo e ricavarne una mappa per un alunno con DSA, senza inserire dati personali. In quale categoria rientra questo uso?",
+"options": [
+"Alto rischio, perché incide sulla fruizione dei contenuti da parte dell'alunno.",
+"Pratica vietata, perché altera in modo subliminale la difficoltà del testo.",
+"Uso ordinario a rischio minimo, consentito come supporto alla progettazione e all'inclusione sotto la supervisione del docente.",
+"Rischio limitato, con obbligo di notifica alla Commissione europea."
+],
+"answer": [
+2
+],
+"explain": "Brainstorming, semplificazione e supporto all'inclusione guidati dal docente rientrano nell'uso ordinario a rischio minimo."
+},
+{
+"type": "single",
+"q": "Quale principio delle Linee guida MIM definisce il ruolo del docente nell'uso dell'IA in classe?",
+"options": [
+"L'automazione completa dell'apprendimento per ridurre il carico amministrativo.",
+"La sostituzione del giudizio del docente nelle prove a risposta chiusa.",
+"La delega alla piattaforma della profilazione iniziale delle competenze.",
+"La centralità della persona e la supervisione umana: il docente resta mediatore e decisore finale."
+],
+"answer": [
+3
+],
+"explain": "Linee guida MIM e D.M. 215/2026 affermano la centralità della persona: l'IA assiste, il docente decide e valuta."
+},
+{
+"type": "single",
+"q": "Quale adempimento prevede il D.M. 215/2026 sulla piattaforma ministeriale Unica quando la scuola avvia soluzioni basate sull'IA?",
+"options": [
+"Registrare le iniziative nell'apposito servizio digitale di monitoraggio.",
+"Inviare al Ministero copia di tutti i prompt utilizzati.",
+"Chiedere il nulla osta preventivo al Garante per la protezione dei dati.",
+"Depositare il codice sorgente degli algoritmi presso il DPO."
+],
+"answer": [
+0
+],
+"explain": "Il D.M. 215/2026 chiede di registrare le soluzioni di IA adottate nel servizio digitale dedicato della piattaforma Unica."
+},
+{
+"type": "single",
+"q": "In Italia, sotto quale età serve il consenso dei genitori per il trattamento dei dati nei servizi online della società dell'informazione?",
+"options": [
+"12 anni.",
+"14 anni.",
+"16 anni, soglia europea non derogabile.",
+"18 anni."
+],
+"answer": [
+1
+],
+"explain": "Il Codice privacy fissa a 14 anni l'età del consenso digitale; sotto serve chi esercita la responsabilità genitoriale. Il GDPR indica 16 anni ma consente agli Stati di abbassare la soglia."
+},
+{
+"type": "multi",
+"q": "Un docente vuole usare un tool commerciale di IA generativa per preparare una simulazione d'esame e personalizzare gli esercizi. Quali cautele deve adottare? (3 risposte corrette)",
+"options": [
+"Non inserire nei prompt dati identificativi, nomi di studenti o informazioni riservate.",
+"Far correggere al software le prove, riservandosi di intervenire solo sui casi contestati.",
+"Verificare correttezza e adeguatezza dei contenuti, controllando errori inventati e pregiudizi.",
+"Usare solo strumenti con server in Europa, che rendono superflui altri controlli.",
+"Mantenere il controllo umano sulle scelte didattiche e sulla struttura della prova."
+],
+"answer": [
+0,
+2,
+4
+],
+"explain": "Minimizzazione dei dati, verifica critica degli output e supervisione umana sono le cautele richieste da Linee guida MIM e D.M. 215/2026."
+},
+{
+"type": "multi",
+"q": "Il dirigente e il team digitale preparano il piano d'istituto per l'IA. Quali elementi fanno parte della conformità richiesta? (2 risposte corrette)",
+"options": [
+"Adottare un unico strumento di IA per tutto l'istituto, così da semplificare le valutazioni.",
+"Mappare tutti gli strumenti di IA in uso, distinguendo quelli didattici da quelli amministrativi.",
+"Esonerare DSGA e personale ATA dall'alfabetizzazione all'IA.",
+"Aggiornare il regolamento d'istituto esplicitando usi vietati, consentiti e soggetti a supervisione.",
+"Rinviare ogni decisione finché il Ministero non pubblica un elenco di strumenti certificati."
+],
+"answer": [
+1,
+3
+],
+"explain": "Servono la mappatura completa degli strumenti e un regolamento che distingua usi vietati, consentiti e supervisionati; l'alfabetizzazione riguarda tutto il personale."
+},
+{
+"type": "multi",
+"q": "Quali pratiche sono vietate dall'art. 5 dell'AI Act? (3 risposte corrette)",
+"options": [
+"Valutare o classificare le persone in base al comportamento sociale (social scoring).",
+"Raccogliere in modo non mirato immagini facciali da internet o da videosorveglianza per creare banche dati di riconoscimento.",
+"Usare un chatbot che si presenta come assistente virtuale senza dichiarare di essere una macchina.",
+"Categorizzare le persone con dati biometrici per dedurne opinioni politiche, religione o orientamento sessuale.",
+"Usare un sistema che riconosce gli studenti all'ingresso tramite badge con foto."
+],
+"answer": [
+0,
+1,
+3
+],
+"explain": "Social scoring, scraping indiscriminato di volti e categorizzazione biometrica su dati sensibili sono tra le pratiche vietate dall'art. 5."
+},
+{
+"type": "multi",
+"q": "Una scuola vuole adottare una piattaforma cloud con IA di un fornitore statunitense. Quali adempimenti vanno garantiti con il DPO? (2 risposte corrette)",
+"options": [
+"Accettare le condizioni d'uso standard del fornitore, che per i servizi educativi valgono come nomina a responsabile.",
+"Verificare le garanzie per il trasferimento dei dati fuori dall'UE e nominare il fornitore responsabile del trattamento (art. 28 GDPR).",
+"Svolgere la valutazione d'impatto sulla protezione dei dati (DPIA) se il trattamento presenta rischi elevati.",
+"Raccogliere il consenso di tutte le famiglie, che sostituisce la valutazione d'impatto.",
+"Limitare l'uso agli studenti maggiorenni, per i quali non servono altri adempimenti."
+],
+"answer": [
+1,
+2
+],
+"explain": "Con fornitori extra-UE servono garanzie sul trasferimento, la nomina ex art. 28 GDPR e, se il rischio è elevato, la DPIA (art. 35 GDPR)."
+},
+{
+"type": "multi",
+"q": "Quali sistemi nel campo dell'istruzione sono ad alto rischio secondo l'Allegato III dell'AI Act? (3 risposte corrette)",
+"options": [
+"Sistemi per determinare l'ammissione o l'assegnazione degli studenti agli istituti.",
+"Sistemi che generano esercizi personalizzati su richiesta del docente.",
+"Chatbot usati dagli studenti per ripassare in autonomia.",
+"Sistemi per valutare i risultati di apprendimento e orientare il percorso formativo.",
+"Sistemi per monitorare comportamenti vietati durante le prove d'esame."
+],
+"answer": [
+0,
+3,
+4
+],
+"explain": "Ammissione, valutazione e orientamento, monitoraggio durante le prove sono gli usi ad alto rischio nell'istruzione."
+},
+{
+"type": "multi",
+"q": "Come deve garantire la scuola la trasparenza verso famiglie e studenti sull'uso dell'IA, secondo il D.M. 215/2026? (2 risposte corrette)",
+"options": [
+"Fornire un'informativa chiara su capacità, limiti e finalità dei sistemi di IA usati.",
+"Pubblicare sul sito l'elenco degli strumenti, senza altre comunicazioni.",
+"Comunicare l'uso dell'IA solo per gli strumenti ad alto rischio, perché per gli altri non è richiesto.",
+"Rinviare l'informativa al momento in cui uno strumento viene usato per valutare.",
+"Attivare canali e momenti di confronto con i rappresentanti di genitori e studenti per chiarimenti e segnalazioni."
+],
+"answer": [
+0,
+4
+],
+"explain": "Il D.M. 215/2026 chiede informative comprensibili e canali di comunicazione e confronto con famiglie e studenti."
+},
+{
+"type": "truefalse",
+"q": "Un docente che usa un chatbot per creare una verifica a risposta chiusa può affidare al software sia la correzione sia la pubblicazione automatica dei voti sul registro, senza revisione umana.",
+"answer": false,
+"explain": "Linee guida MIM e D.M. 215/2026 escludono la delega integrale delle decisioni valutative: revisione e responsabilità finale restano del docente."
+},
+{
+"type": "truefalse",
+"q": "Per il D.M. 215/2026 la pseudonimizzazione delle utenze non equivale all'anonimizzazione: la scuola può risalire all'identità dello studente tramite dati custoditi separatamente.",
+"answer": true,
+"explain": "La pseudonimizzazione è reversibile solo per i soggetti autorizzati; l'anonimizzazione invece è irreversibile."
+},
+{
+"type": "truefalse",
+"q": "Una scuola che usa in classe un software di IA commerciale già presente sul mercato è considerata dall'AI Act «fornitore» del sistema.",
+"answer": false,
+"explain": "La scuola è deployer; diventerebbe fornitore solo se immettesse il sistema col proprio marchio o lo modificasse in modo sostanziale."
+},
+{
+"type": "truefalse",
+"q": "Nell'AI Act, i modelli per finalità generali addestrati con una potenza di calcolo superiore a 10^25 FLOP sono presunti a rischio sistemico e hanno obblighi aggiuntivi.",
+"answer": true,
+"explain": "L'AI Act usa la soglia di 10^25 FLOP per presumere il rischio sistemico dei modelli per finalità generali."
+},
+{
+"type": "truefalse",
+"q": "Se una scuola usa la trascrizione automatica del parlato o la traduzione per un alunno straniero, lo strumento rientra tra le pratiche vietate dall'art. 5 dell'AI Act.",
+"answer": false,
+"explain": "Trascrizione e supporto linguistico sono usi inclusivi a rischio minimo, valorizzati dal D.M. 215/2026."
+},
+{
+"type": "match",
+"q": "Abbina ciascuna norma al suo ambito principale nel rapporto tra scuola e IA.",
+"left": [
+"Regolamento UE 2024/1689 (AI Act)",
+"D.M. 215/2026",
+"Regolamento UE 2016/679 (GDPR)",
+"Legge 132/2025"
+],
+"right": [
+"Quadro europeo basato sui livelli di rischio, con divieto delle pratiche inaccettabili",
+"Indicazioni operative per le scuole: utenze pseudonimizzate, divieti specifici, registrazione delle iniziative",
+"Protezione dei dati personali: minimizzazione, basi giuridiche, responsabili del trattamento",
+"Legge italiana sull'IA, con impostazione antropocentrica e deleghe al Governo"
+],
+"explain": "Ogni norma ha un perimetro: rischi dei sistemi (AI Act), regole scolastiche (D.M. 215/2026), dati personali (GDPR), quadro nazionale (L. 132/2025)."
+},
+{
+"type": "match",
+"q": "Abbina ciascun soggetto alle responsabilità che gli attribuiscono le fonti.",
+"left": [
+"Fornitore",
+"Scuola come deployer",
+"Dirigente scolastico",
+"Docente"
+],
+"right": [
+"Sviluppa il sistema e ne garantisce la conformità prima dell'immissione sul mercato",
+"Usa il sistema sotto la propria autorità secondo le istruzioni e nel rispetto della privacy",
+"Guida la governance, propone la policy e individua i referenti d'istituto",
+"Mantiene l'autonomia didattica, la responsabilità della valutazione e il controllo critico degli output"
+],
+"explain": "La catena delle responsabilità distingue chi produce il sistema, chi lo adotta, chi governa l'istituto e chi lo usa in classe."
+},
+{
+"type": "match",
+"q": "Abbina ciascun livello di rischio dell'AI Act all'esempio corrispondente.",
+"left": [
+"Rischio inaccettabile",
+"Alto rischio",
+"Rischio limitato",
+"Rischio minimo"
+],
+"right": [
+"Rilevazione automatica delle emozioni degli studenti in classe",
+"Sistema per valutare gli apprendimenti o decidere l'ammissione",
+"Chatbot che deve dichiarare all'utente che sta parlando con una macchina",
+"Strumenti per il brainstorming, la correzione ortografica o la semplificazione di testi"
+],
+"explain": "L'AI Act gradua gli obblighi: divieto, conformità rafforzata, trasparenza, nessun obbligo specifico."
+},
+{
+"type": "order",
+"q": "Metti in ordine i passaggi che la scuola segue prima di introdurre un nuovo strumento di IA per la didattica.",
+"steps": [
+"Censire lo strumento, verificandone finalità e categoria di rischio",
+"Coinvolgere il DPO per la conformità al GDPR ed eventualmente la DPIA",
+"Aggiornare policy, regolamento e PTOF e informare le famiglie",
+"Registrare l'iniziativa nel servizio digitale della piattaforma Unica",
+"Formare il personale e avviare l'uso guidato con utenze pseudonimizzate e supervisione"
+],
+"explain": "Prima la mappatura del rischio, poi il DPO, i documenti d'istituto e l'informativa, la registrazione e infine l'avvio con formazione e presidio umano."
+},
+{
+"type": "order",
+"q": "Metti in ordine i passaggi da attivare in caso di malfunzionamento, pregiudizio discriminatorio o violazione di dati causati da un sistema di IA usato in aula.",
+"steps": [
+"Sospendere subito l'uso del sistema interessato",
+"Segnalare l'evento al dirigente e al referente IA d'istituto",
+"Avvisare DPO e fornitore e, in caso di violazione di dati, notificare il Garante entro 72 ore",
+"Registrare l'incidente nella documentazione interna di controllo e riesame"
+],
+"explain": "Prima si interrompe il danno, poi si segnala internamente, si notifica a chi di dovere e si documenta."
+}
+]
