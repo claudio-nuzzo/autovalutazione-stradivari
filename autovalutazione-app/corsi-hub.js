@@ -8,6 +8,7 @@
     const grid = document.getElementById('corsiGrid');
     if (!grid) return;
     grid.innerHTML = C.list.map(course => {
+      if (course.ready === false) return `<article class="corso-card is-soon"><div class="corso-card-top"><span class="app-number">CORSO · ${C.hours} ORE · IN PREPARAZIONE</span><h3>${esc(course.title)}</h3><p>${esc(course.subtitle)}</p></div><p class="corso-card-areas">${esc(course.areas)}</p><div class="corso-card-foot"><span class="corso-status">Disponibile a breve</span></div></article>`;
       const state = C.read(course.slug, email);
       const done = Object.values(state.modules || {}).filter(Boolean).length;
       const passed = Boolean(state.test?.passed);

@@ -6,6 +6,10 @@
   const course = C?.find(slug);
   const $ = id => document.getElementById(id);
   const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[ch]));
+  if (course && course.ready === false) {
+    document.querySelector('.course-main').innerHTML = `<div class="notice"><strong>${course.title}: corso in preparazione.</strong> I contenuti saranno disponibili a breve. Torna a <a href="./#corsi-docenti">Didattica e metodi</a>.</div>`;
+    return;
+  }
   if (!course) {
     document.querySelector('.course-main').innerHTML = '<div class="notice"><strong>Corso non trovato.</strong> Torna a <a href="./#corsi-docenti">Didattica e metodi</a> e scegli un corso.</div>';
     return;
@@ -17,6 +21,7 @@
   let current = null;
   let test = [];
   let attempt = null;
+  let followLock = 0;
 
   document.title = `${course.title} · Corso docenti · Stradivari`;
   $('courseTitle').textContent = course.title;
@@ -49,7 +54,24 @@
     });
     modules = findModules(doc);
     if (!current && modules.length) current = modules[0].id;
+    // I pulsanti «completato» del sito generato aggiornano anche l'avanzamento del portale.
+    doc.addEventListener('click', event => {
+      const button = event.target.closest('button');
+      if (!button || !/complet/i.test(button.textContent || '')) return;
+      const section = button.closest('section[id]');
+      if (section && modules.some(item => item.id === section.id)) { state.modules[section.id] = true; save(); }
+    });
+    // Il modulo corrente segue la lettura.
+    if ('IntersectionObserver' in frame.contentWindow) {
+      const observer = new frame.contentWindow.IntersectionObserver(entries => {
+        const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+        if (visible && visible.target.id !== current && Date.now() > followLock) { current = visible.target.id; render(); }
+      }, {rootMargin: '-20% 0px -60% 0px'});
+      modules.forEach(item => observer.observe(item.node));
+    }
     render();
+    // Alcuni siti completano la struttura dopo il caricamento: si ricontrolla una volta.
+    setTimeout(() => { const again = findModules(doc); if (again.length > modules.length) { modules = again; render(); } }, 1500);
   });
   frame.src = course.content;
 
@@ -70,10 +92,11 @@
     const item = modules.find(entry => entry.id === id);
     if (!item) return;
     current = id;
+    followLock = Date.now() + 1500;
     const doc = frame.contentDocument;
     const trigger = doc.querySelector(`a[href="#${CSS.escape(id)}"], [data-target="${CSS.escape(id)}"], [data-section="${CSS.escape(id)}"], [aria-controls="${CSS.escape(id)}"]`);
     if (trigger) trigger.click();
-    item.node.scrollIntoView({behavior: 'smooth', block: 'start'});
+    item.node.scrollIntoView({behavior: 'auto', block: 'start'});
     render();
   }
 
