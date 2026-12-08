@@ -18,11 +18,12 @@
   }
   function visibility() {
     const teacher = document.body.dataset.profile === 'docente' || localStorage.getItem('stradivari-profile') === 'docente';
-    document.querySelectorAll('.corsi-docenti-tab, .corsi-docenti-label').forEach(node => { node.hidden = !teacher; });
+    document.querySelectorAll('.corsi-docenti-tab, .corsi-docenti-label, .course-base-note').forEach(node => { node.hidden = !teacher; });
     if (!teacher && document.getElementById('tab-corsi-docenti')?.classList.contains('active')) document.querySelector('[data-tab="studio"]')?.click();
   }
   document.addEventListener('profilechange', () => { visibility(); render(); });
   document.addEventListener('stradivari-login', render);
+  document.addEventListener('stradivari-drive-restored', render);
   window.addEventListener('pageshow', render);
   visibility(); render();
 })();

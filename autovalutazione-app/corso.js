@@ -46,7 +46,7 @@
     const doc = frame.contentDocument;
     if (!doc) return;
     const link = doc.createElement('link');
-    link.rel = 'stylesheet'; link.href = new URL('corsi/corso-contenuti.css?v=1', location.href).href;
+    link.rel = 'stylesheet'; link.href = new URL('corsi/corso-contenuti.css?v=2', location.href).href;
     doc.head.appendChild(link);
     // L'attestato è gestito solo dal portale: si nascondono i pulsanti equivalenti del sito generato.
     doc.querySelectorAll('button, a').forEach(node => {

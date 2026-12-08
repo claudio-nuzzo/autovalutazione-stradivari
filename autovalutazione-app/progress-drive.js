@@ -27,14 +27,21 @@
   const activeEmail = () => String(window.StradivariUser?.email || '').trim().toLowerCase();
   const keys = email => ({ study:`stradivari-study-v1:${email}`, teaching:`stradivari-teaching-v1:${email}`,
     digStudent:`stradivari-digcomp-progress:v2:${email}:alunno`, digTeacher:`stradivari-digcomp-progress:v2:${email}:docente`,
-    assessmentStudent:`stradivari-assessment-v1:${email}:alunno`, assessmentTeacher:`stradivari-assessment-v1:${email}:docente` });
+    assessmentStudent:`stradivari-assessment-v1:${email}:alunno`, assessmentTeacher:`stradivari-assessment-v1:${email}:docente`,
+    courseDigcomp:`stradilab-corso:v1:${email}:digcomp`, courseIa:`stradilab-corso:v1:${email}:ia-scuola`, coursePratiche:`stradilab-corso:v1:${email}:pratiche` });
+  // Chiavi aggiunte dopo la prima versione: possono mancare nei salvataggi Drive precedenti.
+  const COURSE_PARTS = ['courseDigcomp','courseIa','coursePratiche'];
+  const normalize = data => data && typeof data === 'object' ? {...data, ...Object.fromEntries(COURSE_PARTS.filter(part => !(part in data)).map(part => [part, null]))} : data;
   const pointerKey = email => `stradivari-drive-head:v1:${email}`;
   const suppressLegacyKey = email => `stradivari-digcomp-v1-suppressed:${email}`;
   const snapshot = email => Object.fromEntries(Object.entries(keys(email)).map(([part, key]) => [part,
     localStorage.getItem(key) ?? (part === 'digStudent' && !localStorage.getItem(suppressLegacyKey(email)) ? localStorage.getItem(`stradivari-digcomp-progress:v1:${email}`) : null)]));
   const nonempty = data => data && Object.values(data).some(value => value !== null);
-  const validate = data => data && typeof data === 'object' && Object.keys(data).length === 6 &&
-    ['study','teaching','digStudent','digTeacher','assessmentStudent','assessmentTeacher'].every(key => data[key] === null || (typeof data[key] === 'string' && data[key].length <= 500000));
+  const CORE_PARTS = ['study','teaching','digStudent','digTeacher','assessmentStudent','assessmentTeacher'];
+  const validate = data => data && typeof data === 'object' &&
+    Object.keys(data).every(key => CORE_PARTS.includes(key) || COURSE_PARTS.includes(key)) &&
+    CORE_PARTS.every(key => key in data) &&
+    Object.values(data).every(value => value === null || (typeof value === 'string' && value.length <= 500000));
   function assertSession() {
     if (authBlocked || !accessToken || Date.now() >= expiresAt || !signedIn || activeEmail() !== signedIn || !window.StradilabAuth?.idToken()) {
       accessToken = ''; throw Error('Collega di nuovo Drive con lo stesso account scolastico.');
@@ -129,7 +136,7 @@
   async function read(id) {
     const data = await requestJson(`https://www.googleapis.com/drive/v3/files/${encodeURIComponent(id)}?alt=media`);
     if (data?.version !== 1 || !validate(data.progress)) throw Error('Il salvataggio Drive non è valido.');
-    return data.progress;
+    return normalize(data.progress);
   }
   async function write(progress, parents) {
     if (!validate(progress) || parents.length > 2) throw Error('Impossibile salvare automaticamente queste revisioni.');
@@ -143,6 +150,7 @@
   function restore(data, email = signedIn) {
     if (storageFailures.size) throw Error('Prima salva le modifiche rimaste in memoria: il dispositivo non è riuscito a conservarle.');
     if (!validate(data)) throw Error('Salvataggio non valido.');
+    data = normalize(data);
     if (!email || activeEmail() !== email || !window.StradilabAuth?.idToken()) throw Error('Accedi di nuovo con lo stesso account.');
     const existing = snapshot(email);
     // Preserve existing local work before replacing any keys; fail closed on quota errors.
@@ -274,7 +282,7 @@
           if (activeEmail() !== email) throw Error('Account cambiato; accedi di nuovo.');
           const saved = JSON.parse(localStorage.getItem(key) || 'null');
           let target;
-          if (validate(saved)) target = saved;
+          if (validate(saved)) target = normalize(saved);
           else if (saved && Object.keys(keys(email)).includes(saved.part) && typeof saved.value === 'string') {
             target = snapshot(email); target[saved.part] = saved.value;
           } else throw Error('Questa copia locale non è valida.');
