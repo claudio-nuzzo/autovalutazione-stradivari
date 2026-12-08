@@ -1,0 +1,2383 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="artifact-type" content="narrative">
+<meta name="design-style" content="briefing">
+<title>Intelligenza artificiale a scuola: che cosa si può fare e che cosa è vietato — IIS «A. Stradivari» Cremona</title>
+<style>
+:root {
+  color-scheme: light;
+
+  /* Surfaces: warm archival paper */
+  --background: #f6f4ef;
+  --surface-container-low: #ffffff;
+  --surface-container: #ede9df;
+  --surface-container-high: #e2dcd0;
+
+  /* Ink (WCAG AAA >= 7:1 on #f6f4ef and #ffffff) */
+  --on-surface: #16130f;
+  --on-surface-variant: #443e36;
+
+  /* Rules and borders */
+  --outline: #16130f;
+  --outline-variant: #cec7b8;
+
+  /* Brand & Semantic Accents */
+  --primary: #9b2335;              /* Bordeaux Stradivari: 7.1:1 on #f6f4ef */
+  --on-primary: #ffffff;
+  --primary-container: #d8a12e;    /* Oro liuteria: fill with #16130f text (7.5:1) */
+  --on-primary-container: #16130f;
+  --secondary: #294c70;            /* Blu istituzionale: 8.1:1 on #f6f4ef */
+  --on-secondary: #ffffff;
+  --tertiary: #6e4c07;             /* Ocra scura text-safe AAA on light (7.4:1) */
+  --error: #9b2335;
+  --on-error: #ffffff;
+  --positive: #195934;             /* Verde scuro AAA (7.9:1 on #f6f4ef) */
+  --on-positive: #ffffff;
+  --positive-bg: #e7f3ec;
+  --warning: #7a4b00;              /* Ambra scura AAA (7.2:1 on #f6f4ef) */
+  --warning-bg: #fbf2de;
+  --danger-bg: #faeaec;
+  --info-bg: #eaf0f6;
+
+  /* Data series */
+  --data-1: #294c70;
+  --data-2: #d8a12e;
+  --data-3: #195934;
+  --data-4: #9b2335;
+  --data-context: #cfc8b8;
+
+  /* Focus ring */
+  --focus: #294c70;
+
+  /* Typography */
+  --font-headline: Georgia, 'Times New Roman', Times, serif;
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-label: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Type scale */
+  --display-size: clamp(2rem, 1.35rem + 2.8vw, 3.25rem);
+  --headline-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.15rem);
+  --subhead-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
+  --body-size: clamp(1rem, 0.96rem + 0.18vw, 1.09375rem);
+  --label-size: 0.8125rem;
+
+  /* Spacing scale */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+
+  /* Radii */
+  --rounded: 0.5rem;
+  --rounded-lg: 0.875rem;
+  --rounded-pill: 9999px;
+
+  /* Effects */
+  --section-rule: 2px solid var(--outline);
+  --card-border: 1px solid var(--outline-variant);
+  --shadow-soft: 0 2px 10px rgba(22, 19, 15, 0.06);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+}
+
+/* Base reset */
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+  overflow-x: clip;
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: 1.62;
+  scroll-behavior: smooth;
+}
+header { position: static !important; }
+
+a {
+  color: var(--secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+a:hover { color: var(--primary); }
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--secondary);
+  color: var(--on-secondary);
+  padding: var(--space-sm) var(--space-md);
+  z-index: 2000;
+  font-weight: 700;
+  border-radius: var(--rounded);
+}
+.skip-link:focus { left: var(--space-md); top: var(--space-md); }
+
+/* Fixed top navigation & progress bar */
+.top-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: var(--surface-container-low);
+  border-bottom: var(--section-rule);
+  box-shadow: var(--shadow-soft);
+}
+.top-nav-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: var(--space-sm) var(--space-lg);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+.brand-group {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+.brand-pill {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--rounded);
+}
+.brand-title {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--on-surface);
+}
+.progress-cluster {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+.progress-meta {
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--on-surface);
+}
+.progress-track {
+  width: 160px;
+  height: 10px;
+  background: var(--surface-container-high);
+  border-radius: var(--rounded-pill);
+  overflow: hidden;
+  border: 1px solid var(--outline-variant);
+}
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--primary);
+  transition: width var(--dur-short) var(--ease-out);
+}
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+/* Main layout with clickable index sidebar + main reading column */
+.app-shell {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 5.25rem var(--space-lg) var(--space-2xl);
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: var(--space-xl);
+  align-items: start;
+}
+.app-shell * { min-width: 0; }
+
+.toc-sidebar {
+  position: sticky;
+  top: 5rem;
+  background: var(--surface-container-low);
+  border: var(--card-border);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-md);
+  max-height: calc(100vh - 6rem);
+  overflow-y: auto;
+}
+.toc-heading {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--secondary);
+  margin: 0 0 var(--space-sm);
+  padding-bottom: var(--space-xs);
+  border-bottom: var(--section-rule);
+}
+.toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.toc-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+  padding: 0.45rem 0.6rem;
+  border-radius: var(--rounded);
+  text-decoration: none;
+  color: var(--on-surface);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.3;
+  transition: background-color var(--dur-micro) var(--ease-out);
+}
+.toc-link:hover {
+  background: var(--surface-container);
+  color: var(--primary);
+}
+.toc-link.active {
+  background: var(--info-bg);
+  color: var(--secondary);
+  font-weight: 700;
+}
+.toc-status {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  padding: 0.1rem 0.4rem;
+  border-radius: var(--rounded);
+  background: var(--surface-container);
+  color: var(--on-surface-variant);
+  flex-shrink: 0;
+}
+.toc-status.done {
+  background: var(--positive-bg);
+  color: var(--positive);
+  font-weight: 700;
+}
+
+.main-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+/* Hero Banner */
+.hero-header {
+  background: var(--surface-container-low);
+  border: var(--card-border);
+  border-top: 6px solid var(--primary);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-soft);
+}
+.dossier-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+  border-bottom: var(--section-rule);
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+.dossier-pill {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--rounded);
+}
+.dossier-meta {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  color: var(--on-surface-variant);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+h1, h2, h3, h4 {
+  font-family: var(--font-headline);
+  color: var(--on-surface);
+  line-height: 1.18;
+  margin-top: 0;
+}
+.hero-title {
+  font-size: var(--display-size);
+  margin-bottom: var(--space-sm);
+  letter-spacing: -0.015em;
+}
+.standfirst {
+  font-size: var(--subhead-size);
+  font-weight: 600;
+  color: var(--secondary);
+  margin: 0 0 var(--space-lg);
+  max-width: 72ch;
+}
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: var(--space-md);
+}
+.kpi-card {
+  background: var(--surface-container);
+  border: var(--card-border);
+  border-radius: var(--rounded);
+  padding: var(--space-md);
+}
+.kpi-num {
+  font-family: var(--font-headline);
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+}
+.kpi-label {
+  font-size: 0.875rem;
+  color: var(--on-surface-variant);
+  font-weight: 600;
+}
+
+/* Course Module Section */
+.module-section {
+  background: var(--surface-container-low);
+  border: var(--card-border);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-soft);
+  scroll-margin-top: 5.5rem;
+}
+.module-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-md);
+  border-bottom: var(--section-rule);
+  padding-bottom: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+.module-title {
+  font-size: var(--headline-size);
+  margin-bottom: var(--space-xs);
+}
+.module-deck {
+  color: var(--secondary);
+  font-weight: 600;
+  margin: 0;
+  max-width: 68ch;
+}
+.duration-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  background: var(--info-bg);
+  color: var(--secondary);
+  border: 1px solid var(--secondary);
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 700;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--rounded);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  border-radius: var(--rounded);
+  border: 2px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+}
+.btn-primary {
+  background: var(--secondary);
+  color: var(--on-secondary);
+}
+.btn-primary:hover { background: var(--primary); }
+.btn-outline {
+  background: var(--surface-container-low);
+  color: var(--secondary);
+  border-color: var(--secondary);
+}
+.btn-outline:hover { background: var(--info-bg); }
+.btn-complete {
+  background: var(--surface-container);
+  color: var(--on-surface);
+  border-color: var(--outline);
+}
+.btn-complete:hover { background: var(--primary-container); color: var(--on-primary-container); }
+.btn-complete.completed {
+  background: var(--positive);
+  color: var(--on-positive);
+  border-color: var(--positive);
+}
+.btn-sm {
+  min-height: 38px;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+/* Law vs Methodology Distinction Callouts */
+.distinction-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+  gap: var(--space-md);
+  margin: var(--space-lg) 0;
+}
+.callout {
+  border-radius: var(--rounded);
+  padding: var(--space-md) var(--space-lg);
+  border: var(--card-border);
+  border-left-width: 6px;
+}
+.callout-law {
+  background: var(--danger-bg);
+  border-left-color: var(--primary);
+}
+.callout-method {
+  background: var(--info-bg);
+  border-left-color: var(--secondary);
+}
+.callout-ok {
+  background: var(--positive-bg);
+  border-left-color: var(--positive);
+}
+.callout-warn {
+  background: var(--warning-bg);
+  border-left-color: var(--warning);
+}
+.callout-tag {
+  display: inline-block;
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-xs);
+}
+.callout-law .callout-tag { color: var(--primary); }
+.callout-method .callout-tag { color: var(--secondary); }
+.callout-ok .callout-tag { color: var(--positive); }
+.callout-warn .callout-tag { color: var(--warning); }
+
+/* Prose & structured grids */
+.prose { max-width: 72ch; }
+.prose p { margin: 0 0 var(--space-md); }
+.prose ul, .prose ol { margin: 0 0 var(--space-md); padding-left: 1.35rem; }
+.prose li { margin-bottom: 0.4rem; }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+  gap: var(--space-md);
+  margin: var(--space-lg) 0;
+}
+.info-card {
+  background: var(--background);
+  border: var(--card-border);
+  border-radius: var(--rounded);
+  padding: var(--space-md);
+}
+.info-card h3, .info-card h4 {
+  font-size: 1.125rem;
+  margin-bottom: var(--space-xs);
+  color: var(--secondary);
+}
+.badge {
+  display: inline-block;
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--rounded);
+  text-transform: uppercase;
+}
+.badge-gold { background: var(--primary-container); color: var(--on-primary-container); }
+.badge-blue { background: var(--info-bg); color: var(--secondary); border: 1px solid var(--secondary); }
+.badge-red { background: var(--danger-bg); color: var(--primary); border: 1px solid var(--primary); }
+.badge-green { background: var(--positive-bg); color: var(--positive); border: 1px solid var(--positive); }
+.badge-amber { background: var(--warning-bg); color: var(--warning); border: 1px solid var(--warning); }
+
+/* Tables */
+.table-wrap {
+  overflow-x: auto;
+  margin: var(--space-lg) 0;
+  border: var(--card-border);
+  border-radius: var(--rounded);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface-container-low);
+  font-size: 0.9375rem;
+}
+th, td {
+  padding: 0.75rem 0.9rem;
+  text-align: left;
+  border-bottom: 1px solid var(--outline-variant);
+  vertical-align: top;
+}
+th {
+  background: var(--surface-container);
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 2px solid var(--outline);
+}
+
+/* Filter bars & controls */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+  padding: var(--space-md);
+  background: var(--surface-container);
+  border-radius: var(--rounded);
+}
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  min-width: 180px;
+}
+.field-group label {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 700;
+  color: var(--on-surface);
+}
+.field-group input, .field-group select {
+  min-height: 44px;
+  padding: 0.45rem 0.75rem;
+  border-radius: var(--rounded);
+  border: 2px solid var(--outline-variant);
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+}
+.field-group input:focus, .field-group select:focus {
+  border-color: var(--secondary);
+}
+
+/* Guided Cases */
+.cases-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: var(--space-md);
+}
+.case-card {
+  background: var(--background);
+  border: var(--card-border);
+  border-radius: var(--rounded);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+.case-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-xs);
+  flex-wrap: wrap;
+}
+.case-answer {
+  margin-top: var(--space-xs);
+  padding-top: var(--space-sm);
+  border-top: 1px dashed var(--outline-variant);
+}
+
+/* Templates & Checklists */
+.doc-box {
+  background: var(--background);
+  border: var(--card-border);
+  border-radius: var(--rounded);
+  padding: var(--space-lg);
+  margin: var(--space-md) 0;
+}
+.doc-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+.checklist-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  padding: 0.65rem;
+  border-bottom: 1px solid var(--outline-variant);
+}
+.checklist-item input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  margin-top: 2px;
+  accent-color: var(--secondary);
+  flex-shrink: 0;
+}
+
+/* Lesson Activity Cards */
+.activity-card {
+  background: var(--background);
+  border: var(--card-border);
+  border-left: 5px solid var(--secondary);
+  border-radius: var(--rounded);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-md);
+}
+
+/* Flashcards & Quiz */
+.flashcard-stage {
+  background: var(--surface-container);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+.flashcard-box {
+  background: var(--surface-container-low);
+  border: 2px solid var(--secondary);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-xl);
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.flashcard-side-label {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 700;
+  color: var(--primary);
+  text-transform: uppercase;
+}
+.flashcard-text {
+  font-family: var(--font-headline);
+  font-size: 1.35rem;
+  margin: var(--space-md) 0;
+}
+.quiz-block {
+  background: var(--background);
+  border: var(--card-border);
+  border-radius: var(--rounded);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+.quiz-q {
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--outline-variant);
+}
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-top: var(--space-sm);
+}
+.quiz-opt-btn {
+  text-align: left;
+  padding: 0.65rem 0.9rem;
+  min-height: 44px;
+  border-radius: var(--rounded);
+  border: 2px solid var(--outline-variant);
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+.quiz-opt-btn:hover { border-color: var(--secondary); background: var(--info-bg); }
+.quiz-opt-btn.correct { border-color: var(--positive); background: var(--positive-bg); font-weight: 700; }
+.quiz-opt-btn.wrong { border-color: var(--primary); background: var(--danger-bg); }
+.quiz-feedback {
+  margin-top: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--rounded);
+  font-size: 0.92rem;
+}
+
+/* Infographics */
+.infographic-card {
+  background: var(--surface-container-low);
+  border: var(--card-border);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+.svg-responsive {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Podcast Player */
+.podcast-controls {
+  background: var(--surface-container);
+  border: var(--card-border);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-lg);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  align-items: flex-end;
+}
+.script-line {
+  padding: var(--space-md);
+  border-radius: var(--rounded);
+  border-left: 4px solid var(--outline-variant);
+  margin-bottom: var(--space-sm);
+  background: var(--background);
+}
+.script-line.speaking {
+  border-left-color: var(--primary);
+  background: var(--warning-bg);
+}
+.speaker-tag {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  font-weight: 700;
+  color: var(--secondary);
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+/* Glossary */
+.glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+  gap: var(--space-md);
+}
+.glossary-card {
+  background: var(--background);
+  border: var(--card-border);
+  border-radius: var(--rounded);
+  padding: var(--space-md);
+}
+.glossary-term {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 1.08rem;
+  color: var(--primary);
+  margin-bottom: 0.3rem;
+}
+
+/* Inline status toast */
+.status-banner {
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  color: var(--positive);
+  font-weight: 700;
+}
+
+/* Mobile & Responsive */
+@media (max-width: 960px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+    padding-top: 6.5rem;
+  }
+  .toc-sidebar {
+    position: static;
+    max-height: none;
+  }
+}
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 7.5rem var(--space-sm) var(--space-xl);
+    gap: var(--space-lg);
+  }
+  .module-section, .hero-header {
+    padding: var(--space-md);
+  }
+  .progress-track { width: 110px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Print CSS */
+@media print {
+  .top-nav, .toc-sidebar, .no-print, .podcast-controls { display: none !important; }
+  .app-shell { display: block; padding: 0; max-width: 100%; }
+  .module-section, .hero-header {
+    box-shadow: none;
+    border: 1px solid var(--outline-variant);
+    break-inside: avoid-page;
+    margin-bottom: 1.5rem;
+  }
+  body { background: var(--surface-container-low); color: var(--on-surface); font-size: 11pt; }
+}
+</style>
+</head>
+<body>
+<a href="#contenuto-principale" class="skip-link">Vai al contenuto principale</a>
+
+<nav class="top-nav" aria-label="Barra di avanzamento e controlli del corso">
+  <div class="top-nav-inner">
+    <div class="brand-group">
+      <span class="brand-pill">IIS «A. Stradivari» · Cremona</span>
+      <span class="brand-title">Corso IA a Scuola (10 ore)</span>
+    </div>
+    <div class="progress-cluster">
+      <span class="progress-meta" id="progress-label" aria-live="polite">0 / 9 moduli completati · 0h 00m / 9h</span>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0" id="progress-bar-wrap">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <div class="nav-actions no-print">
+        <button type="button" class="btn btn-outline btn-sm" onclick="window.print()">Stampa / PDF</button>
+        <button type="button" class="btn btn-outline btn-sm" id="reset-progress-btn" onclick="handleResetProgress(this)">Azzera stato</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="app-shell">
+  <aside class="toc-sidebar no-print" aria-label="Indice dei moduli del corso">
+    <h2 class="toc-heading">Indice del Corso (13 Sezioni)</h2>
+    <ul class="toc-list" id="toc-list">
+      <li><a class="toc-link active" href="#sec-1"><span>1. Introduzione e Mappa (10h)</span><span class="toc-status" id="toc-st-1">M1</span></a></li>
+      <li><a class="toc-link" href="#sec-2"><span>2. AI Act (Reg. UE 2024/1689)</span><span class="toc-status" id="toc-st-2">1h 15m</span></a></li>
+      <li><a class="toc-link" href="#sec-3"><span>3. D.M. 215/2026 e Linee MIM</span><span class="toc-status" id="toc-st-3">1h 00m</span></a></li>
+      <li><a class="toc-link" href="#sec-4"><span>4. GDPR applicato all'IA</span><span class="toc-status" id="toc-st-4">1h 15m</span></a></li>
+      <li><a class="toc-link" href="#sec-5"><span>5. Che cosa SI PUÒ fare</span><span class="toc-status" id="toc-st-5">1h 15m</span></a></li>
+      <li><a class="toc-link" href="#sec-6"><span>6. Che cosa È VIETATO / Rischioso</span><span class="toc-status" id="toc-st-6">1h 00m</span></a></li>
+      <li><a class="toc-link" href="#sec-7"><span>7. Diritto d'autore e Trasparenza</span><span class="toc-status" id="toc-st-7">45m</span></a></li>
+      <li><a class="toc-link" href="#sec-8"><span>8. Decisioni guidate (22 casi)</span><span class="toc-status" id="toc-st-8">1h 00m</span></a></li>
+      <li><a class="toc-link" href="#sec-9"><span>9. Strumenti e 10 Schede Classe</span><span class="toc-status" id="toc-st-9">1h 00m</span></a></li>
+      <li><a class="toc-link" href="#sec-10"><span>10. Flashcard (54) e Quiz (45)</span><span class="toc-status" id="toc-st-10">45m</span></a></li>
+      <li><a class="toc-link" href="#sec-11"><span>11. Infografiche di sintesi</span><span class="toc-status">Visual</span></a></li>
+      <li><a class="toc-link" href="#sec-12"><span>12. Podcast didattico (15 min)</span><span class="toc-status">Audio</span></a></li>
+      <li><a class="toc-link" href="#sec-13"><span>13. Glossario (52) e Fonti</span><span class="toc-status">Ref</span></a></li>
+    </ul>
+    <p id="save-status-msg" class="status-banner" style="margin-top:0.75rem;" aria-live="polite"></p>
+  </aside>
+
+  <main class="main-column" id="contenuto-principale">
+    <!-- HERO -->
+    <header class="hero-header">
+      <div class="dossier-bar">
+        <span class="dossier-pill">Materiale Ufficiale di Autoformazione Docenti</span>
+        <span class="dossier-meta">IIS «A. Stradivari» Cremona · 9 Moduli Formativi (9h) + 1 Ora Finale di Verifica = 10 Ore</span>
+      </div>
+      <h1 class="hero-title">Intelligenza artificiale a scuola: che cosa si può fare e che cosa è vietato</h1>
+      <p class="standfirst">Guida operativa e normativa per docenti, personale ATA, DPO e dirigenza degli indirizzi Moda, Arredo, Liceo Artistico, Liceo Musicale e Liuteria, fondata su Regolamento (UE) 2024/1689 (AI Act), GDPR (Reg. UE 2016/679), Legge 132/2025, D.M. 166/2025, Linee guida MIM e D.M. 215/2026.</p>
+      <div class="kpi-strip">
+        <div class="kpi-card"><div class="kpi-num">10 Ore</div><div class="kpi-label">9 moduli (9h) + 1h verifica finale</div></div>
+        <div class="kpi-card"><div class="kpi-num">5 Indirizzi</div><div class="kpi-label">Moda, Arredo, Artistico, Musicale, Liuteria</div></div>
+        <div class="kpi-card"><div class="kpi-num">22 Casi</div><div class="kpi-label">Decisioni guidate «Posso farlo?»</div></div>
+        <div class="kpi-card"><div class="kpi-num">10 Schede</div><div class="kpi-label">Attività conformi con rubrica 4 livelli</div></div>
+      </div>
+    </header>
+
+    <!-- SEZIONE 1 -->
+    <section class="module-section" id="sec-1" aria-labelledby="h-sec-1">
+      <div class="module-header">
+        <div>
+          <span class="dossier-meta">Modulo 1 · Quadro Metodologico</span>
+          <h2 class="module-title" id="h-sec-1">1. Introduzione e mappa del corso</h2>
+          <p class="module-deck">Dall'uso spontaneo al governo consapevole dell'IA: perché la scuola non può delegare la responsabilità educativa e giuridica.</p>
+        </div>
+        <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+          <span class="duration-badge">Durata indicativa: 30m (inclusa in 1h finale)</span>
+          <button type="button" class="btn btn-complete btn-sm" data-mod="m1" onclick="toggleModule('m1')">Segna come completato</button>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Questo percorso di autoformazione di <strong>10 ore complessive</strong> (articolato in <strong>9 moduli formativi per 9 ore</strong> di studio guidato più <strong>1 ora finale</strong> dedicata all'autoverifica integrata con quiz, analisi di casi e compilazione degli strumenti operativi) nasce per rispondere all'obbligo di alfabetizzazione in materia di intelligenza artificiale (<em>AI literacy</em>) sancito dall'<strong>art. 4 del Regolamento (UE) 2024/1689 (AI Act)</strong>, già applicabile dal <strong>2 febbraio 2025</strong>, e rafforzato dall'<strong>art. 6, comma 2 del D.M. 215 del 6 novembre 2026</strong>.</p>
+        <p>L'IIS «A. Stradivari» di Cremona presenta una fisionomia didattica unica nel panorama nazionale: nei laboratori di <strong>Moda</strong>, <strong>Arredo e Design</strong>, <strong>Liceo Artistico</strong>, <strong>Liceo Musicale</strong> e <strong>Scuola Internazionale di Liuteria</strong> l'intelligenza artificiale non è solo un tema di scrittura testuale, ma tocca strumenti generativi di immagini, modelli 3D, partiture audio, analisi acustiche, ricerca storico-stilistica e documentazione tecnica. Proprio in contesti laboratoriali e creativi diventa urgente distinguere la sperimentazione didattica lecita dalle pratiche vietate o ad alto rischio.</p>
+      </div>
+      <div class="distinction-grid">
+        <div class="callout callout-law">
+          <span class="callout-tag">Obbligo di legge vincolante</span>
+          <p><strong>Norme direttamente prescrittive:</strong> divieto assoluto delle pratiche ex art. 5 AI Act (es. inferenza delle emozioni a scuola); obbligo di alfabetizzazione del personale (art. 4 AI Act e art. 6 c. 2 D.M. 215/2026); rispetto del GDPR (pseudonimizzazione delle utenze studentesche ex art. 6 c. 10 D.M. 215/2026, divieto di immettere dati personali/PEI/PDP nei prompt, informativa e consenso per minori di 14 anni); obblighi per i sistemi ad alto rischio (art. 6 e All. III AI Act; art. 5 D.M. 215/2026); registrazione delle iniziative sulla Piattaforma Unica (art. 7 D.M. 215/2026).</p>
+        </div>
+        <div class="callout callout-method">
+          <span class="callout-tag">Raccomandazione metodologica e buona pratica</span>
+          <p><strong>Scelte organizzative e pedagogiche consigliate:</strong> adottare una progettazione didattica «human-in-the-loop» partendo sempre dal bisogno educativo e mai dal solo strumento; preferire l'uso mediato dal docente (proiezione o condivisione controllata di output) con i minori; integrare nei compiti la dichiarazione di trasparenza e la valutazione autentica del processo creativo rispetto al solo prodotto finito; aggiornare il PTOF e il Regolamento d'Istituto in sinergia tra Collegio Docenti, Consiglio d'Istituto, Animatore Digitale/Referente IA e DPO.</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modulo / Sezione</th><th>Contenuto chiave</th><th>Durata</th></tr></thead>
+          <tbody>
+            <tr><td>M1 · Introduzione e mappa</td><td>Quadro metodologico, specificità IIS Stradivari, legge vs prassi</td><td>30m (con verifica 1h)</td></tr>
+            <tr><td>M2 · AI Act (Reg. UE 2024/1689)</td><td>Piramide del rischio, art. 5, All. III istruzione, art. 4, fornitori/deployer, scadenze</td><td>1h 15m</td></tr>
+            <tr><td>M3 · D.M. 215/2026, L. 132/2025, MIM</td><td>5 principi inderogabili, Piattaforma Unica, D.M. 219/2025, governance</td><td>1h 00m</td></tr>
+            <tr><td>M4 · GDPR e IA a scuola</td><td>Minori (14 anni), DPIA art. 35, art. 28, extra-SEE, pseudonimizzazione vs anonimato</td><td>1h 15m</td></tr>
+            <tr><td>M5 · Che cosa SI PUÒ fare</td><td>Didattica, inclusione, amministrazione e casi per i 5 indirizzi Stradivari</td><td>1h 15m</td></tr>
+            <tr><td>M6 · Che cosa È VIETATO / rischioso</td><td>Divieti art. 5, limiti dei rilevatori (AI detector), valutazione automatizzata, zone grigie</td><td>1h 00m</td></tr>
+            <tr><td>M7 · Diritto d'autore e trasparenza</td><td>Attribuzione, marcatura art. 50, policy d'istituto e Regolamento scolastico</td><td>45m</td></tr>
+            <tr><td>M8 · Decisioni guidate</td><td>22 casi concreti «Posso farlo?» con esito motivato e norma puntuale</td><td>1h 00m</td></tr>
+            <tr><td>M9 · Strumenti operativi &amp; 10 Schede</td><td>Checklist, modelli informativa/policy/dichiarazione e 10 attività d'indirizzo</td><td>1h 00m</td></tr>
+            <tr><td>M10–M13 · Verifica finale, Visual, Audio, Ref</td><td>54 Flashcard, 45 Quiz, 4 Infografiche SVG, Podcast 15m, 52 lemmi Glossario</td><td>1h 00m (ora finale)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SEZIONE 2 -->
+    <section class="module-section" id="sec-2" aria-labelledby="h-sec-2">
+      <div class="module-header">
+        <div>
+          <span class="dossier-meta">Modulo 2 · Quadro Europeo</span>
+          <h2 class="module-title" id="h-sec-2">2. Il Regolamento europeo sull'IA (AI Act — Reg. UE 2024/1689)</h2>
+          <p class="module-deck">Approccio basato sul rischio, pratiche vietate, istruzione come settore ad alto rischio, obbligo di alfabetizzazione e ruolo della scuola come deployer.</p>
+        </div>
+        <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+          <span class="duration-badge">Durata indicativa: 1h 15m</span>
+          <button type="button" class="btn btn-complete btn-sm" data-mod="m2" onclick="toggleModule('m2')">Segna come completato</button>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Approvato il 13 giugno 2024, pubblicato in Gazzetta Ufficiale UE nel luglio 2024 ed entrato in vigore il <strong>1° agosto 2024</strong>, il <strong>Regolamento (UE) 2024/1689 (AI Act)</strong> è la prima normativa organica al mondo sull'intelligenza artificiale. Essendo un regolamento europeo, è direttamente applicabile nei 27 Stati membri e prevale sulle norme nazionali contrastanti (come ribadito dall'art. 1 della Legge italiana 132/2025). L'<strong>art. 3, n. 1</strong> definisce sistema di IA un sistema automatizzato progettato per funzionare con livelli di autonomia variabili, che può presentare adattabilità dopo la diffusione e che, per obiettivi espliciti o impliciti, deduce dall'input ricevuto come generare output (previsioni, contenuti, raccomandazioni o decisioni) in grado di influenzare ambienti fisici o virtuali.</p>
+        <p>L'architettura giuridica dell'AI Act poggia su un <strong>approccio proporzionale basato sul rischio</strong> (combinazione tra probabilità che un danno si verifichi e gravità del danno stesso per salute, sicurezza e diritti fondamentali), articolato in quattro fasce più la disciplina specifica dei modelli per finalità generali (<strong>GPAI</strong>, artt. 51–55):</p>
+      </div>
+      <div class="card-grid">
+        <div class="info-card">
+          <span class="badge badge-red">Fascia 1 · Art. 5</span>
+          <h4>Rischio inaccettabile (Pratiche vietate)</h4>
+          <p>Otto pratiche proibite senza eccezioni dal <strong>2 febbraio 2025</strong>: manipolazione subliminale o ingannevole; sfruttamento di vulnerabilità (età, disabilità, condizione socioeconomica); <em>social scoring</em>; polizia predittiva basata su profilazione individuale; creazione di database facciali tramite scraping indiscriminato; <strong>riconoscimento/inferenza delle emozioni nei luoghi di lavoro e nelle istituzioni educative</strong> (salvo motivi medici o di sicurezza); categorizzazione biometrica per dedurre dati sensibili; identificazione biometrica remota in tempo reale in spazi pubblici (salvo strette eccezioni giudiziarie/antiterrorismo).</p>
+        </div>
+        <div class="info-card">
+          <span class="badge badge-amber">Fascia 2 · Art. 6 e All. III</span>
+          <h4>Alto rischio (Ammesso con obblighi rigorosi)</h4>
+          <p>Nell'<strong>Allegato III, punto 3 (Istruzione e formazione professionale)</strong> rientrano quattro fattispecie critiche: <strong>1)</strong> sistemi per determinare l'accesso, l'ammissione o l'assegnazione a istituti educativi; <strong>2)</strong> sistemi destinati a <strong>valutare i risultati dell'apprendimento</strong>, incluso quando orientano il percorso formativo; <strong>3)</strong> sistemi che valutano il livello di istruzione adeguato per una persona; <strong>4)</strong> sistemi per <strong>monitorare e rilevare comportamenti vietati durante prove ed esami (proctoring)</strong>. Richiedono gestione continua dei rischi, governance dei dati esenti da bias, log automatici, documentazione tecnica, trasparenza, sorveglianza umana (<em>human-in-the-loop</em> / <em>on-the-loop</em> / <em>in-command</em>) e valutazione d'impatto sui diritti fondamentali (FRIA) per gli enti pubblici.</p>
+        </div>
+        <div class="info-card">
+          <span class="badge badge-blue">Fascia 3 · Art. 50</span>
+          <h4>Rischio limitato (Obblighi di trasparenza)</h4>
+          <p>Sistemi interattivi (chatbot, assistenti vocali) e generatori di contenuti sintetici (audio, immagini, video, testo, deepfake). L'utente deve essere informato chiaramente che sta interagendo con una macchina e non con un essere umano; i contenuti generati o manipolati artificialmente devono essere marcati in formato leggibile meccanicamente e riconoscibili come artificiali.</p>
+        </div>
+        <div class="info-card">
+          <span class="badge badge-green">Fascia 4 · Residuale</span>
+          <h4>Rischio minimo o nullo</h4>
+          <p>Filtri antispam, correttori ortografici tradizionali, strumenti di brainstorming, semplificazione testi, creazione bozze di lezioni da parte del docente senza trattamento di dati personali o valutazioni automatizzate degli alunni. Non hanno vincoli specifici AI Act, ma restano soggetti a GDPR, diritto d'autore e policy interne.</p>
+        </div>
+      </div>
+      <div class="prose">
+        <h3>Fornitore (Provider) vs Utilizzatore (Deployer) e Art. 4 (Alfabetizzazione)</h3>
+        <p>L'<strong>art. 2 e l'art. 3, n. 4</strong> qualificano le istituzioni scolastiche come <strong>deployer</strong> (utilizzatori professionali sotto la propria autorità). Il <strong>fornitore</strong> (es. OpenAI, Google, Microsoft o una software house scolastica) risponde della conformità strutturale del sistema (marcatura CE, documentazione tecnica conservata 10 anni, log di funzionamento almeno 6 mesi, rispetto copyright e test sistemici per i GPAI oltre la soglia di 10<sup>25</sup> FLOP ex art. 51). La <strong>scuola deployer</strong> deve invece: seguire le istruzioni d'uso, garantire la qualità e pertinenza dei dati immessi, assicurare la supervisione umana competente, informare studenti, lavoratori e famiglie, sospendere il sistema in caso di rischi gravi, segnalare incidenti al fornitore e alle autorità, e — attenzione — <strong>non modificare sostanzialmente un sistema o la sua finalità</strong> trasformando un tool generico in strumento ad alto rischio, altrimenti assume gli obblighi legali del fornitore.</p>
+        <p>L'<strong>art. 4 AI Act</strong> impone a fornitori e deployer di adottare misure per garantire un livello sufficiente di <strong>alfabetizzazione in materia di IA (AI literacy)</strong> del personale e di chi utilizza i sistemi per loro conto, tenendo conto di conoscenze tecniche, esperienza, istruzione e contesto d'uso.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Scadenza AI Act</th><th>Obblighi applicabili</th><th>Sanzioni massime (Art. 99)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1° agosto 2024</strong></td><td>Entrata in vigore formale del Regolamento (UE) 2024/1689</td><td>—</td></tr>
+            <tr><td><strong>2 febbraio 2025</strong></td><td>Divieto delle pratiche inaccettabili (Art. 5) e obbligo di alfabetizzazione AI literacy (Art. 4)</td><td>Fino a 35M € o 7% fatturato globale (Art. 5)</td></tr>
+            <tr><td><strong>2 agosto 2025</strong></td><td>Obblighi di trasparenza, copyright e rischio sistemico per i modelli GPAI (Artt. 51–55)</td><td>Fino a 15M € o 3% fatturato globale</td></tr>
+            <tr><td><strong>2 agosto 2026</strong></td><td>Piena applicabilità per i sistemi ad alto rischio (All. III, inclusa Istruzione) e obblighi trasparenza Art. 50</td><td>Fino a 15M € o 3% (alto rischio) · 7,5M € o 1% (trasparenza)</td></tr>
+            <tr><td><strong>2 agosto 2027</strong></td><td>Applicazione per sistemi IA integrati in prodotti già regolamentati (All. I: macchinari, dispositivi medici, ecc.)</td><td>Regime sanzionatorio pieno</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout callout-law">
+        <span class="callout-tag">Nota sulle sanzioni per la scuola pubblica</span>
+        <p>Sebbene le scuole statali non abbiano un «fatturato commerciale», restano pienamente esposte a <strong>sanzioni e ammonimenti del Garante Privacy</strong> (anche tramite verifiche ispettive della Guardia di Finanza disposte dalla delibera n. 797 del 30/12/2025), a <strong>responsabilità amministrative e disciplinari</strong> in capo a Dirigente Scolastico e personale, a <strong>danno reputazionale</strong> e a possibili <strong>azioni civili risarcitorie</strong> promosse dalle famiglie in caso di trattamento illecito di dati di minori.</p>
+      </div>
+    </section>
+
+    <!-- SEZIONE 3 -->
+    <section class="module-section" id="sec-3" aria-labelledby="h-sec-3">
+      <div class="module-header">
+        <div>
+          <span class="dossier-meta">Modulo 3 · Quadro Nazionale e Governance</span>
+          <h2 class="module-title" id="h-sec-3">3. D.M. 215/2026, Legge 132/2025 e Linee guida MIM</h2>
+          <p class="module-deck">Dai principi costituzionali ed europei alle regole operative nazionali: Piattaforma Unica, scadenze, finanziamenti e catena delle responsabilità d'istituto.</p>
+        </div>
+        <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+          <span class="duration-badge">Durata indicativa: 1h 00m</span>
+          <button type="button" class="btn btn-complete btn-sm" data-mod="m3" onclick="toggleModule('m3')">Segna come completato</button>
+        </div>
+      </div>
+      <div class="prose">
+        <p>L'ordinamento italiano ha costruito un sistema multilivello coerente con l'AI Act e con la Convenzione quadro del Consiglio d'Europa (5 settembre 2024), gli Orientamenti etici della Commissione Europea per gli educatori e la Strategia Nazionale IA 2024–2026:</p>
+        <ul>
+          <li><strong>D.M. 166 del 9 agosto 2025 e Linee guida MIM (pubblicate il 29 agosto 2025, v. 1.0):</strong> introducono organicamente l'IA nella governance scolastica, istituiscono il servizio digitale sull'IA nella Piattaforma Unica e rendono vincolanti cinque principi fondati sugli artt. 2, 3 e 9 della Costituzione e sull'art. 14 della Carta dei diritti fondamentali UE.</li>
+          <li><strong>Legge 132 del 23 settembre 2025 (in vigore dal 10 ottobre 2025):</strong> recepisce i principi dell'AI Act in una dimensione <em>antropocentrica</em> (art. 1), affida vigilanza e sandbox ad <strong>AGID</strong> e <strong>ACN</strong> (in raccordo con il Garante Privacy), promuove alfabetizzazione per studenti e adulti, potenziamento STEM, valorizzazione delle arti e percorsi per studenti ad alto potenziale cognitivo, delegando il Governo a emanare entro 12 mesi (autunno 2026) i decreti legislativi attuativi.</li>
+          <li><strong>D.M. 219/2025:</strong> destina <strong>100 milioni di euro</strong> di fondi PNRR alla formazione del personale scolastico sull'IA (contributi fino a 50.000 € per istituto senza cofinanziamento).</li>
+          <li><strong>D.M. 215 del 6 novembre 2026:</strong> attua il D.M. 166/2025 dettando le prime indicazioni operative dettagliate per le scuole: supporto senza sostituzione (art. 3), inclusione e personalizzazione (art. 4), divieto di inferenza emozioni e gestione delle 4 categorie ad alto rischio (art. 5), formazione, trasparenza, confronto con famiglie/studenti e <strong>pseudonimizzazione delle utenze</strong> con allegato tecnico (art. 6), monitoraggio obbligatorio sulla <strong>Piattaforma Unica</strong> (art. 7).</li>
+        </ul>
+      </div>
+      <div class="card-grid">
+        <div class="info-card">
+          <h4>I 5 Principi inderogabili (Linee guida MIM)</h4>
+          <ol style="padding-left:1.2rem;margin:0;">
+            <li><strong>Centralità della persona:</strong> l'IA è strumento di supporto; i decisori restano umani (<em>human-in-the-loop</em>) e il docente conserva la responsabilità pedagogica.</li>
+            <li><strong>Equità e non discriminazione:</strong> prevenzione dei bias algoritmici, accessibilità per BES/DSA, divieto di profilazioni discriminatorie (art. 3 Cost.).</li>
+            <li><strong>Innovazione responsabile:</strong> adozione graduale, valutazione preventiva dei rischi, formazione obbligatoria.</li>
+            <li><strong>Sostenibilità:</strong> compatibilità economica col bilancio scolastico, attenzione all'impatto energetico/ambientale e integrazione nei processi esistenti.</li>
+            <li><strong>Tutela dei diritti e sicurezza:</strong> piena conformità a GDPR, Codice Privacy, AI Act e diritto di partecipazione.</li>
+          </ol>
+        </div>
+        <div class="info-card">
+          <h4>Ruoli e responsabilità all'IIS Stradivari</h4>
+          <ul style="padding-left:1.2rem;margin:0;">
+            <li><strong>Dirigente Scolastico:</strong> responsabilità primaria di governance; nomina il Referente IA; adotta policy/regolamenti; garantisce la formazione (art. 6 c. 2 D.M. 215/2026); registra i progetti sulla Piattaforma Unica (art. 7).</li>
+            <li><strong>Collegio dei Docenti:</strong> delibera gli indirizzi didattici e integra nel PTOF l'uso educativo dell'IA, i criteri di trasparenza e le forme di valutazione autentica.</li>
+            <li><strong>Consiglio di Istituto:</strong> approva il Regolamento/Policy d'Istituto sull'IA, i criteri generali e le garanzie verso famiglie e studenti.</li>
+            <li><strong>DPO (Responsabile Protezione Dati):</strong> obbligatoriamente coinvolto per DPIA (art. 35 GDPR), valutazione dei fornitori extra-SEE (artt. 44–50), aggiornamento Registro dei trattamenti e informative.</li>
+            <li><strong>Singoli Docenti e ATA/DSGA:</strong> i docenti operano da mediatori critici (verificano output e bias, tutelano i dati); DSGA e segreteria verificano clausole art. 28 GDPR nei bandi/contratti e custodiscono log e archivi.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEZIONE 4 -->
+    <section class="module-section" id="sec-4" aria-labelledby="h-sec-4">
+      <div class="module-header">
+        <div>
+          <span class="dossier-meta">Modulo 4 · Privacy e Protezione Dati</span>
+          <h2 class="module-title" id="h-sec-4">4. Protezione dei dati personali (GDPR applicato all'IA)</h2>
+          <p class="module-deck">Tutela dei minori, consenso a 14 anni, DPIA, dati assolutamente vietati nei prompt e differenza cruciale tra pseudonimizzazione e anonimato.</p>
+        </div>
+        <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+          <span class="duration-badge">Durata indicativa: 1h 15m</span>
+          <button type="button" class="btn btn-complete btn-sm" data-mod="m4" onclick="toggleModule('m4')">Segna come completato</button>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Come chiarisce l'<strong>art. 6 del D.M. 215/2026</strong>, l'AI Act non sostituisce il <strong>GDPR (Regolamento UE 2016/679)</strong> né il Codice Privacy (D.Lgs. 196/2003), ma si integra con essi. Ogni volta che un sistema di IA tratta dati personali (inclusi nomi, email scolastiche, voci, volti, elaborati riconducibili a uno studente o perfino <strong>nickname</strong> re-identificabili dalle piattaforme), scattano precisi obblighi di legge:</p>
+        <ul>
+          <li><strong>Basi giuridiche e tutela dei minori (art. 8 GDPR e art. 2-quinquies D.Lgs. 196/2003):</strong> in Italia la soglia per il consenso digitale autonomo ai servizi della società dell'informazione è fissata a <strong>14 anni</strong> (mentre lo standard UE è 16). Sotto i 14 anni è necessario il consenso espresso, informato e verificabile dei genitori/esercenti la responsabilità genitoriale qualora il trattamento si basi sul consenso; per le attività istituzionali ordinarie della scuola occorre comunque un'idonea base giuridica di interesse pubblico/compito istituzionale prevista da norma di legge o regolamento, evitando di imporre agli studenti account commerciali personali non contrattualizzati.</li>
+          <li><strong>Nomina a Responsabile del trattamento (art. 28 GDPR) e trasferimenti extra-SEE (artt. 44–50 GDPR e art. 6 D.M. 215/2026):</strong> i fornitori di piattaforme IA utilizzate dalla scuola devono essere vincolati da contratto/DPA ex art. 28. I dati personali non possono essere trasferiti fuori dallo Spazio Economico Europeo salvo i casi strettamente necessari e con garanzie adeguate conformi al GDPR.</li>
+          <li><strong>Privacy by design / by default (art. 25), sicurezza (art. 32) e DPIA (art. 35):</strong> prima di introdurre strumenti IA ad alto rischio o che trattano su larga scala dati di minori o dati particolari (art. 9 GDPR), è obbligatorio svolgere una <strong>Valutazione d'Impatto (DPIA)</strong> con il DPO e aggiornare il Registro dei trattamenti.</li>
+        </ul>
+      </div>
+      <div class="distinction-grid">
+        <div class="callout callout-law">
+          <span class="callout-tag">Obbligo D.M. 215/2026 · Art. 6 c. 10–11 e Allegato Tecnico</span>
+          <p><strong>Utenze pseudonimizzate e dati vietati nei prompt:</strong> gli studenti devono accedere ai sistemi di IA (in particolare generativa) tramite <strong>utenze pseudonimizzate</strong>, tali da impedire al fornitore o a terzi non autorizzati di risalire direttamente all'identità dello studente. La tabella di associazione tra pseudonimo e persona fisica è consultabile <strong>solo dal Dirigente Scolastico e dai docenti interessati</strong>, custodita in archivi protetti/cifrati con credenziali riservate e <strong>cancellata irreversibilmente al termine di ciascun anno scolastico</strong>. È tassativamente vietato caricare nei prompt documenti contenenti dati personali, <strong>PEI, PDP, diagnosi, certificazioni sanitarie o verifiche identificabili</strong> (la pseudonimizzazione dell'account NON autorizza mai l'immissione di dati personali nel testo del prompt).</p>
+        </div>
+        <div class="callout callout-warn">
+          <span class="callout-tag">Attenzione giuridica · Pseudonimizzazione ≠ Anonimizzazione</span>
+          <p>L'<strong>anonimizzazione</strong> rende impossibile in modo irreversibile l'identificazione dell'interessato; la <strong>pseudonimizzazione</strong> (o l'uso di un semplice nickname o di un elaborato con indizi familiari specifici) mantiene il dato nell'ambito dei <em>dati personali</em> ai sensi del GDPR perché è re-identificabile tramite chiave interna o incrocio analitico. Inoltre, attenzione alla cosiddetta <strong>Shadow AI</strong>: usare un chatbot gratuito dal telefono personale incollando testi di temi autobiografici o situazioni familiari degli alunni espone la scuola e il singolo docente a violazione diretta del GDPR.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEZIONE 5 -->
+    <section class="module-section" id="sec-5" aria-labelledby="h-sec-5">
+      <div class="module-header">
+        <div>
+          <span class="dossier-meta">Modulo 5 · Usi Leciti e Buone Pratiche</span>
+          <h2 class="module-title" id="h-sec-5">5. Che cosa SI PUÒ fare (e come applicarlo all'IIS «A. Stradivari»)</h2>
+          <p class="module-deck">Progettazione didattica, inclusione (art. 4 D.M. 215/2026), efficienza amministrativa e casi d'uso concreti per i cinque indirizzi artistici, musicali e artigianali.</p>
+        </div>
+        <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+          <span class="duration-badge">Durata indicativa: 1h 15m</span>
+          <button type="button" class="btn btn-complete btn-sm" data-mod="m5" onclick="toggleModule('m5')">Segna come completato</button>
+        </div>
+      </div>
+      <div class="prose">
+        <p>L'<strong>art. 3 e l'art. 4 del D.M. 215/2026</strong>, in linea con i moduli a rischio minimo o limitato dell'AI Act, valorizzano l'IA come moltiplicatore delle competenze del docente e strumento di inclusione e accessibilità, purché resti <strong>sempre</strong> sotto supervisione umana e senza inserire dati personali degli studenti:</p>
+        <ul>
+          <li><strong>Progettazione didattica (docente):</strong> brainstorming di Unità di Apprendimento, bozze di lezioni da 50 minuti, creazione di quiz formativi, griglie di osservazione, rubriche valutative, compiti autentici, storyboard o tracce di <em>debate</em> (il docente valida, corregge e adatta sempre al contesto reale della classe).</li>
+          <li><strong>Inclusione e personalizzazione (art. 4 D.M. 215/2026):</strong> semplificazione linguistica di testi complessi su più livelli di leggibilità senza svuotarne i contenuti; generazione di glossari disciplinari, mappe concettuali, trascrizione automatica e traduzione multilingue per studenti NAI/stranieri; preparazione di materiali adattati (senza mai caricare PEI/PDP reali, lavorando per profili funzionali astratti).</li>
+          <li><strong>Amministrazione e segreteria (DSGA e ATA):</strong> bozze di circolari e atti formalmente strutturati, revisione formale e controllo di coerenza di capitolati, bandi e checklist documentali (CIG/CUP/DURC), estrazione di sintesi da normative pubbliche prive di dati sensibili.</li>
+        </ul>
+      </div>
+      <div class="card-grid">
+        <div class="info-card">
+          <span class="badge badge-gold">Indirizzo 1 · Sistema Moda</span>
+          <h4>Moodboard, fibre e schede tecniche</h4>
+          <p>Il docente proietta o fa esplorare con account pseudonimizzati la generazione di varianti cromatiche e texture tessili storiche per analizzare criticamente proporzioni, drappeggi e limiti costruttivi (es. errori anatomici o cuciture impossibili nei modelli sintetici). L'IA genera bozze di glossari multilingue dei punti di confezione per studenti NAI; la progettazione del cartamodello reale resta interamente manuale e laboratoriale.</p>
+        </div>
+        <div class="info-card">
+          <span class="badge badge-gold">Indirizzo 2 · Design e Arredo</span>
+          <h4>Ergonomia, stili e varianti materiche</h4>
+          <p>Supporto al brainstorming di concept d'arredo (confronto tra stili storici e contemporanei), generazione di prompt descrittivi su essenze legnose, finiture sostenibili e vincoli ergonomici. Gli studenti confrontano criticamente gli schizzi generati dall'IA con le reali leggi fisiche di tenuta degli incastri e con i calcoli tecnici svolti in laboratorio CAD/falegnameria.</p>
+        </div>
+        <div class="info-card">
+          <span class="badge badge-gold">Indirizzo 3 · Liceo Artistico</span>
+          <h4>Iconografia comparata e critica dell'immagine</h4>
+          <p>Analisi guidata di come i modelli generativi interpretano (o distorcono con bias culturali) correnti pittoriche e scultoree; esercizi di educazione civica digitale sul riconoscimento dei contenuti sintetici e sull'etica del diritto d'autore nelle immagini; generazione di mappe concettuali di storia dell'arte per il ripasso orale.</p>
+        </div>
+        <div class="info-card">
+          <span class="badge badge-gold">Indirizzo 4 · Liceo Musicale</span>
+          <h4>Analisi armonica, guida all'ascolto e trascrizione</h4>
+          <p>Uso di strumenti IA autorizzati per trascrizione di bozze ritmiche, generazione di basi d'accompagnamento per esercitazioni d'insieme, strutturazione di guide all'ascolto comparate tra diverse epoche e creazione di esercizi progressivi di teoria e solfeggio. Vietata qualsiasi valutazione automatizzata dell'esecuzione espressiva dello studente.</p>
+        </div>
+        <div class="info-card">
+          <span class="badge badge-gold">Indirizzo 5 · Scuola di Liuteria</span>
+          <h4>Storica organologica, acustica e multilinguismo</h4>
+          <p>La Scuola di Liuteria ospita molti studenti internazionali: l'IA è preziosa per creare glossari tecnici bilingue (italiano/inglese/giapponese/spagnolo) su vernici, essenze di abete e acero, parti dello strumento ad arco e sicurezza di bottega. Utile per simulare schede di restauro storiche fittizie e sintetizzare articoli di fisica acustica, preservando l'assoluta manualità e il segreto artigianale nella lavorazione reale.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEZIONE 6 -->
+    <section class="module-section" id="sec-6" aria-labelledby="h-sec-6">
+      <div class="module-header">
+        <div>
+          <span class="dossier-meta">Modulo 6 · Divieti e Rischi</span>
+          <h2 class="module-title" id="h-sec-6">6. Che cosa È VIETATO o ad ALTO RISCHIO</h2>
+          <p class="module-deck">I divieti assoluti dell'art. 5, l'illusione degli AI detector, il divieto di delega della valutazione e la gestione delle zone grigie.</p>
+        </div>
+        <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+          <span class="duration-badge">Durata indicativa: 1h 00m</span>
+          <button type="button" class="btn btn-complete btn-sm" data-mod="m6" onclick="toggleModule('m6')">Segna come completato</button>
+        </div>
+      </div>
+      <div class="prose">
+        <h3>1. Pratiche assolutamente vietate (Art. 5 AI Act e Art. 5 D.M. 215/2026)</h3>
+        <ul>
+          <li><strong>Inferenza/riconoscimento delle emozioni:</strong> è vietato adottare piattaforme, webcam o software vocali/facciali che analizzino espressioni, postura, tono di voce o sguardo di studenti o docenti per dedurre noia, ansia, attenzione, coinvolgimento o stati emotivi (unica eccezione: finalità mediche o di sicurezza espressamente normate).</li>
+          <li><strong>Social scoring e profilazione predittiva comportamentale:</strong> vietato attribuire punteggi di affidabilità o predire abbandono scolastico, rendimento futuro o condotte disciplinari tramite profilazione automatizzata basata su tratti personali, origine socioeconomica o comportamenti sui social.</li>
+          <li><strong>Scraping biometrico e categorizzazione sensibile:</strong> vietato raccogliere foto di classe/social per creare database di riconoscimento facciale o dedurre origine etnica, convinzioni religiose o orientamento sessuale.</li>
+        </ul>
+        <h3>2. Valutazione automatizzata pura e limiti del proctoring</h3>
+        <p>Le 4 categorie dell'<strong>Allegato III AI Act</strong> (ammissione/assegnazione, valutazione dei risultati di apprendimento anche a fini orientativi, determinazione del livello di istruzione adeguato, monitoraggio esami/proctoring) sono <strong>ad alto rischio</strong>. In ogni caso, per le Linee guida MIM e il D.M. 215/2026, <strong>la responsabilità valutativa finale non può mai essere delegata integralmente a un algoritmo</strong>. Far correggere direttamente un tema o una prova a un LLM non certificato ad alto rischio e trascrivere il voto così com'è viola sia l'AI Act (assenza di certificazione e supervisione umana reale), sia il GDPR (invio di elaborati potenzialmente identificabili o contenenti vissuti personali/familiari), sia la libertà e responsabilità didattica del docente.</p>
+        <h3>3. Zona critica: perché diffidare dei rilevatori di testi IA (AI Detector)</h3>
+        <div class="callout callout-warn">
+          <span class="callout-tag">Raccomandazione metodologica e tutela giuridica</span>
+          <p><strong>Gli AI detector non forniscono prove giuridiche né pedagogiche affidabili:</strong> tali software stimano solo la probabilità statistica (perplessità e <em>burstiness</em>) di un testo e generano frequenti <strong>falsi positivi</strong> (penalizzando in particolare studenti con disturbi dell'apprendimento, stili sintetici o studenti stranieri che usano strutture scolastiche regolari) e falsi negativi. Inoltre, incollare l'elaborato di uno studente su un detector online gratuito di terze parti comporta un trasferimento illecito di dati personali/opere dell'ingegno fuori controllo. L'eventuale sospetto di uso improprio va verificato mediante <strong>colloquio orale, osservazione del processo in classe e valutazione autentica</strong>, mai sulla base del solo punteggio di un detector.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEZIONE 7 -->
+    <section class="module-section" id="sec-7" aria-labelledby="h-sec-7">
+      <div class="module-header">
+        <div>
+          <span class="dossier-meta">Modulo 7 · Copyright e Policy Scolastica</span>
+          <h2 class="module-title" id="h-sec-7">7. Diritto d'autore, trasparenza e dichiarazione dell'uso dell'IA</h2>
+          <p class="module-deck">Chi è titolare dei contenuti generati, come funziona la marcatura dei materiali sintetici e come aggiornare il Regolamento d'Istituto.</p>
+        </div>
+        <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+          <span class="duration-badge">Durata indicativa: 45m</span>
+          <button type="button" class="btn btn-complete btn-sm" data-mod="m7" onclick="toggleModule('m7')">Segna come completato</button>
+        </div>
+      </div>
+      <div class="prose">
+        <p>Nel contesto di un istituto artistico e musicale come l'IIS «A. Stradivari», il tema del <strong>diritto d'autore</strong> e della <strong>trasparenza creativa</strong> è centrale. L'AI Act interviene su due piani distinti:</p>
+        <ol>
+          <li><strong>Obblighi dei fornitori GPAI sul copyright (Art. 53 AI Act):</strong> chi addestra modelli per finalità generali deve adottare una politica rispettosa del diritto d'autore UE e pubblicare una sintesi sufficientemente dettagliata dei contenuti usati per il training.</li>
+          <li><strong>Obblighi di trasparenza e marcatura (Art. 50 AI Act e Art. 6 D.M. 215/2026):</strong> i contenuti audio, video, testuali o per immagini generati o manipolati artificialmente (inclusi deepfake o immagini fotorealistiche usate in grafica, moda o scenografia) devono essere <strong>marcati in formato leggibile meccanicamente</strong> (watermark/metadati) e resi riconoscibili come artificiali.</li>
+        </ol>
+        <p><strong>E la titolarità di un'opera creata col supporto dell'IA?</strong> La dottrina giuridica distingue l'output puramente generato in automatico (privo di sufficiente apporto creativo umano originale e quindi non tutelabile come opera dell'ingegno tradizionale, oltre a dipendere dalle condizioni contrattuali del fornitore) dal risultato in cui il docente o lo studente rielaborano, selezionano, integrano e trasformano significativamente la bozza esercitando un controllo creativo umano. Per questo motivo, nelle esercitazioni dell'IIS Stradivari è buona pratica didattica richiedere una <strong>Dichiarazione di Trasparenza</strong> che distingua: prompt usati, strumento adottato, bozze intermedie e intervento autoriale umano.</p>
+      </div>
+      <div class="distinction-grid">
+        <div class="callout callout-law">
+          <span class="callout-tag">Obbligo di legge · Trasparenza scolastica</span>
+          <p>Per l'<strong>art. 6, commi 3 e 4 D.M. 215/2026</strong>, la scuola deve informare con linguaggio chiaro studenti e famiglie su quando, dove e perché utilizza sistemi IA, spiegando capacità, limiti e ruoli di supervisione umana; deve prevedere forme di confronto con le rappresentanze di studenti e famiglie e istituire un <strong>canale dedicato (es. email istituzionale)</strong> per chiarimenti o segnalazioni di bias e malfunzionamenti.</p>
+        </div>
+        <div class="callout callout-method">
+          <span class="callout-tag">Raccomandazione · Integrazione al Regolamento</span>
+          <p>Il Regolamento d'Istituto (allegato al PTOF) dovrebbe classificare esplicitamente tre scenari operativi: <strong>Usi vietati</strong> (dati personali nei prompt, valutazione automatica pura, riconoscimento emotivo, plagio spacciato per lavoro autonomo); <strong>Usi consentiti liberamente</strong> (supporto docenti senza dati alunni, glossari, accessibilità); <strong>Usi ammessi con supervisione e dichiarazione</strong> (attività di classe pseudonimizzate con citazione delle fonti e dichiarazione d'uso IA).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEZIONE 8 -->
+    <section class="module-section" id="sec-8" aria-labelledby="h-sec-8">
+      <div class="module-header">
+        <div>
+          <span class="dossier-meta">Modulo 8 · Casistica Operativa</span>
+          <h2 class="module-title" id="h-sec-8">8. Decisioni guidate: 22 casi concreti di scuola («Posso farlo?»)</h2>
+          <p class="module-deck">Situazioni reali tratte dalla vita quotidiana di docenti, segreteria e laboratori dell'IIS Stradivari, con esito, motivazione e norma di riferimento.</p>
+        </div>
+        <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+          <span class="duration-badge">Durata indicativa: 1h 00m</span>
+          <button type="button" class="btn btn-complete btn-sm" data-mod="m8" onclick="toggleModule('m8')">Segna come completato</button>
+        </div>
+      </div>
+      <div class="filter-bar no-print">
+        <div class="field-group">
+          <label for="case-filter-risk">Filtra per esito / rischio</label>
+          <select id="case-filter-risk" onchange="renderCases()">
+            <option value="all">Tutti i 22 casi</option>
+            <option value="consentito">Consentito (Rischio minimo/basso)</option>
+            <option value="cautela">Ammesso con cautele / DPIA</option>
+            <option value="vietato">Vietato / Non conforme</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="case-filter-area">Filtra per ambito</label>
+          <select id="case-filter-area" onchange="renderCases()">
+            <option value="all">Tutti gli ambiti</option>
+            <option value="Didattica">Didattica e Valutazione</option>
+            <option value="Inclusione">Inclusione e Dati</option>
+            <option value="Laboratori">Laboratori Stradivari</option>
+            <option value="Segreteria">Segreteria e Governance</option>
+          </select>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" onclick="toggleAllCases(true)">Espandi tutte le risposte</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="toggleAllCases(false)">Comprimi risposte</button>
+      </div>
+      <div class="cases-grid" id="cases-container"></div>
+    </section>
+
+    <!-- SEZIONE 9 -->
+    <section class="module-section" id="sec-9" aria-labelledby="h-sec-9">
+      <div class="module-header">
+        <div>
+          <span class="dossier-meta">Modulo 9 · Kit Pratico e Unità Didattiche</span>
+          <h2 class="module-title" id="h-sec-9">9. Strumenti operativi e 10 Schede di attività didattiche conformi</h2>
+          <p class="module-deck">Checklist interattiva per il vaglio dei tool, tre modelli pronti (Informativa, Policy d'Istituto, Dichiarazione studenti) e 10 schede laboratoriali con rubrica a 4 livelli.</p>
+        </div>
+        <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+          <span class="duration-badge">Durata indicativa: 1h 00m</span>
+          <button type="button" class="btn btn-complete btn-sm" data-mod="m9" onclick="toggleModule('m9')">Segna come completato</button>
+        </div>
+      </div>
+
+      <h3>9.1 Checklist interattiva di conformità per l'adozione di un tool di IA</h3>
+      <div class="doc-box" id="tool-checklist-box">
+        <div class="doc-actions">
+          <span class="dossier-meta" id="checklist-score-label">0 / 10 verifiche completate</span>
+          <span class="badge badge-blue" id="checklist-verdict">Completa la verifica prima dell'uso</span>
+        </div>
+        <div id="checklist-items"></div>
+      </div>
+
+      <h3>9.2 Modello 1 — Informativa sintetica per famiglie e studenti (ex art. 13 GDPR e art. 6 D.M. 215/2026)</h3>
+      <div class="doc-box">
+        <div class="doc-actions">
+          <span class="badge badge-gold">Modello d'Istituto personalizzabile</span>
+          <button type="button" class="btn btn-outline btn-sm no-print" onclick="copyTemplate('tpl-informativa', this)">Copia testo</button>
+        </div>
+        <div id="tpl-informativa" class="prose">
+          <p><strong>IIS «A. Stradivari» Cremona — Informativa sull'utilizzo di sistemi di Intelligenza Artificiale nella didattica</strong><br>
+          Ai sensi degli artt. 13–14 del Regolamento (UE) 2016/679 (GDPR), del Regolamento (UE) 2024/1689 (AI Act) e del D.M. 215/2026 (art. 6), si informa che l'Istituto integra in via controllata strumenti digitali dotati di funzionalità di IA a esclusivo supporto delle attività didattiche, di inclusione e di alfabetizzazione digitale.</p>
+          <p><strong>1. Finalità e supervisione umana:</strong> l'IA opera unicamente come supporto ausiliario (semplificazione testi, glossari, progettazione esercizi, analisi critica guidata). Nessuna decisione di valutazione scolastica, ammissione o orientamento è delegata a sistemi automatizzati; il docente mantiene sempre il controllo finale (<em>human-in-the-loop</em>). È escluso qualsiasi sistema di rilevazione delle emozioni o profilazione comportamentale (art. 5 AI Act).</p>
+          <p><strong>2. Tutela dell'identità (Utenze pseudonimizzate):</strong> qualora le attività richiedano l'accesso diretto degli studenti, l'accesso avviene tramite <strong>utenze pseudonimizzate</strong> (art. 6 c. 10 D.M. 215/2026). L'elenco di associazione è accessibile solo a Dirigente Scolastico e docenti interessati, conservato in archivio cifrato e cancellato irreversibilmente al termine dell'anno scolastico. È vietato inserire dati personali, immagini identificabili o informazioni sanitarie nei prompt.</p>
+          <p><strong>3. Minori di 14 anni e diritti degli interessati:</strong> per studenti di età inferiore a 14 anni, l'eventuale utilizzo diretto di piattaforme che comportano trattamento basato su consenso richiede specifica autorizzazione scritta dei genitori. Richieste di chiarimento, esercizio dei diritti GDPR o segnalazioni di malfunzionamenti/bias possono essere inviati al canale dedicato d'Istituto (es. <em>ia-trasparenza@istitutostradivari.edu.it</em>) e al DPO.</p>
+        </div>
+      </div>
+
+      <h3>9.3 Modello 2 — Schema tipo di Policy d'Istituto sull'IA (da allegare al Regolamento e PTOF)</h3>
+      <div class="doc-box">
+        <div class="doc-actions">
+          <span class="badge badge-gold">Struttura delibera Collegio / Consiglio</span>
+          <button type="button" class="btn btn-outline btn-sm no-print" onclick="copyTemplate('tpl-policy', this)">Copia testo</button>
+        </div>
+        <div id="tpl-policy" class="prose">
+          <p><strong>Policy dell'IIS «A. Stradivari» per l'uso responsabile dell'IA (Art. 1–7 D.M. 215/2026)</strong></p>
+          <p><strong>Art. 1 (Governance e Piattaforma Unica):</strong> Il Dirigente Scolastico, coadiuvato dal Referente IA/Animatore Digitale e dal DPO, cura il censimento degli strumenti approvati (separando area didattica e segreteria) e registra le iniziative avviate nell'apposito servizio digitale della Piattaforma Unica (art. 7 D.M. 215/2026).</p>
+          <p><strong>Art. 2 (Scenari d'uso):</strong> (a) <em>Usi vietati:</em> inserimento di dati personali, PEI, PDP, certificazioni, voti o elaborati identificabili in chatbot pubblici; valutazione automatizzata esclusiva; analisi emotiva; uso di AI detector come prova sanzionatoria. (b) <em>Usi consentiti al personale:</em> preparazione lezioni, materiali inclusivi, bozze amministrative prive di dati personali, verifica critica obbligatoria degli output. (c) <em>Usi didattici con gli studenti:</em> solo strumenti censiti, con utenze pseudonimizzate, supervisione diretta del docente e obbligo di dichiarazione di trasparenza.</p>
+          <p><strong>Art. 3 (Formazione e gestione incidenti):</strong> Tutto il personale docente e ATA partecipa a percorsi periodici di AI literacy (art. 4 AI Act; art. 6 c. 2 D.M. 215/2026). Ogni incidente o sospetta fuga di dati è segnalato immediatamente al Dirigente e al DPO per gli adempimenti GDPR (notifica entro 72 ore se dovuta).</p>
+        </div>
+      </div>
+
+      <h3>9.4 Modello 3 — Dichiarazione di trasparenza sull'uso dell'IA per gli studenti</h3>
+      <div class="doc-box">
+        <div class="doc-actions">
+          <span class="badge badge-gold">Allegato per elaborati e progetti</span>
+          <button type="button" class="btn btn-outline btn-sm no-print" onclick="copyTemplate('tpl-dichiarazione', this)">Copia testo</button>
+        </div>
+        <div id="tpl-dichiarazione" class="prose">
+          <p><strong>Dichiarazione di Trasparenza Creativa e Uso dell'IA — Elaborato / Progetto didattico</strong><br>
+          Studente (codice pseudonimo o classe secondo consegna): ___________________ · Disciplina / Indirizzo: ___________________<br>
+          <strong>Dichiaro che per questo lavoro:</strong> [ ] Non ho utilizzato strumenti di IA generativa · [ ] Ho utilizzato strumenti di IA esclusivamente secondo le regole della consegna.<br>
+          <strong>Strumento autorizzato usato:</strong> ___________________ · <strong>Funzione svolta dall'IA:</strong> (es. brainstorming, traduzione tecnica, bozza visiva di confronto, verifica sintassi) ___________________<br>
+          <strong>Prompt principali o parametri usati (senza dati personali):</strong> ______________________________________________________<br>
+          <strong>Contributo umano originale (cosa ho modificato, verificato, progettato o eseguito manualmente):</strong> _________________________<br>
+          <em>Consapevolezza: ho verificato l'accuratezza delle informazioni e non ho inserito dati personali propri o di terzi.</em></p>
+        </div>
+      </div>
+
+      <h3>9.5 Le 10 Schede di Attività Didattiche Conformi (2 per ciascun indirizzo Stradivari)</h3>
+      <div class="filter-bar no-print">
+        <div class="field-group">
+          <label for="activity-filter">Filtra per indirizzo dell'IIS Stradivari</label>
+          <select id="activity-filter" onchange="renderActivities()">
+            <option value="all">Tutti i 5 indirizzi (10 schede)</option>
+            <option value="Moda">Sistema Moda (2 schede)</option>
+            <option value="Arredo">Design e Arredo (2 schede)</option>
+            <option value="Artistico">Liceo Artistico (2 schede)</option>
+            <option value="Musicale">Liceo Musicale (2 schede)</option>
+            <option value="Liuteria">Scuola di Liuteria (2 schede)</option>
+          </select>
+        </div>
+      </div>
+      <div id="activities-container"></div>
+    </section>
+
+    <!-- SEZIONE 10 -->
+    <section class="module-section" id="sec-10" aria-labelledby="h-sec-10">
+      <div class="module-header">
+        <div>
+          <span class="dossier-meta">Modulo 10 · Ora Finale di Verifica (1h)</span>
+          <h2 class="module-title" id="h-sec-10">10. Interattività applicata: 54 Flashcard e 45 Quiz di autoverifica</h2>
+          <p class="module-deck">Ripasso attivo con 54 flashcard filtrabili per modulo e verifica formativa completa su tutti i 9 moduli (5 domande per modulo con spiegazione normativa immediata).</p>
+        </div>
+        <span class="duration-badge">Parte dell'ora finale (45m–1h)</span>
+      </div>
+
+      <h3>10.1 Flashcard interattive (54 carte, 6 per ciascuno dei 9 moduli)</h3>
+      <div class="flashcard-stage">
+        <div class="filter-bar" style="margin-bottom:1rem;background:var(--surface-container-low);">
+          <div class="field-group">
+            <label for="fc-module-select">Filtra Flashcard per Modulo</label>
+            <select id="fc-module-select" onchange="filterFlashcards()">
+              <option value="all">Tutti i moduli (54 flashcard)</option>
+              <option value="M1">Modulo 1 · Mappa e metodo</option>
+              <option value="M2">Modulo 2 · AI Act (UE 2024/1689)</option>
+              <option value="M3">Modulo 3 · D.M. 215/2026 &amp; MIM</option>
+              <option value="M4">Modulo 4 · GDPR &amp; Privacy</option>
+              <option value="M5">Modulo 5 · Usi leciti &amp; Indirizzi</option>
+              <option value="M6">Modulo 6 · Divieti &amp; Rischi</option>
+              <option value="M7">Modulo 7 · Copyright &amp; Trasparenza</option>
+              <option value="M8">Modulo 8 · Casistica operativa</option>
+              <option value="M9">Modulo 9 · Strumenti &amp; Schede</option>
+            </select>
+          </div>
+          <span class="dossier-meta" id="fc-counter">Carta 1 di 54</span>
+        </div>
+        <div class="flashcard-box" id="flashcard-box" tabindex="0" role="button" aria-label="Gira la flashcard" onclick="flipFlashcard()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();flipFlashcard();}">
+          <div class="case-meta">
+            <span class="flashcard-side-label" id="fc-side-label">Domanda / Concetto</span>
+            <span class="badge badge-blue" id="fc-mod-badge">M1</span>
+          </div>
+          <div class="flashcard-text" id="fc-text">Caricamento...</div>
+          <div class="dossier-meta">Clicca o premi Invio/Spazio per girare la carta</div>
+        </div>
+        <div style="display:flex;gap:0.75rem;margin-top:1rem;flex-wrap:wrap;">
+          <button type="button" class="btn btn-outline btn-sm" onclick="prevFlashcard()">Precedente</button>
+          <button type="button" class="btn btn-primary btn-sm" onclick="flipFlashcard()">Gira carta</button>
+          <button type="button" class="btn btn-outline btn-sm" onclick="nextFlashcard()">Successiva</button>
+        </div>
+      </div>
+
+      <h3>10.2 Quiz di autoverifica per modulo (45 domande totali · 5 per modulo)</h3>
+      <div class="filter-bar no-print">
+        <div class="field-group">
+          <label for="quiz-module-select">Seleziona il Modulo da verificare</label>
+          <select id="quiz-module-select" onchange="renderQuiz()">
+            <option value="M1">Modulo 1 · Introduzione e metodo (5 domande)</option>
+            <option value="M2">Modulo 2 · AI Act (5 domande)</option>
+            <option value="M3">Modulo 3 · D.M. 215/2026 &amp; Linee guida MIM (5 domande)</option>
+            <option value="M4">Modulo 4 · GDPR applicato all'IA (5 domande)</option>
+            <option value="M5">Modulo 5 · Che cosa si può fare (5 domande)</option>
+            <option value="M6">Modulo 6 · Che cosa è vietato o rischioso (5 domande)</option>
+            <option value="M7">Modulo 7 · Diritto d'autore e trasparenza (5 domande)</option>
+            <option value="M8">Modulo 8 · Decisioni guidate (5 domande)</option>
+            <option value="M9">Modulo 9 · Strumenti operativi e schede (5 domande)</option>
+          </select>
+        </div>
+        <span class="dossier-meta" id="quiz-total-score">Punteggio complessivo: 0 / 45 risposte esatte</span>
+      </div>
+      <div id="quiz-container"></div>
+    </section>
+
+    <!-- SEZIONE 11 -->
+    <section class="module-section" id="sec-11" aria-labelledby="h-sec-11">
+      <div class="module-header">
+        <div>
+          <span class="dossier-meta">Sezione 11 · Mappe Visive</span>
+          <h2 class="module-title" id="h-sec-11">11. Infografiche di sintesi normativa e operativa</h2>
+          <p class="module-deck">Quattro diagrammi vettoriali per orientarsi a colpo d'occhio tra livelli di rischio, ruoli d'istituto, flusso di adozione sicura e dati ammessi nei prompt.</p>
+        </div>
+      </div>
+
+      <div class="infographic-card">
+        <h3>11.1 Piramide del rischio dell'AI Act (Regolamento UE 2024/1689) nell'istruzione</h3>
+        <svg class="svg-responsive" viewBox="0 0 800 360" role="img" aria-label="Piramide a quattro livelli di rischio dell'AI Act applicata alla scuola">
+          <polygon points="400,20 490,95 310,95" fill="var(--primary)" stroke="var(--outline)" stroke-width="2"></polygon>
+          <text x="400" y="74" text-anchor="middle" fill="var(--on-primary)" font-family="Georgia,serif" font-size="13" font-weight="bold">VIETATO</text>
+          <polygon points="310,102 490,102 570,177 230,177" fill="var(--primary-container)" stroke="var(--outline)" stroke-width="2"></polygon>
+          <text x="400" y="136" text-anchor="middle" fill="var(--on-surface)" font-family="Georgia,serif" font-size="15" font-weight="bold">ALTO RISCHIO (Art. 6 / All. III)</text>
+          <text x="400" y="158" text-anchor="middle" fill="var(--on-surface)" font-family="sans-serif" font-size="12">Ammissione, valutazione apprendimenti, orientamento, proctoring esami</text>
+          <polygon points="230,184 570,184 650,259 150,259" fill="var(--secondary)" stroke="var(--outline)" stroke-width="2"></polygon>
+          <text x="400" y="218" text-anchor="middle" fill="var(--on-secondary)" font-family="Georgia,serif" font-size="15" font-weight="bold">RISCHIO LIMITATO (Art. 50 · Trasparenza)</text>
+          <text x="400" y="240" text-anchor="middle" fill="var(--on-secondary)" font-family="sans-serif" font-size="12">Chatbot, assistenti vocali, contenuti generati/manipolati (marcatura obbligatoria)</text>
+          <polygon points="150,266 650,266 740,340 60,340" fill="var(--positive)" stroke="var(--outline)" stroke-width="2"></polygon>
+          <text x="400" y="300" text-anchor="middle" fill="var(--on-positive)" font-family="Georgia,serif" font-size="15" font-weight="bold">RISCHIO MINIMO O NULLO</text>
+          <text x="400" y="322" text-anchor="middle" fill="var(--on-positive)" font-family="sans-serif" font-size="12">Bozze di lezioni, semplificazioni senza dati personali, antispam, brainstorming</text>
+          <text x="515" y="55" fill="var(--primary)" font-family="sans-serif" font-size="12" font-weight="bold">Art. 5: Inferenza emozioni, social scoring, scraping facciale (dal 2/2/2025)</text>
+        </svg>
+      </div>
+
+      <div class="infographic-card">
+        <h3>11.2 Matrice delle responsabilità scolastiche («Chi decide cosa»)</h3>
+        <div class="table-wrap" style="margin:0;">
+          <table>
+            <thead>
+              <tr><th>Organo / Figura</th><th>Decisioni chiave di competenza</th><th>Documenti e adempimenti</th><th>Riferimento</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Dirigente Scolastico</strong></td><td>Governance complessiva, nomina Referente IA, autorizzazione tool, piano formazione</td><td>Circolari, nomine, registrazione su Piattaforma Unica</td><td>D.M. 215/2026 artt. 6–7; Linee MIM</td></tr>
+              <tr><td><strong>Collegio dei Docenti</strong></td><td>Scelte metodologiche, criteri di trasparenza didattica, valutazione autentica</td><td>Integrazione al PTOF e al Piano di Formazione</td><td>D.Lgs. 297/94; Linee guida MIM</td></tr>
+              <tr><td><strong>Consiglio di Istituto</strong></td><td>Approvazione Regolamento/Policy d'Istituto sull'IA, confronto con famiglie e studenti</td><td>Regolamento d'Istituto, canali di segnalazione</td><td>DPR 275/99; D.M. 215/2026 art. 6 c. 4</td></tr>
+              <tr><td><strong>DPO</strong></td><td>Parere obbligatorio su nuovi tool, verifica fornitori extra-SEE, valutazione rischi</td><td>DPIA (art. 35), clausole art. 28, Registro trattamenti</td><td>GDPR artt. 28, 35, 44–50</td></tr>
+              <tr><td><strong>Singoli Docenti</strong></td><td>Scelta didattica in classe, verifica output/bias, pseudonimizzazione e divieto dati</td><td>Schede attività, controllo umano finale sui voti</td><td>D.M. 215/2026 artt. 3, 5, 6 c. 10–11</td></tr>
+              <tr><td><strong>DSGA e Segreteria ATA</strong></td><td>Procedure d'acquisto conformi, archivi cifrati pseudonimi, cancellazione annuale</td><td>Capitolati con requisiti AI Act/GDPR, log e conservazione</td><td>D.M. 215/2026 All. Tecnico; Linee MIM</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="infographic-card">
+        <h3>11.3 Workflow in 6 passi per l'adozione sicura di un tool di IA a scuola</h3>
+        <svg class="svg-responsive" viewBox="0 0 880 190" role="img" aria-label="Flusso in 6 passi per adottare in sicurezza uno strumento di IA">
+          <g font-family="sans-serif" font-size="11.5">
+            <rect x="10" y="30" width="128" height="115" rx="8" fill="var(--info-bg)" stroke="var(--secondary)" stroke-width="2"></rect>
+            <text x="74" y="54" text-anchor="middle" font-weight="bold" fill="var(--secondary)">1. Bisogno</text>
+            <text x="74" y="75" text-anchor="middle" fill="var(--on-surface)">Obiettivo didattico</text>
+            <text x="74" y="92" text-anchor="middle" fill="var(--on-surface)">o amministrativo</text>
+            <text x="74" y="109" text-anchor="middle" fill="var(--on-surface)">chiaro e lecito</text>
+
+            <line x1="138" y1="88" x2="156" y2="88" stroke="var(--outline)" stroke-width="2"></line>
+            <rect x="156" y="30" width="128" height="115" rx="8" fill="var(--danger-bg)" stroke="var(--primary)" stroke-width="2"></rect>
+            <text x="220" y="54" text-anchor="middle" font-weight="bold" fill="var(--primary)">2. Filtro AI Act</text>
+            <text x="220" y="75" text-anchor="middle" fill="var(--on-surface)">Escludi art. 5</text>
+            <text x="220" y="92" text-anchor="middle" fill="var(--on-surface)">(emozioni/scoring)</text>
+            <text x="220" y="109" text-anchor="middle" fill="var(--on-surface)">Verifica All. III</text>
+
+            <line x1="284" y1="88" x2="302" y2="88" stroke="var(--outline)" stroke-width="2"></line>
+            <rect x="302" y="30" width="128" height="115" rx="8" fill="var(--warning-bg)" stroke="var(--warning)" stroke-width="2"></rect>
+            <text x="366" y="54" text-anchor="middle" font-weight="bold" fill="var(--warning)">3. Vaglio DPO</text>
+            <text x="366" y="75" text-anchor="middle" fill="var(--on-surface)">Contratto art. 28,</text>
+            <text x="366" y="92" text-anchor="middle" fill="var(--on-surface)">server SEE, DPIA</text>
+            <text x="366" y="109" text-anchor="middle" fill="var(--on-surface)">se alto rischio</text>
+
+            <line x1="430" y1="88" x2="448" y2="88" stroke="var(--outline)" stroke-width="2"></line>
+            <rect x="448" y="30" width="128" height="115" rx="8" fill="var(--info-bg)" stroke="var(--secondary)" stroke-width="2"></rect>
+            <text x="512" y="54" text-anchor="middle" font-weight="bold" fill="var(--secondary)">4. Pseudonimi</text>
+            <text x="512" y="75" text-anchor="middle" fill="var(--on-surface)">Account senza</text>
+            <text x="512" y="92" text-anchor="middle" fill="var(--on-surface)">identità diretta</text>
+            <text x="512" y="109" text-anchor="middle" fill="var(--on-surface)">(art. 6 c. 10 DM)</text>
+
+            <line x1="576" y1="88" x2="594" y2="88" stroke="var(--outline)" stroke-width="2"></line>
+            <rect x="594" y="30" width="128" height="115" rx="8" fill="var(--warning-bg)" stroke="var(--primary-container)" stroke-width="2"></rect>
+            <text x="658" y="54" text-anchor="middle" font-weight="bold" fill="var(--tertiary)">5. Trasparenza</text>
+            <text x="658" y="75" text-anchor="middle" fill="var(--on-surface)">Informativa alle</text>
+            <text x="658" y="92" text-anchor="middle" fill="var(--on-surface)">famiglie e reg.</text>
+            <text x="658" y="109" text-anchor="middle" fill="var(--on-surface)">Piattaforma Unica</text>
+
+            <line x1="722" y1="88" x2="740" y2="88" stroke="var(--outline)" stroke-width="2"></line>
+            <rect x="740" y="30" width="128" height="115" rx="8" fill="var(--positive-bg)" stroke="var(--positive)" stroke-width="2"></rect>
+            <text x="804" y="54" text-anchor="middle" font-weight="bold" fill="var(--positive)">6. Uso &amp; Audit</text>
+            <text x="804" y="75" text-anchor="middle" fill="var(--on-surface)">Supervisione umana,</text>
+            <text x="804" y="92" text-anchor="middle" fill="var(--on-surface)">verifica bias e</text>
+            <text x="804" y="109" text-anchor="middle" fill="var(--on-surface)">cancellazione a/s</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="infographic-card">
+        <h3>11.4 Semaforo dei dati nei prompt</h3>
+        <div class="distinction-grid" style="margin:0;">
+          <div class="callout callout-ok">
+            <span class="callout-tag">VERDE · Sempre ammesso nei prompt</span>
+            <p>Richieste didattiche astratte, argomenti disciplinari generali, testi pubblici di dominio comune, bozze di griglie valutative, esempi fittizi inventati dal docente, richieste di semplificazione di brani d'autore privi di riferimenti ad alunni reali.</p>
+          </div>
+          <div class="callout callout-warn">
+            <span class="callout-tag">GIALLO · Solo con tool contrattualizzato e pseudonimi</span>
+            <p>Elaborati didattici anonimizzati privi di indizi biografici (su account istituzionali con art. 28 GDPR e opt-out addestramento), esercitazioni di classe guidate con utenze pseudonimizzate ex art. 6 c. 10 D.M. 215/2026 e informativa alle famiglie.</p>
+          </div>
+          <div class="callout callout-law">
+            <span class="callout-tag">ROSSO · Tassativamente vietato inserire</span>
+            <p>Nomi e cognomi di studenti/colleghi, codici fiscali, indirizzi, foto/voci di minori senza consenso scritto e base legale, <strong>PEI, PDP, diagnosi cliniche, certificazioni BES/DSA</strong>, verbali di scrutini, sanzioni disciplinari o temi autobiografici su situazioni familiari.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEZIONE 12 -->
+    <section class="module-section" id="sec-12" aria-labelledby="h-sec-12">
+      <div class="module-header">
+        <div>
+          <span class="dossier-meta">Sezione 12 · Audio Didattico</span>
+          <h2 class="module-title" id="h-sec-12">12. Podcast didattico (circa 15 minuti · due voci)</h2>
+          <p class="module-deck">Dialogo integrativo «Tra bottega e algoritmo: l'IA all'IIS Stradivari senza perdere l'umano», ascoltabile tramite sintesi vocale integrata del browser (Web Speech API).</p>
+        </div>
+      </div>
+      <div class="podcast-controls no-print">
+        <button type="button" class="btn btn-primary" id="pod-play-btn" onclick="startPodcast()">Riproduci episodio</button>
+        <button type="button" class="btn btn-outline" id="pod-pause-btn" onclick="pauseResumePodcast()">Pausa / Riprendi</button>
+        <button type="button" class="btn btn-outline" onclick="stopPodcast()">Stop</button>
+        <div class="field-group" style="min-width:130px;">
+          <label for="pod-rate">Velocità lettura</label>
+          <select id="pod-rate">
+            <option value="0.9">0.9x (lenta)</option>
+            <option value="1" selected>1.0x (normale)</option>
+            <option value="1.15">1.15x (rapida)</option>
+          </select>
+        </div>
+        <span class="dossier-meta" id="pod-status" aria-live="polite">Pronto · 24 interventi (~15 minuti)</span>
+      </div>
+      <div id="podcast-script"></div>
+    </section>
+
+    <!-- SEZIONE 13 -->
+    <section class="module-section" id="sec-13" aria-labelledby="h-sec-13">
+      <div class="module-header">
+        <div>
+          <span class="dossier-meta">Sezione 13 · Riferimenti Ufficiali</span>
+          <h2 class="module-title" id="h-sec-13">13. Glossario (52 termini) e Fonti normative</h2>
+          <p class="module-deck">Ricerca immediata dei concetti giuridici, tecnici e scolastici del corso e repertorio completo delle fonti primarie citate.</p>
+        </div>
+      </div>
+      <div class="filter-bar no-print">
+        <div class="field-group" style="flex:1;min-width:240px;">
+          <label for="glossary-search">Cerca nel glossario (52 termini)</label>
+          <input type="search" id="glossary-search" placeholder="Es. pseudonimizzazione, art. 5, DPIA, FLOP, deployer..." oninput="renderGlossary()">
+        </div>
+        <span class="dossier-meta" id="glossary-count">52 termini visualizzati</span>
+      </div>
+      <div class="glossary-grid" id="glossary-container"></div>
+
+      <h3 style="margin-top:2.5rem;">Fonti normative e documentali di riferimento</h3>
+      <div class="doc-box">
+        <ul>
+          <li><strong>Regolamento (UE) 2024/1689 (AI Act)</strong> del Parlamento europeo e del Consiglio, del 13 giugno 2024, che stabilisce regole armonizzate sull'intelligenza artificiale (art. 2 ambito, art. 3 definizioni, art. 4 alfabetizzazione AI literacy, art. 5 pratiche vietate, art. 6 e Allegato III sistemi ad alto rischio tra cui Istruzione, art. 50 trasparenza, artt. 51–55 modelli GPAI, art. 99 sanzioni).</li>
+          <li><strong>Regolamento (UE) 2016/679 (GDPR)</strong> sulla protezione dei dati personali (artt. 5–6 liceità/minimizzazione, art. 8 minori, art. 25 privacy by design/default, art. 28 responsabile del trattamento, art. 32 sicurezza, art. 35 DPIA, artt. 44–50 trasferimenti extra-SEE) e <strong>D.Lgs. 196/2003</strong> (Codice Privacy italiano, art. 2-quinquies consenso digitale a 14 anni).</li>
+          <li><strong>Legge 23 settembre 2025, n. 132</strong> — Disposizioni e deleghe al Governo in materia di intelligenza artificiale (in vigore dal 10 ottobre 2025): art. 1 principio antropocentrico e interpretazione conforme al Reg. UE 2024/1689; autorità AGID e ACN; misure su alfabetizzazione scolastica, STEM, arti e delega attuativa entro 12 mesi.</li>
+          <li><strong>Decreto Ministeriale MIM 9 agosto 2025, n. 166</strong> e <strong>Linee guida per l'introduzione dell'Intelligenza Artificiale nelle istituzioni scolastiche</strong> (pubblicate il 29 agosto 2025, v. 1.0): 5 principi inderogabili, governance scolastica, Referente IA e servizio digitale su Piattaforma Unica.</li>
+          <li><strong>Decreto Ministeriale MIM 6 novembre 2026, n. 215</strong> — Prime indicazioni operative per l'utilizzo dell'IA nelle istituzioni scolastiche (art. 3 supporto didattico senza sostituzione; art. 4 inclusione e personalizzazione; art. 5 divieto inferenza emozioni e 4 categorie alto rischio; art. 6 e Allegato Tecnico su formazione, trasparenza, confronto famiglie/studenti, utenze pseudonimizzate e divieto dati personali nei prompt; art. 7 registrazione su Piattaforma Unica).</li>
+          <li><strong>Decreto Ministeriale n. 219/2025</strong> — Riparto di 100 milioni di euro PNRR per la formazione del personale scolastico sull'intelligenza artificiale (fino a 50.000 € per istituto senza cofinanziamento).</li>
+          <li><strong>Deliberazione Garante per la protezione dei dati personali n. 797 del 30 dicembre 2025</strong> — Programmazione attività ispettive (tramite Nucleo Speciale Guardia di Finanza) anche sull'utilizzo dei sistemi di IA in ambito scolastico.</li>
+          <li><strong>Ulteriori quadri internazionali e scolastici:</strong> Costituzione Italiana (artt. 2, 3, 9), Carta dei diritti fondamentali UE (art. 14), D.Lgs. 297/1994 (Testo Unico Istruzione), D.P.R. 275/1999 (Autonomia scolastica), Convenzione quadro del Consiglio d'Europa sull'IA (5 settembre 2024), Orientamenti etici della Commissione Europea per gli educatori (2022), Raccomandazione UNESCO sull'etica dell'IA (2021), Strategia Nazionale per l'IA 2024–2026 (AgID / DTD), Nota dei Dicasteri Vaticani <em>Antiqua et Nova</em> (gennaio 2025).</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</div>
+
+<api-shim></api-shim>
+<script>
+// ========== DATA ARRAYS (Backtick template literals for safe escaping) ==========
+
+const CASES_DATA = [
+  { id: 1, area: `Didattica`, risk: `consentito`, badge: `Consentito`, q: `Un docente di Storia dell'Arte genera con ChatGPT una bozza di lezione di 50 minuti sul Barocco cremonese, la rivede, corregge due date errate e la usa in classe.`, ans: `Pienamente lecito. Il docente agisce nella fase preparatoria senza immettere dati personali degli studenti e mantiene il controllo critico sui contenuti (human-in-the-loop).`, norm: `Art. 3 e 4 D.M. 215/2026; Rischio minimo AI Act` },
+  { id: 2, area: `Inclusione`, risk: `vietato`, badge: `Vietato`, q: `Una docente di sostegno copia l'intero PDF del PEI di uno studente con disabilità dentro un chatbot gratuito per ottenere una scheda semplificata.`, ans: `Vietato. Il PEI contiene dati sanitari e identificativi sensibilissimi di un minore (art. 9 GDPR). La condivisione su piattaforme non contrattualizzate viola GDPR e D.M. 215/2026.`, norm: `Art. 6 c. 11 e All. Tecnico D.M. 215/2026; Artt. 9 e 32 GDPR` },
+  { id: 3, area: `Inclusione`, risk: `consentito`, badge: `Consentito`, q: `Lo stesso docente descrive in modo totalmente astratto un profilo didattico («studente di seconda superiore con difficoltà nella decodifica di frasi subordinate») e chiede di semplificare un testo sul telaio jacquard.`, ans: `Consentito. Nessun dato personale o identificabile viene immesso; la tecnologia è usata per personalizzazione e inclusione sotto guida del docente.`, norm: `Art. 4 D.M. 215/2026; Principio di minimizzazione GDPR` },
+  { id: 4, area: `Didattica`, risk: `vietato`, badge: `Vietato`, q: `Un istituto installa una piattaforma di didattica a distanza che usa la webcam per rilevare automaticamente se gli studenti sembrano annoiati o distratti durante la lezione.`, ans: `Pratica vietata senza eccezioni. Il riconoscimento o l'inferenza delle emozioni nelle istituzioni educative è proibito dall'AI Act dal 2 febbraio 2025.`, norm: `Art. 5, par. 1, lett. f) AI Act; Art. 5 D.M. 215/2026` },
+  { id: 5, area: `Didattica`, risk: `vietato`, badge: `Vietato`, q: `Un insegnante carica i 25 temi d'italiano (con nome e cognome in intestazione) su un LLM per fargli assegnare i voti da 4 a 9 e li trascrive sul registro elettronico.`, ans: `Non conforme e vietato: trasferimento di dati personali (e possibili vissuti familiari sensibili), utilizzo di sistema non certificato per valutazione ad alto rischio e violazione dell'autonomia valutativa umana.`, norm: `Art. 6 e All. III AI Act; Art. 5 D.M. 215/2026; Linee guida MIM` },
+  { id: 6, area: `Didattica`, risk: `vietato`, badge: `Vietato`, q: `Un docente sospetta che una relazione sia stata scritta dall'IA, la incolla su un «AI Detector» gratuito online e, ottenuto «89% AI», mette 3 allo studente senza altre verifiche.`, ans: `Doppiamente scorretto: i detector non hanno validità probatoria (generano falsi positivi soprattutto con DSA o studenti stranieri) e incollare un testo altrui su un sito gratuito espone dati/opere senza base legale.`, norm: `Linee guida MIM (trasparenza e non discriminazione); GDPR` },
+  { id: 7, area: `Laboratori`, risk: `cautela`, badge: `Con cautele`, q: `In classe terza Sistema Moda gli studenti usano un generatore di immagini autorizzato dalla scuola per esplorare palette colore su bozzetti storici, usando nickname inventati come «Moda_01».`, ans: `Ammesso solo se il fornitore è vagliato (DPA art. 28 GDPR), gli accessi sono vere utenze pseudonimizzate con chiave cifrata custodita dalla scuola (cancellata a fine anno), c'è informativa alle famiglie e consenso scritto se minori di 14 anni.`, norm: `Art. 6 c. 10 D.M. 215/2026; Art. 8 GDPR / art. 2-quinquies Cod. Privacy` },
+  { id: 8, area: `Laboratori`, risk: `consentito`, badge: `Consentito`, q: `Un docente di Liuteria usa un tool IA autorizzato per generare un glossario bilingue italiano-inglese sui nomi storici delle parti del violino e dei solventi di verniciatura, e poi lo verifica prima di distribuirlo.`, ans: `Consentito. Strumento di supporto all'inclusione linguistica e alla didattica laboratoriale; nessun dato personale coinvolto e validazione tecnica del maestro liutaio garantita.`, norm: `Art. 3 e 4 D.M. 215/2026` },
+  { id: 9, area: `Laboratori`, risk: `cautela`, badge: `Con cautele`, q: `Al Liceo Artistico gli studenti realizzano un manifesto sociale utilizzando un'immagine generata con IA e rielaborata graficamente, ma la pubblicano sul sito della scuola senza alcuna dicitura.`, ans: `Carente sul piano della trasparenza. I contenuti sintetici o manipolati vanno marcati e segnalati come generati con supporto IA (oltre a rispettare la dichiarazione didattica di processo).`, norm: `Art. 50 AI Act; Art. 6 c. 3 D.M. 215/2026` },
+  { id: 10, area: `Laboratori`, risk: `vietato`, badge: `Vietato`, q: `Una docente del Liceo Musicale fotografa gli studenti mentre suonano e usa un'app IA di generazione video per creare un deepfake divertente da postare sui social scolastici senza consensi.`, ans: `Vietato. L'uso di volto e voce di minori per manipolazioni sintetiche richiede specifica base giuridica, consenso scritto dei genitori (o studente >=14 anni) ed esplicita marcatura.`, norm: `GDPR (dati biometrici/immagine minori); Art. 50 AI Act` },
+  { id: 11, area: `Laboratori`, risk: `consentito`, badge: `Consentito`, q: `Un professore di Design e Arredo proietta dal proprio PC in aula un'immagine generata con IA di una sedia ergonomica volutamente difettosa negli incastri per far individuare agli studenti gli errori strutturali.`, ans: `Pienamente consentito e ottima pratica didattica: l'uso è mediato dal docente (nessun account richiesto agli studenti), stimola il pensiero critico e la competenza tecnica reale.`, norm: `Art. 3 D.M. 215/2026; Linee guida MIM` },
+  { id: 12, area: `Didattica`, risk: `cautela`, badge: `Con cautele`, q: `Una classe di 15enni usa un chatbot di lingua inglese integrato nella piattaforma scolastica per fare conversazione orale prima dell'interrogazione.`, ans: `Ammesso come rischio limitato se il sistema è approvato dall'Istituto (art. 28 GDPR), segnala chiaramente che l'interlocutore è un bot (art. 50 AI Act), usa utenze pseudonimizzate e informa studenti e famiglie.`, norm: `Art. 50 AI Act; Art. 6 D.M. 215/2026; Art. 2-quinquies D.Lgs. 196/2003` },
+  { id: 13, area: `Segreteria`, risk: `cautela`, badge: `Con cautele`, q: `La segreteria adotta un nuovo registro elettronico dotato di modulo IA predittivo che segnala gli studenti «a rischio bocciatura o abbandono».`, ans: `Sistema ad alto rischio (orientamento/valutazione percorso formativo). Richiede verifica della conformità AI Act del fornitore, DPIA obbligatoria con il DPO, informativa trasparente e divieto di decisioni automatizzate.`, norm: `Art. 6 e All. III AI Act; Art. 35 GDPR; Art. 5 D.M. 215/2026` },
+  { id: 14, area: `Segreteria`, risk: `consentito`, badge: `Consentito`, q: `Il DSGA usa un assistente IA per strutturare la scaletta di un bando di gara PNRR inserendo solo il testo pubblico della norma e requisiti tecnici generici, senza nomi o dati sensibili.`, ans: `Consentito. Riduzione del rischio formale e supporto organizzativo lecito, ferma la verifica legale e amministrativa finale in capo al DSGA e al RUP.`, norm: `Linee guida MIM; Art. 3 D.M. 215/2026` },
+  { id: 15, area: `Segreteria`, risk: `vietato`, badge: `Vietato`, q: `Un assistente amministrativo carica su un chatbot pubblico un file Excel con i nominativi, codici fiscali e compensi del personale ATA per farsi calcolare le tabelle MOF.`, ans: `Gravemente vietato: diffusione non autorizzata di dati personali ed economici del personale verso server terzi (spesso extra-SEE) in assenza di contratto art. 28 GDPR.`, norm: `Artt. 28, 32 e 44–50 GDPR; Art. 6 D.M. 215/2026` },
+  { id: 16, area: `Didattica`, risk: `cautela`, badge: `Con cautele`, q: `Una scuola vuole attivare un software di sorveglianza automatizzata (proctoring) per rilevare sguardi o movimenti sospetti durante le prove scritte al computer.`, ans: `Alto rischio (All. III, punto 3, lett. d AI Act). Vietato se deduce emozioni o usa biometria non autorizzata; ammesso solo con sistema certificato ad alto rischio, DPIA, informativa preventiva e supervisione umana.`, norm: `Art. 6 e All. III AI Act; Art. 5 D.M. 215/2026; Art. 35 GDPR` },
+  { id: 17, area: `Segreteria`, risk: `vietato`, badge: `Vietato`, q: `Un istituto avvia un progetto sperimentale di tutoraggio IA in cinque classi ma decide di non registrarlo sulla Piattaforma Unica né di informare i rappresentanti delle famiglie.`, ans: `Non conforme al D.M. 215/2026, che impone la registrazione delle iniziative sull'apposito servizio digitale della Piattaforma Unica e il confronto con rappresentanze di studenti e famiglie.`, norm: `Art. 6 c. 4 lett. a) e Art. 7 D.M. 215/2026` },
+  { id: 18, area: `Inclusione`, risk: `consentito`, badge: `Consentito`, q: `Un docente usa la trascrizione automatica locale o istituzionale conforme per fornire appunti testuali immediati a uno studente ipoacusico durante una lezione di Storia della Musica.`, ans: `Pienamente consentito e fortemente raccomandato come misura di accessibilità e inclusione (art. 4 D.M. 215/2026), purché lo strumento sia approvato e conforme al GDPR.`, norm: `Art. 4 D.M. 215/2026; Principio di equità MIM` },
+  { id: 19, area: `Didattica`, risk: `consentito`, badge: `Consentito`, q: `Il docente chiede all'IA di generare 15 domande a scelta multipla su un argomento di fisica acustica, le stampa su carta e le corregge manualmente in classe.`, ans: `Consentito (rischio minimo). La generazione di materiali preparatori cartacei o offline valutati dall'umano non attiva gli obblighi dei sistemi di valutazione ad alto rischio.`, norm: `Linee guida MIM; Art. 3 D.M. 215/2026` },
+  { id: 20, area: `Segreteria`, risk: `vietato`, badge: `Vietato`, q: `Un gruppo di docenti utilizza abitualmente strumenti IA in classe senza aver svolto alcuna formazione su rischi, bias e privacy e senza che esista una policy d'istituto.`, ans: `Inadempimento normativo: l'obbligo di AI literacy per il personale è in vigore dal 2 febbraio 2025 (art. 4 AI Act) e ribadito dall'art. 6 c. 2 D.M. 215/2026.`, norm: `Art. 4 AI Act; Art. 6 c. 2 D.M. 215/2026` },
+  { id: 21, area: `Segreteria`, risk: `vietato`, badge: `Vietato`, q: `L'archivio che associa gli pseudonimi degli studenti («STR_2A_04») ai nomi reali viene lasciato su una chiavetta USB non cifrata in sala professori e conservato per tre anni.`, ans: `Violazione delle misure tecniche obbligatorie dell'Allegato Tecnico del D.M. 215/2026: l'archivio deve essere cifrato/protetto, accessibile solo a DS e docenti interessati e cancellato irreversibilmente a fine anno scolastico.`, norm: `Art. 6 c. 10 e All. Tecnico D.M. 215/2026; Art. 32 GDPR` },
+  { id: 22, area: `Didattica`, risk: `cautela`, badge: `Con cautele`, q: `Un docente personalizza e addestra un proprio assistente GPT/chatbot caricando materiali propri e impostando regole di valutazione automatica per ammettere gli studenti al livello successivo.`, ans: `Attenzione critica: modificando la finalità d'uso di un sistema generico per finalità di ammissione/valutazione ad alto rischio, il soggetto può assumere gli obblighi giuridici di «fornitore» secondo l'AI Act!`, norm: `Art. 25 AI Act (cambio di finalità da deployer a provider)` }
+];
+
+const CHECKLIST_ITEMS = [
+  `Ho definito prima l'obiettivo pedagogico o amministrativo (e non scelto il tool per moda).`,
+  `Ho verificato che il tool NON rientri nelle pratiche vietate dall'art. 5 AI Act (es. analisi emozioni o social scoring).`,
+  `Ho verificato se l'uso ricade nell'Allegato III (valutazione, ammissione, orientamento, proctoring) e garantito il controllo umano finale.`,
+  `Ho controllato con il Referente IA / DPO se il fornitore ha sottoscritto contratto art. 28 GDPR e opt-out dall'addestramento sui dati.`,
+  `Ho verificato che i server risiedano nello Spazio Economico Europeo o dispongano di garanzie valide artt. 44–50 GDPR.`,
+  `Ho previsto l'accesso degli studenti solo tramite utenze pseudonimizzate (art. 6 c. 10 D.M. 215/2026) con cancellazione a fine anno.`,
+  `Ho escluso l'inserimento di dati personali, PEI, PDP, diagnosi o voti identificabili nei prompt — art. 6 c. 11 D.M. 215/2026.`,
+  `Ho predisposto l'informativa chiara per studenti e famiglie (e consenso scritto per minori di 14 anni se basato su consenso).`,
+  `Ho previsto la marcatura/dichiarazione di trasparenza per i contenuti generati o manipolati (art. 50 AI Act).`,
+  `L'iniziativa è stata inserita nel censimento d'istituto e registrata sulla Piattaforma Unica (art. 7 D.M. 215/2026).`
+];
+
+const ACTIVITIES_DATA = [
+  { ind: `Moda`, title: `Scheda 1 · Sistema Moda: Dal costume storico alla collezione sostenibile (Critica dei bias visivi)`, durata: `4 ore`, classe: `Classe 4ª Sistema Moda`, fasi: `1) Ricerca storica in aula su tessuti e silhouette del '700; 2) Il docente proietta varianti generate con IA su prompt controllati; 3) Gli studenti individuano errori sartoriali, anacronismi e bias estetici; 4) Disegno tecnico e figurino manuale corretto.`, ruoloIA: `Generatore di contro-esempi visivi mediato dal docente per sviluppare occhio critico sartoriale.`, dati: `Nessun dato personale degli studenti; uso solo su postazione docente.`, evidenze: `Tavola comparativa annotata + figurino tecnico eseguito a mano + scheda di analisi errori IA.`, rubrica: [`Ripete acriticamente elementi visivi errati senza spiegare i vincoli sartoriali.`, `Individua alcuni errori macroscopici ma fatica a giustificarli tecnicamente.`, `Riconosce anacronismi, bias e limiti costruttivi proponendo soluzioni sartoriali valide.`, `Analizza con rigore tecnico-storico l'output sintetico e progetta un figurino autonomo esemplare.`] },
+  { ind: `Moda`, title: `Scheda 2 · Sistema Moda: Glossario multilingue e scheda merceologica inclusiva`, durata: `3 ore`, classe: `Classe 2ª Sistema Moda`, fasi: `1) Raccolta in laboratorio di 20 campioni di fibre naturali e sintetiche; 2) Con account pseudonimizzati in piccoli gruppi, richiesta di definizioni tecniche su 2 livelli linguistici; 3) Verifica sui manuali tessili di laboratorio; 4) Stampa del fascicolo di classe.`, ruoloIA: `Supporto alla semplificazione terminologica e traduzione tecnica (art. 4 D.M. 215/2026).`, dati: `Utenze pseudonimizzate d'istituto; zero dati personali nei prompt.`, evidenze: `Scheda merceologica verificata su fonti librarie + dichiarazione di trasparenza d'uso.`, rubrica: [`Accetta errori o allucinazioni terminologiche sui tessuti senza controllo.`, `Verifica solo in parte i termini tecnici con il manuale.`, `Corregge le imprecisioni dell'IA e produce un glossario chiaro e accessibile.`, `Integra con precisione dati reali di laboratorio, fonti verificate e formattazione inclusiva impeccabile.`] },
+  { ind: `Arredo`, title: `Scheda 3 · Design e Arredo: Analisi ergonomica e tenuta strutturale di sedute contemporanee`, durata: `4 ore`, classe: `Classe 4ª Design e Arredo`, fasi: `1) Analisi norme ergonomiche reali; 2) Confronto in plenaria tra concept impossibili generati dall'IA e progetti reali; 3) Modellazione CAD/manuale dei giunti corretti; 4) Presentazione orale.`, ruoloIA: `Stimolo al brainstorming divergente e rilevazione critica di errori di fisica e statica.`, dati: `Nessun dato personale; solo immagine proiettata o condivisa dal docente.`, evidenze: `Relazione sugli errori strutturali dell'output IA + tavola CAD con sezioni quotate.`, rubrica: [`Non distingue soluzioni estetiche irrealizzabili da giunti costruibili.`, `Rileva difetti evidenti ma non calcola le quote ergonomiche corrette.`, `Traduce lo spunto visivo in un progetto quotato realisticamente e costruibile.`, `Dimostra piena padronanza di ergonomia, materiali sostenibili e critica del mezzo digitale.`] },
+  { ind: `Arredo`, title: `Scheda 4 · Design e Arredo: Restauro conservativo e simulazione schede di stato di conservazione`, durata: `3 ore`, classe: `Classe 5ª Design e Arredo`, fasi: `1) Osservazione reale di un manufatto ligneo storico in laboratorio; 2) Uso dell'IA per generare una scaletta standard di scheda diagnostica (senza foto di persone); 3) Compilazione autonoma della diagnosi reale su essenze e tarli.`, ruoloIA: `Assistente di strutturazione documentale (bozza di schema tabellare).`, dati: `Nessun dato personale; solo terminologia tecnica sul legno.`, evidenze: `Scheda diagnostica completa compilata manualmente con rilievi reali di bottega.`, rubrica: [`Compila in modo generico senza collegare i rilievi al manufatto reale.`, `Usa lo schema in modo meccanico con termini imprecisi sulle patologie del legno.`, `Adatta lo schema al manufatto reale documentando essenze, incastri e interventi.`, `Produce una scheda di livello professionale con linguaggio conservativo impeccabile e trasparenza.`] },
+  { ind: `Artistico`, title: `Scheda 5 · Liceo Artistico: Fake news visive, marcatura art. 50 AI Act e iconografia digitale`, durata: `3 ore`, classe: `Classe 3ª Liceo Artistico`, fasi: `1) Lezione su art. 50 AI Act e marcatura dei contenuti sintetici; 2) Analisi visiva di 6 immagini (3 fotografiche/pittoriche reali e 3 generate); 3) Stesura di un decalogo di educazione civica visiva per la mostra d'istituto.`, ruoloIA: `Oggetto di studio critico e media literacy visiva.`, dati: `Immagini sintetiche neutre prive di volti reali di studenti o terzi.`, evidenze: `Dossier di decostruzione visiva + pannello espositivo con marcatura esplicita.`, rubrica: [`Non riconosce gli indicatori visivi né le norme sulla trasparenza.`, `Riconosce i casi più evidenti ma confonde gli obblighi dell'art. 50 AI Act.`, `Argomenta con precisione indicatori tecnici, rischi etici e obbligo di marcatura.`, `Elabora una critica visiva originale e giuridicamente fondata, pronta per il pubblico.`] },
+  { ind: `Artistico`, title: `Scheda 6 · Liceo Artistico: Dal testo poetico allo storyboard pittorico con rielaborazione personale`, durata: `5 ore`, classe: `Classe 4ª Liceo Artistico`, fasi: `1) Lettura di un testo letterario; 2) Esplorazione con account pseudonimizzato di 3 possibili composizioni cromatiche; 3) Scelta autoriale e realizzazione pittorica tradizionale su tela/cartoncino; 4) Dichiarazione d'uso IA.`, ruoloIA: `Esplorazione preliminare di inquadrature e contrasti tonali (bozza).`, dati: `Utenze pseudonimizzate d'istituto; zero volti o nomi nei prompt.`, evidenze: `Bozze annotate + opera pittorica manuale + dichiarazione di trasparenza.`, rubrica: [`Copia pedissequamente l'output digitale senza rielaborazione espressiva.`, `Apporta minime variazioni manuali senza motivare le scelte cromatiche.`, `Usa lo schizzo digitale solo come innesco, realizzando un elaborato personale coerente.`, `Mostra pieno dominio autoriale, tecnica pittorica matura e consapevolezza critica del processo.`] },
+  { ind: `Musicale`, title: `Scheda 7 · Liceo Musicale: Analisi comparata di strutture armoniche e guida all'ascolto inclusiva`, durata: `3 ore`, classe: `Classe 3ª Liceo Musicale`, fasi: `1) Ascolto in aula di due brani polifonici; 2) Uso mediato dal docente di un LLM per generare una guida all'ascolto semplificata e con glossario per BES; 3) Verifica dell'accuratezza musicologica sulle partiture reali in gruppo.`, ruoloIA: `Adattamento testuale multilingue e supporto inclusivo (art. 4 D.M. 215/2026).`, dati: `Nessun dato personale; uso su postazione docente con partiture di pubblico dominio.`, evidenze: `Guida all'ascolto corretta manualmente con annotazione degli errori dell'IA.`, rubrica: [`Non rileva errori armonici o storici generati dall'IA nella guida.`, `Corregge solo i termini più noti senza verificare sulla partitura.`, `Verifica puntualmente sulla partitura cadenze e modulazioni correggendo il testo.`, `Produce una guida all'ascolto inclusiva, musicologicamente rigorosa e ben strutturata.`] },
+  { ind: `Musicale`, title: `Scheda 8 · Liceo Musicale: Basi d'accompagnamento per improvvisazione e dibattito sul diritto d'autore`, durata: `4 ore`, classe: `Classe 5ª Liceo Musicale`, fasi: `1) Esercitazione dal vivo su progressioni armoniche con basi neutre preparate dal docente; 2) Discussione guidata su training musicale dei modelli GPAI e tutela dei compositori (art. 53 AI Act); 3) Composizione di una breve cadenza originale su carta pentagrammata.`, ruoloIA: `Generatore di stimoli ritmico-armonici di esercizio e caso studio sul copyright.`, dati: `Nessuna registrazione vocale/strumentale personale degli studenti caricata online.`, evidenze: `Partitura originale scritta a mano + saggio breve su copyright e musica IA.`, rubrica: [`Non collega la pratica musicale alle tutele del diritto d'autore.`, `Espone in modo generico i limiti del copyright senza riferimenti normativi.`, `Compone una cadenza coerente e analizza con chiarezza l'art. 53 AI Act.`, `Unisce eccellenza compositiva autonoma e riflessione etico-giuridica approfondita.`] },
+  { ind: `Liuteria`, title: `Scheda 9 · Scuola di Liuteria: Lessico internazionale di bottega e sicurezza delle vernici`, durata: `3 ore`, classe: `Classe 2ª Liuteria`, fasi: `1) Analisi schede di sicurezza reali di resine e solventi; 2) Creazione con utenze pseudonimizzate di flashcard terminologiche bilingue (IT/EN/JP/ES); 3) Validazione rigorosa da parte del docente di chimica e liuteria; 4) Stampa del prontuario di banco.`, ruoloIA: `Traduzione tecnica assistita e sintesi multilingue per l'inclusione internazionale.`, dati: `Utenze pseudonimizzate; solo testi tecnici privi di dati personali.`, evidenze: `Prontuario bilingue validato + registro delle correzioni terminologiche apportate.`, rubrica: [`Accetta traduzioni letterali errate di termini liutari specifici.`, `Corregge solo i termini italiani senza verificare quelli nelle altre lingue.`, `Valida e adatta i termini con attenzione ai rischi chimici e al lessico di bottega.`, `Realizza un prontuario bilingue impeccabile, sicuro e immediatamente usabile in laboratorio.`] },
+  { ind: `Liuteria`, title: `Scheda 10 · Scuola di Liuteria: Fisica acustica delle tavole armoniche e lettura critica di studi`, durata: `4 ore`, classe: `Classe 5ª Liuteria`, fasi: `1) Lettura di un articolo scientifico reale su modi vibrazionali (Chladni) dell'abete rosso; 2) Uso mediato dell'IA per estrarre una mappa concettuale preliminare; 3) Verifica sperimentale in laboratorio acustico e relazione finale autonoma.`, ruoloIA: `Supporto alla comprensione di testi scientifici complessi (pre-lettura).`, dati: `Solo articoli scientifici pubblici; nessun dato studente.`, evidenze: `Mappa verificata + relazione acustica con misure sperimentali raccolte in classe.`, rubrica: [`Confonde le ipotesi semplificate della mappa con i dati sperimentali reali.`, `Riporta dati corretti ma non confronta le formule o i termini fisici.`, `Confronta criticamente sintesi IA e misure acustiche reali evidenziando discrepanze.`, `Integra sperimentazione acustica, rigore fisico e uso trasparente dello strumento.`] }
+];
+
+const FLASHCARDS_DATA = [
+  // M1
+  { mod: `M1`, q: `Qual è la durata complessiva del corso di autoformazione IIS Stradivari e come si articola?`, a: `10 ore totali: 9 moduli formativi (9 ore) più 1 ora finale dedicata ad autoverifica (quiz, flashcard) e compilazione degli strumenti operativi.` },
+  { mod: `M1`, q: `Quali sono i 5 indirizzi dell'IIS «A. Stradivari» considerati nelle esemplificazioni del corso?`, a: `Sistema Moda, Design e Arredo, Liceo Artistico, Liceo Musicale e Scuola Internazionale di Liuteria.` },
+  { mod: `M1`, q: `Qual è la differenza metodologica cardine tra norma vincolante e buona pratica?`, a: `L'obbligo di legge è prescrittivo e sanzionabile (es. art. 5 AI Act, GDPR, D.M. 215/2026); la raccomandazione metodologica orienta la qualità didattica (es. uso mediato o dichiarazione d'uso).` },
+  { mod: `M1`, q: `Quale cambio di paradigma chiede la normativa alle scuole?`, a: `Passare dall'uso spontaneo e inconsapevole dell'IA al governo organizzato dei processi (governance, mappatura, formazione, supervisione).` },
+  { mod: `M1`, q: `Che cos'è la «Shadow AI» a scuola?`, a: `L'uso informale e non censito di chatbot gratuiti o app personali da parte di docenti, ATA o studenti, spesso con rischi di fuga di dati personali.` },
+  { mod: `M1`, q: `Qual è la regola aurea sul ruolo dell'IA nella relazione educativa?`, a: `L'IA è un assistente/moltiplicatore di competenze, mai un sostituto del docente né della relazione educativa.` },
+  // M2
+  { mod: `M2`, q: `Qual è il numero ufficiale del Regolamento europeo sull'IA (AI Act) e quando è entrato in vigore?`, a: `Regolamento (UE) 2024/1689 del 13 giugno 2024, entrato in vigore il 1° agosto 2024 con applicazione progressiva (6, 12, 24 e 36 mesi).` },
+  { mod: `M2`, q: `Quali obblighi dell'AI Act sono già applicabili dal 2 febbraio 2025?`, a: `Il divieto delle pratiche a rischio inaccettabile (art. 5) e l'obbligo di alfabetizzazione all'IA — AI literacy — per il personale (art. 4).` },
+  { mod: `M2`, q: `Che cosa è pienamente applicabile dal 2 agosto 2026 nell'AI Act?`, a: `Gli obblighi stringenti per i sistemi ad alto rischio dell'Allegato III (tra cui l'istruzione) e gli obblighi di trasparenza dell'art. 50.` },
+  { mod: `M2`, q: `Quali sono i 4 usi dell'IA nell'istruzione classificati ad alto rischio nell'Allegato III?`, a: `1) Accesso/ammissione/assegnazione agli istituti; 2) Valutazione dei risultati dell'apprendimento (anche per orientare); 3) Valutazione del livello d'istruzione adeguato; 4) Monitoraggio/proctoring durante gli esami.` },
+  { mod: `M2`, q: `Qual è la differenza tra Provider (fornitore) e Deployer (utilizzatore) nell'AI Act?`, a: `Il Provider sviluppa/immette sul mercato il sistema (obblighi tecnici, CE, training); la scuola è Deployer (utilizzatore sotto la propria autorità: istruzioni, supervisione umana, informative, qualità dati).` },
+  { mod: `M2`, q: `Quando una scuola deployer rischia di assumere gli obblighi del fornitore (art. 25 AI Act)?`, a: `Quando modifica sostanzialmente un sistema ad alto rischio o cambia la finalità di un tool generico destinandolo a un uso ad alto rischio (es. valutazione automatizzata).` },
+  // M3
+  { mod: `M3`, q: `Quali sono i due decreti MIM fondamentali per l'IA a scuola nel 2025–2026?`, a: `Il D.M. 166 del 9 agosto 2025 (con le Linee guida MIM pubblicate il 29 agosto 2025) e il D.M. 215 del 6 novembre 2026 con le prime indicazioni operative.` },
+  { mod: `M3`, q: `Che cosa stabilisce la Legge italiana n. 132 del 23 settembre 2025?`, a: `Fissa il principio antropocentrico (art. 1) conforme all'AI Act, designa AGID e ACN come autorità nazionali col Garante Privacy e delega il Governo a emanare decreti attuativi entro 12 mesi.` },
+  { mod: `M3`, q: `Quali sono i 5 principi inderogabili delle Linee guida MIM?`, a: `1) Centralità della persona; 2) Equità e non discriminazione; 3) Innovazione responsabile; 4) Sostenibilità (economica, ambientale, organizzativa); 5) Tutela dei diritti e sicurezza.` },
+  { mod: `M3`, q: `Che cosa prevede l'art. 7 del D.M. 215/2026 per il monitoraggio ministeriale?`, a: `Le scuole che usano soluzioni basate sull'IA devono registrare le iniziative avviate nell'apposito servizio digitale della Piattaforma Unica.` },
+  { mod: `M3`, q: `Chi vigila e chi coordina l'IA all'interno dell'istituzione scolastica?`, a: `Il Dirigente Scolastico ha la responsabilità primaria di governance, nomina il Referente IA (o Animatore Digitale), coinvolge Collegio Docenti, Consiglio d'Istituto e DPO.` },
+  { mod: `M3`, q: `Che cosa finanzia il D.M. 219/2025 citato nelle fonti?`, a: `Destina 100 milioni di euro di fondi PNRR alla formazione del personale scolastico sull'IA, fino a 50.000 euro per istituto senza cofinanziamento.` },
+  // M4
+  { mod: `M4`, q: `Qual è la soglia di età in Italia per il consenso digitale autonomo ai sensi del GDPR?`, a: `14 anni (art. 2-quinquies D.Lgs. 196/2003, rispetto ai 16 anni dello standard UE). Sotto i 14 anni occorre il consenso dei genitori quando la base è il consenso.` },
+  { mod: `M4`, q: `Che cosa impone l'art. 6, comma 10 del D.M. 215/2026 per gli accessi degli studenti?`, a: `L'accesso ai sistemi di IA (specie generativa) tramite utenze pseudonimizzate che impediscano al fornitore di risalire direttamente all'identità dello studente.` },
+  { mod: `M4`, q: `Chi può consultare la chiave di associazione degli pseudonimi e quando va cancellata?`, a: `Solo il Dirigente Scolastico e i docenti interessati; va custodita in archivi protetti/cifrati e cancellata irreversibilmente al termine di ciascun anno scolastico.` },
+  { mod: `M4`, q: `Perché pseudonimizzazione e nickname non equivalgono ad anonimizzazione?`, a: `Perché consentono la re-identificazione tramite chiave interna o tecniche analitiche delle piattaforme: restano quindi «dati personali» pienamente soggetti al GDPR.` },
+  { mod: `M4`, q: `Quali documenti sono assolutamente vietati nei prompt secondo l'art. 6 c. 11 D.M. 215/2026?`, a: `Nomi, foto, dati sanitari, diagnosi, certificazioni, PEI, PDP, verifiche identificabili e ogni documento contenente dati personali di studenti o colleghi.` },
+  { mod: `M4`, q: `Che cos'è la DPIA (art. 35 GDPR) e quando serve?`, a: `La Valutazione d'Impatto sulla protezione dei dati: è obbligatoria con il DPO prima di attivare sistemi IA ad alto rischio o trattamenti su larga scala di dati sensibili/minori.` },
+  // M5
+  { mod: `M5`, q: `Quali usi didattici sono classificati a rischio minimo dall'AI Act?`, a: `Brainstorming, bozze di lezioni, semplificazione testi, quiz preparatori su carta, mappe concettuali e glossari senza immissione di dati personali o valutazioni automatizzate.` },
+  { mod: `M5`, q: `Come supporta l'IA l'inclusione secondo l'art. 4 del D.M. 215/2026?`, a: `Personalizzazione dell'apprendimento, adattamento dei materiali su più livelli, traduzione multilingue e trascrizione automatica per accessibilità e BES/DSA.` },
+  { mod: `M5`, q: `Qual è un buon uso dell'IA negli indirizzi Moda e Design/Arredo?`, a: `Proiezione mediata dal docente di bozze o varianti per analizzare criticamente proporzioni, errori ergonomici o incastri irrealizzabili prima del disegno tecnico manuale.` },
+  { mod: `M5`, q: `Come può essere usata lecitamente l'IA nella Scuola di Liuteria?`, a: `Creazione di glossari tecnici multilingue (per studenti internazionali) su vernici, essenze e organi dello strumento, o pre-sintesi di articoli di acustica sotto guida del docente.` },
+  { mod: `M5`, q: `Che cosa può fare la segreteria scolastica con l'IA in modo conforme?`, a: `Predisporre bozze strutturate di atti, verificare la coerenza formale di capitolati e checklist documentali senza mai inserire dati personali, stipendi o codici fiscali nei chatbot pubblici.` },
+  { mod: `M5`, q: `Che cosa significa partire dal bisogno educativo e non dallo strumento?`, a: `Chiedersi quale problema didattico l'IA aiuta a risolvere: usarla «tanto per usarla» senza obiettivo pedagogico non è innovazione ma rumore.` },
+  // M6
+  { mod: `M6`, q: `Perché l'inferenza delle emozioni a scuola è sempre vietata (salvo motivi medici/sicurezza)?`, a: `L'art. 5 par. 1 lett. f) AI Act e l'art. 5 D.M. 215/2026 proteggono la sfera intima degli studenti da sorveglianza emotiva automatizzata e classificazioni discriminatorie.` },
+  { mod: `M6`, q: `Perché la valutazione automatizzata pura è illegittima nella scuola italiana?`, a: `Perché la valutazione è atto umano ad alto rischio (All. III AI Act): l'IA non può sostituire il giudizio pedagogico, professionale e responsabile del docente.` },
+  { mod: `M6`, q: `Quali sono i due rischi principali nell'uso degli AI Detector sui temi degli studenti?`, a: `1) Alto tasso di falsi positivi (penalizzano stili regolari, DSA o studenti NAI); 2) Violazione privacy nel caricare testi altrui su siti gratuiti non contrattualizzati.` },
+  { mod: `M6`, q: `Che cosa sono le allucinazioni e i bias di un modello linguistico?`, a: `Le allucinazioni sono informazioni inventate ma esposte con tono plausibile; i bias sono distorsioni discriminatorie ereditate dai dati di addestramento.` },
+  { mod: `M6`, q: `Che cos'è la delega cognitiva degli studenti e come si previene?`, a: `È l'abitudine di far svolgere i compiti interamente all'IA perdendo capacità di scrittura e ragionamento; si previene con compiti autentici, osservazione del processo e colloqui orali.` },
+  { mod: `M6`, q: `Che cosa ha disposto il Garante Privacy con la deliberazione n. 797 del 30 dicembre 2025?`, a: `Ha incluso l'utilizzo degli strumenti di IA in ambito scolastico tra gli obiettivi delle attività ispettive condotte anche tramite la Guardia di Finanza.` },
+  // M7
+  { mod: `M7`, q: `Che cosa impone l'art. 50 dell'AI Act per i contenuti sintetici e i chatbot?`, a: `L'utente deve sapere di interagire con una macchina; immagini, audio, video e deepfake generati devono essere marcati meccanicamente e dichiarati come artificiali.` },
+  { mod: `M7`, q: `Un testo o un'immagine creata con un solo prompt è automaticamente protetta da copyright?`, a: `No: la tutela autoriale richiede un apporto creativo umano originale significativo; il mero output automatizzato privo di intervento umano creativo può non essere protetto e dipende anche dai termini del fornitore.` },
+  { mod: `M7`, q: `Quali diritti hanno famiglie e studenti per l'art. 6 c. 3–4 D.M. 215/2026?`, a: `Informativa in linguaggio chiaro su strumenti, finalità e limiti; confronto con le rappresentanze; canali dedicati (es. email) per chiarimenti o segnalazioni di bias.` },
+  { mod: `M7`, q: `Quali tre scenari conviene distinguere nel Regolamento d'Istituto sull'IA?`, a: `1) Usi tassativamente vietati; 2) Usi consentiti liberamente (senza dati personali); 3) Usi ammessi con supervisione del docente e dichiarazione di trasparenza.` },
+  { mod: `M7`, q: `Cosa deve contenere la Dichiarazione di Trasparenza di uno studente?`, a: `Strumento autorizzato utilizzato, funzione svolta dall'IA, prompt/parametri principali (senza dati personali) e descrizione esplicita dell'apporto umano originale.` },
+  { mod: `M7`, q: `Che cosa prevede l'art. 53 AI Act per i fornitori GPAI rispetto al diritto d'autore?`, a: `Obbligo di implementare una policy conforme al copyright UE e pubblicare una sintesi dei dati usati per l'addestramento.` },
+  // M8
+  { mod: `M8`, q: `Posso far accedere gli studenti a un chatbot con il loro nome e cognome se uso un tool gratuito senza contratto?`, a: `No: viola l'art. 28 GDPR, l'art. 6 c. 10 D.M. 215/2026 (obbligo utenze pseudonimizzate) e le norme sui trasferimenti dati extra-SEE.` },
+  { mod: `M8`, q: `Posso proiettare in aula sul mio schermo un output generato dall'IA per analizzarne gli errori con gli studenti?`, a: `Sì: è una delle modalità più sicure e raccomandate perché evita l'apertura di account agli studenti e mantiene il docente come mediatore critico.` },
+  { mod: `M8`, q: `Se un assistente vocale aiuta uno studente straniero in classe di Liuteria, è un sistema ad alto rischio?`, a: `No, se usato come traduttore/supporto linguistico senza valutare l'apprendimento o profilare lo studente; richiede però trasparenza e tool conforme al GDPR.` },
+  { mod: `M8`, q: `Un'app di proctoring che monitora le pupille degli studenti durante un test è neutra?`, a: `No: tratta dati biometrici altamente sensibili e ricade nella fascia ad alto rischio (All. III AI Act), richiedendo certificazione, DPIA, consenso/base legale e controllo umano.` },
+  { mod: `M8`, q: `Posso far correggere matematicamente una verifica a un chatbot inserendo solo i numeri senza nomi?`, a: `Solo come ausilio preliminare di controllo errori da parte del docente, ma la valutazione finale e l'attribuzione del voto restano sempre responsabilità esclusiva dell'insegnante.` },
+  { mod: `M8`, q: `È sufficiente raccogliere un'autorizzazione generica delle famiglie a inizio anno per qualsiasi futuro uso IA?`, a: `No: quando è richiesto il consenso per trattamenti specifici (specie con dati sensibili o minori di 14 anni), esso deve essere specifico, informato ed esplicito.` },
+  // M9
+  { mod: `M9`, q: `Qual è il primo passo della Checklist di conformità prima di usare un tool IA?`, a: `Definire l'obiettivo didattico/organizzativo e verificare che lo strumento non rientri nelle pratiche vietate (art. 5 AI Act).` },
+  { mod: `M9`, q: `Quali elementi non possono mancare nell'Informativa alle famiglie?`, a: `Elenco finalità, garanzia di controllo umano, uso di utenze pseudonimizzate, divieto inserimento dati personali e canale dedicato per segnalazioni/diritti.` },
+  { mod: `M9`, q: `Quali livelli deve avere la rubrica valutativa delle attività didattiche conformi?`, a: `4 livelli progressivi che valutino la competenza disciplinare reale, il controllo critico degli output IA e la trasparenza sul processo creativo.` },
+  { mod: `M9`, q: `Cosa va verificato con il DSGA nei capitolati di acquisto di software scolastici?`, a: `Presenza di funzionalità IA integrate, certificazione AI Act se ad alto rischio, nomina ex art. 28 GDPR, localizzazione server SEE e garanzia di assenza di training sui dati scolastici.` },
+  { mod: `M9`, q: `Dove devono essere registrate le iniziative IA avviate dall'IIS Stradivari?`, a: `Nell'apposito servizio digitale della Piattaforma Unica del MIM (art. 7 D.M. 215/2026).` },
+  { mod: `M9`, q: `Entro quando devono essere cancellate le tabelle di associazione degli pseudonimi studenteschi?`, a: `Irreversibilmente al termine di ciascun anno scolastico (Allegato Tecnico D.M. 215/2026).` }
+];
+
+const QUIZ_DATA = {
+  M1: [
+    { q: `Qual è la struttura oraria del presente percorso di autoformazione dell'IIS «A. Stradivari»?`, opts: [`5 ore complessive senza verifica`, `9 moduli formativi (9 ore) + 1 ora finale = 10 ore`, `12 moduli da 2 ore ciascuno`, `Solo 2 ore asincrone facoltative`], ans: 1, exp: `Il corso è strutturato in 9 moduli formativi (9 ore) più 1 ora finale di verifica integrata e strumenti operativi, per un totale di 10 ore.` },
+    { q: `Che cosa distingue in modo netto un obbligo di legge da una raccomandazione metodologica?`, opts: [`Non vi è alcuna differenza giuridica`, `L'obbligo di legge è prescrittivo e sanzionabile (es. AI Act, GDPR, D.M. 215/2026); la raccomandazione orienta la buona prassi didattica`, `Le raccomandazioni prevalgono sui regolamenti UE`, `Solo i dirigenti sono tenuti agli obblighi di legge`], ans: 1, exp: `Le norme vincolanti impongono divieti e adempimenti precisi; le scelte metodologiche (es. formato della consegna) supportano l'efficacia educativa.` },
+    { q: `Perché l'IIS Stradivari richiede un'attenzione specifica oltre ai soli testi scritti?`, opts: [`Perché nei 5 indirizzi (Moda, Arredo, Artistico, Musicale, Liuteria) l'IA impatta immagini, 3D, audio e lessico tecnico`, `Perché l'istituto è esentato dal GDPR`, `Perché usa solo fogli di calcolo`, `Perché non ha studenti minorenni`], ans: 0, exp: `Gli indirizzi artistici, musicali e artigianali usano strumenti multimodali, ponendo questioni specifiche su copyright, marcatura e manualità autentica.` },
+    { q: `Da quando è giuridicamente applicabile l'obbligo di alfabetizzazione all'IA (AI literacy, art. 4 AI Act)?`, opts: [`Dal 2 agosto 2028`, `Dal 2 febbraio 2025`, `Solo dopo il 2030`, `È sempre facoltativo per le scuole`], ans: 1, exp: `L'art. 4 AI Act è divenuto applicabile il 2 febbraio 2025 contestualmente ai divieti dell'art. 5.` },
+    { q: `Che cosa si intende per «governo dei processi» rispetto all'uso spontaneo dell'IA?`, opts: [`Vietare qualsiasi computer in aula`, `Mappare strumenti, definire policy, formare il personale e mantenere la supervisione umana`, `Lasciare che ogni docente usi app personali senza limiti`, `Delegare tutto a un fornitore esterno senza controlli`], ans: 1, exp: `Governare l'IA significa censire, regolare, formare e controllare costantemente strumenti e dati trattati.` }
+  ],
+  M2: [
+    { q: `Quale fascia dell'AI Act (Reg. UE 2024/1689) vieta l'inferenza delle emozioni nelle istituzioni educative?`, opts: [`Rischio minimo`, `Rischio limitato (art. 50)`, `Rischio inaccettabile — pratiche vietate (art. 5)`, `Esenzione totale per ricerca`], ans: 2, exp: `L'art. 5 par. 1 lett. f) vieta i sistemi per inferire le emozioni nei luoghi di lavoro e nelle istituzioni educative (salvo motivi medici o di sicurezza).` },
+    { q: `Quale tra queste attività scolastiche rientra nei sistemi ad ALTO RISCHIO (Allegato III, punto 3 AI Act)?`, opts: [`Creare una scaletta di lezione per il docente`, `Sistemi che valutano i risultati dell'apprendimento o monitorano comportamenti vietati agli esami`, `Tradurre un glossario pubblico di falegnameria`, `Filtrare lo spam della posta elettronica`], ans: 1, exp: `L'Allegato III qualifica ad alto rischio ammissione/accesso, valutazione dei risultati/orientamento, determinazione del livello educativo e proctoring esami.` },
+    { q: `Quale ruolo giuridico ricopre l'istituzione scolastica rispetto ai sistemi IA adottati?`, opts: [`Esclusivamente importatore hardware`, `Deployer (utilizzatore professionale sotto la propria autorità)`, `Consumatore privato esente da obblighi`, `Autorità di sorveglianza europea`], ans: 1, exp: `Ex art. 3 n. 4 AI Act, la scuola è un deployer e deve rispettare istruzioni d'uso, qualità dei dati, informative, formazione e supervisione umana.` },
+    { q: `Qual è la data di piena applicabilità per i sistemi ad alto rischio dell'Allegato III nell'AI Act?`, opts: [`2 febbraio 2025`, `2 agosto 2025`, `2 agosto 2026`, `1 gennaio 2024`], ans: 2, exp: `Il 2 agosto 2026 segna i 24 mesi dall'entrata in vigore e rende pienamente applicabili gli obblighi dei sistemi ad alto rischio dell'All. III.` },
+    { q: `Qual è la sanzione massima teorica prevista dall'art. 99 AI Act per la violazione delle pratiche vietate (art. 5)?`, opts: [`500.000 euro`, `7,5 milioni o 1% del fatturato`, `15 milioni o 3% del fatturato`, `35 milioni di euro o 7% del fatturato mondiale annuo`], ans: 3, exp: `Le pratiche vietate comportano il tetto sanzionatorio più severo: fino a 35 milioni di euro o il 7% del fatturato annuo globale.` }
+  ],
+  M3: [
+    { q: `Quale decreto ministeriale ha introdotto le prime indicazioni operative sull'IA a scuola attuando il D.M. 166/2025?`, opts: [`D.M. 215 del 6 novembre 2026`, `D.M. 10 del 1998`, `Regolamento CE 1995`, `Circolare 1/2010`], ans: 0, exp: `Il D.M. 215 del 6 novembre 2026 dà attuazione operativa al D.M. 166/2025 e alle Linee guida MIM del 29 agosto 2025.` },
+    { q: `Che cosa prevede l'art. 7 del D.M. 215/2026 per la tracciabilità ministeriale?`, opts: [`L'invio di raccomandate cartacee mensili`, `La registrazione delle iniziative IA avviate nell'apposito servizio digitale della Piattaforma Unica`, `La pubblicazione dei voti su social pubblici`, `Nessun monitoraggio`], ans: 1, exp: `L'art. 7 D.M. 215/2026 istituisce il monitoraggio tramite registrazione delle iniziative nel servizio digitale dedicato della Piattaforma Unica.` },
+    { q: `Quali autorità nazionali sono designate dalla Legge 132/2025 per la governance e vigilanza sull'IA in Italia?`, opts: [`Solo le Camere di Commercio`, `AGID e ACN in raccordo con il Garante Privacy`, `Esclusivamente la SIAE`, `I singoli Consigli di Classe`], ans: 1, exp: `La Legge 132/2025 affida ad AGID (Agenzia per l'Italia Digitale) e ACN (Agenzia per la Cybersicurezza Nazionale) la governance, coordinandosi col Garante Privacy.` },
+    { q: `Quali sono i cinque principi inderogabili delle Linee guida MIM?`, opts: [`Velocità, automazione, profitto, segretezza, sostituzione`, `Centralità della persona, equità e non discriminazione, innovazione responsabile, sostenibilità, tutela diritti e sicurezza`, `Libero mercato, deregolazione, profilazione, cloud libero, delega`, `Solo risparmio economico e riduzione ore docenti`], ans: 1, exp: `I 5 principi MIM richiamano artt. 2, 3, 9 Cost. e art. 14 Carta dei diritti fondamentali UE e sono requisiti vincolanti per ogni progetto.` },
+    { q: `Qual è il ruolo del DPO (Responsabile della Protezione dei Dati) nelle decisioni scolastiche sull'IA?`, opts: [`Nessuno, riguarda solo le banche`, `Va coinvolto per verificare fornitori extra-SEE, redigere DPIA e aggiornare registro trattamenti e informative`, `Sostituisce il Collegio Docenti nella didattica`, `Assegna i voti di condotta`], ans: 1, exp: `Il coinvolgimento del DPO è imprescindibile per valutazione fornitori, DPIA art. 35 GDPR e adempimenti privacy.` }
+  ],
+  M4: [
+    { q: `Qual è l'età minima in Italia per esprimere autonomamente il consenso al trattamento dati nei servizi digitali (art. 2-quinquies D.Lgs. 196/2003)?`, opts: [`12 anni`, `14 anni`, `16 anni`, `21 anni`], ans: 1, exp: `L'Italia ha fissato a 14 anni la soglia del consenso digitale autonomo (sotto i 14 anni occorre quello dei genitori quando la base giuridica è il consenso).` },
+    { q: `Che cosa impone l'art. 6, comma 10 del D.M. 215/2026 per l'accesso degli studenti ai sistemi di IA generativa?`, opts: [`L'uso dello SPID personale o carta di credito`, `L'utilizzo di utenze pseudonimizzate`, `La creazione di profili social pubblici`, `L'accesso libero senza tracciamento alcuno`], ans: 1, exp: `Gli studenti devono accedere con utenze pseudonimizzate che impediscano al fornitore di risalire direttamente alla loro identità.` },
+    { q: `Quando deve essere cancellata l'associazione tra pseudonimo e identità reale dello studente (All. Tecnico D.M. 215/2026)?`, opts: [`Dopo 10 anni`, `Irreversibilmente al termine di ciascun anno scolastico`, `Mai`, `Ogni 5 anni`], ans: 1, exp: `L'Allegato Tecnico prescrive la conservazione in archivi protetti/cifrati e la cancellazione irreversibile a fine anno scolastico.` },
+    { q: `Perché l'uso di un semplice nickname non rende automaticamente «anonimo» il trattamento ai sensi del GDPR?`, opts: [`Perché le grandi piattaforme possono comunque re-identificare l'utente tramite analisi e metadati`, `Perché i nickname sono vietati dal Codice della Strada`, `Perché il GDPR si applica solo ai numeri di telefono`, `In realtà il nickname rende sempre anonimo ogni dato`], ans: 0, exp: `Finché esiste possibilità di re-identificazione (diretta o indiretta), il dato resta un dato personale tutelato dal GDPR.` },
+    { q: `Quale dei seguenti documenti NON va mai caricato nei prompt di un sistema IA generativo?`, opts: [`Una poesia di pubblico dominio`, `Un PEI, un PDP o una diagnosi clinica di uno studente`, `La trama generica di un'opera lirica`, `I nomi delle note della scala maggiore`], ans: 1, exp: `L'art. 6 c. 11 e l'Allegato Tecnico del D.M. 215/2026 vietano espressamente il caricamento di documenti con dati personali, PEI, PDP, certificazioni o verifiche identificabili.` }
+  ],
+  M5: [
+    { q: `Quale uso dell'IA da parte del docente è pienamente lecito e classificato a rischio minimo?`, opts: [`Valutare automaticamente l'intero esame di Stato`, `Generare bozze di lezioni, mappe e quiz cartacei senza dati personali, validandoli poi criticamente`, `Rilevare l'ansia degli alunni in webcam`, `Inserire i codici fiscali dei colleghi in un prompt pubblico`], ans: 1, exp: `La fase preparatoria e la progettazione didattica senza dati personali e sotto controllo umano sono usi leciti a rischio minimo.` },
+    { q: `Come valorizza l'art. 4 del D.M. 215/2026 l'IA per l'inclusione?`, opts: [`Sostituendo l'insegnante di sostegno`, `Promuovendo personalizzazione, semplificazione testi, trascrizione automatica e traduzione multilingue`, `Escludendo gli studenti fragili`, `Automatizzando le bocciature`], ans: 1, exp: `L'art. 4 incoraggia strumenti inclusivi per adattamento materiali, accessibilità e multilinguismo sotto supervisione umana.` },
+    { q: `Nell'indirizzo Moda o Design/Arredo, qual è un impiego didatticamente efficace dell'IA?`, opts: [`Far stampare l'output IA senza leggerlo`, `Analizzare criticamente in classe errori costruttivi, proporzioni o incastri irrealizzabili in bozze generate dall'IA`, `Caricare le foto personali degli studenti per creare manichini`, `Sostituire del tutto i laboratori manuali`], ans: 1, exp: `Usare gli errori o i limiti dell'IA come oggetto di critica tecnica rafforza le competenze professionali reali degli studenti.` },
+    { mod: `M5`, q: `Qual è la corretta modalità di lavoro per un docente del Liceo Musicale con partiture e ascolti?`, opts: [`Creare guide all'ascolto semplificate verificandone l'esattezza musicologica sulla partitura reale`, `Affidare all'app il voto di esecuzione strumentale`, `Analizzare le emozioni degli esecutori con telecamera`, `Caricare registrazioni private senza consenso`], ans: 0, exp: `L'adattamento inclusivo di guide all'ascolto con verifica umana rigorosa è un'ottima pratica conforme.` },
+    { q: `Cosa può fare la segreteria scolastica con strumenti IA conformi?`, opts: [`Elaborare bozze di atti formali e controllare coerenza di checklist senza immettere dati personali`, `Inviare l'elenco completo dei salari del personale a chat pubbliche`, `Delegare alla macchina la firma digitale dei mandati`, `Ignorare le clausole art. 28 GDPR nei bandi`], ans: 0, exp: `L'IA è una leva organizzativa per standardizzare procedure e ridurre errori formali, proteggendo sempre i dati personali.` }
+  ],
+  M6: [
+    { q: `Perché gli «AI Detector» non devono essere usati come prova per sanzionare o bocciare uno studente?`, opts: [`Perché sono troppo lenti`, `Perché producono falsi positivi/negativi statistici e non hanno valore probatorio né base privacy per caricare elaborati altrui`, `Perché sono vietati solo negli USA`, `Perché costano troppo`], ans: 1, exp: `I detector stimano solo la prevedibilità statistica del testo e discriminano spesso testi regolari di studenti stranieri o con DSA.` },
+    { q: `Quando un'app di videosorveglianza o analisi facciale viola l'art. 5 AI Act a scuola?`, opts: [`Quando deduce lo stato emotivo (noia, rabbia, attenzione) di studenti o lavoratori o fa scraping di volti`, `Solo se è in bianco e nero`, `Mai, se l'app è gratuita`, `Solo il sabato`], ans: 0, exp: `Il riconoscimento emotivo in ambito educativo e lo scraping facciale indiscriminato sono pratiche vietate dall'art. 5 AI Act.` },
+    { q: `Qual è il rischio specifico dell'«effetto allucinazione» negli LLM?`, opts: [`Il computer si spegne`, `Il modello genera citazioni, date o norme inesistenti presentandole in modo molto convincente`, `Il monitor cambia colore`, `Il file viene compresso`], ans: 1, exp: `Per natura probabilistica, gli LLM possono inventare fatti, sentenze o bibliografie: la verifica delle fonti da parte del docente è sempre obbligatoria.` },
+    { q: `Che cosa rischia un docente che usa un LLM gratuito dal proprio smartphone inserendo temi personali sugli alunni?`, opts: [`Nulla, perché usa il telefono privato`, `Violazione del GDPR (trasferimento illecito di dati di minori) e possibile responsabilità disciplinare/civile`, `Solo un rallentamento del Wi-Fi`, `Premio per l'innovazione`], ans: 1, exp: `La Shadow AI con dati personali degli studenti espone il titolare e il dipendente a violazioni GDPR e contestazioni del Garante/famiglie.` },
+    { q: `Che cosa prevede la deliberazione del Garante Privacy n. 797 del 30 dicembre 2025?`, opts: [`L'abolizione del GDPR nelle scuole`, `Attività ispettive anche tramite Guardia di Finanza sull'utilizzo degli strumenti di IA in ambito scolastico`, `L'obbligo di usare solo chatbot statunitensi`, `La chiusura dei laboratori artistici`], ans: 1, exp: `Il Garante ha inserito l'uso scolastico dell'IA nel piano ispettivo per verificare liceità, informative, DPIA e tutela dei minori.` }
+  ],
+  M7: [
+    { q: `Che cosa prescrive l'art. 50 AI Act per immagini, audio o video generati o manipolati artificialmente?`, opts: [`Nessun obbligo se sono belli`, `Marcatura meccanicamente leggibile e chiara riconoscibilità come contenuti generati artificialmente`, `Divieto assoluto di visualizzazione`, `Obbligo di stampa su carta`], ans: 1, exp: `L'art. 50 impone trasparenza e marcatura rilevabile per i contenuti sintetici e per l'interazione con chatbot.` },
+    { q: `Quali elementi deve garantire l'art. 6 c. 3–4 del D.M. 215/2026 nei confronti di famiglie e studenti?`, opts: [`Silenzio amministrativo`, `Linguaggio chiaro su finalità/capacità/limiti, confronto con le rappresentanze e canali dedicati per segnalazioni`, `Solo un avviso orale informale`, `Invio dei codici sorgente`], ans: 1, exp: `La trasparenza attiva comprende informative accessibili, dialogo con rappresentanze e un canale (es. email) per chiarimenti o reclami su bias.` },
+    { q: `Un'opera realizzata solo con un prompt istantaneo senza apporto creativo umano gode automaticamente di pieno diritto d'autore?`, opts: [`Sì, sempre`, `No: la tutela richiede un'impronta creativa umana originale significativa e va distinta dall'automatismo puro`, `Solo se è in formato PDF`, `Spetta al server Wi-Fi`], ans: 1, exp: `Il diritto d'autore tradizionale tutela la creazione intellettuale umana; la semplice generazione automatica priva di rielaborazione autoriale è giuridicamente problematica.` },
+    { q: `Perché è utile allegare una «Dichiarazione di trasparenza» alle consegne creative degli studenti?`, opts: [`Per burocrazia fine a se stessa`, `Per educare all'onestà intellettuale, tracciare il processo creativo reale e distinguere apporto umano e ausilio IA`, `Per impedire l'uso della biblioteca`, `Per sostituire il registro elettronico`], ans: 1, exp: `La dichiarazione valorizza il processo di rielaborazione umana e previene la delega cognitiva passiva.` },
+    { q: `Dove vanno integrate le regole scolastiche sull'IA a livello di istituto?`, opts: [`Solo su un foglietto in portineria`, `Nel Regolamento d'Istituto e nel PTOF, in coerenza con il Piano di Formazione e le policy digitali`, `Solo sui profili social personali dei docenti`, `Non vanno scritte`], ans: 1, exp: `Le Linee guida MIM richiedono l'integrazione organica nel PTOF, nel Regolamento e nelle policy digitali d'istituto.` }
+  ],
+  M8: [
+    { q: `Se proietto dal mio PC un dialogo con un chatbot in aula per fare esercitare i ragazzi nel debate, devo far creare account agli studenti?`, opts: [`Sì, è obbligatorio`, `No, la mediazione diretta dal PC del docente è più sicura ed evita raccolta di dati degli alunni`, `Solo se hanno più di 18 anni`, `Solo se pagano l'abbonamento`], ans: 1, exp: `L'uso mediato dal docente sul proprio dispositivo riduce a zero l'esposizione dei dati degli studenti.` },
+    { q: `In Liuteria, posso usare un tool approvato con utenze pseudonimizzate per creare esercizi lessicali multilingue?`, opts: [`Sì, è un uso conforme e inclusivo (art. 4 D.M. 215/2026) se non si immettono dati personali`, `No, l'IA è vietata nelle lingue`, `Solo in latino`, `Solo senza informativa alle famiglie`], ans: 0, exp: `Il supporto al multilinguismo inclusivo tramite utenze pseudonimizzate e tool conformi è espressamente promosso.` },
+    { q: `Se una piattaforma di registro elettronico attiva una funzione che assegna automaticamente un punteggio di partecipazione guardando i volti in webcam, posso usarla?`, opts: [`Sì, se velocizza i consigli di classe`, `No: integra inferenza emotiva/biometria vietata dall'art. 5 AI Act e dall'art. 5 D.M. 215/2026`, `Sì, se lo decide un solo docente`, `Sì, solo al biennio`], ans: 1, exp: `Ogni analisi automatizzata di espressioni facciali per dedurre coinvolgimento o stati emotivi a scuola è proibita.` },
+    { q: `Una studentessa di 13 anni deve usare una piattaforma IA che richiede creazione di account individuale con consenso: chi firma?`, opts: [`La studentessa da sola`, `I genitori / esercenti la responsabilità genitoriale con consenso esplicito e informato`, `Il compagno di banco`, `Nessuno`], ans: 1, exp: `Sotto i 14 anni in Italia il consenso al trattamento dei dati digitali richiede l'autorizzazione dei genitori.` },
+    { q: `Un docente può caricare un verbale di Consiglio di Classe con voti e note disciplinari per farlo riassumere a un chatbot gratuito?`, opts: [`Sì, risparmia tempo`, `No: violazione grave della riservatezza e del GDPR (dati personali e valutativi di minori su terzi non autorizzati)`, `Sì, se cancella la chat dopo 5 minuti`, `Sì, se usa la modalità scura`], ans: 1, exp: `I verbali contengono dati personali e valutativi protetti: non vanno mai immessi su chatbot esterni non contrattualizzati.` }
+  ],
+  M9: [
+    { q: `Quale verifica va fatta PRIMA di inserire un software IA nei capitolati di acquisto della scuola?`, opts: [`Solo il colore dell'interfaccia`, `Verifica di conformità AI Act/GDPR, clausola art. 28 GDPR, localizzazione server SEE e divieto training sui dati`, `Che abbia il logo più noto`, `Che non preveda log di funzionamento`], ans: 1, exp: `La conformità dipende dalla selezione rigorosa dei fornitori e dalle garanzie contrattuali esatte nei capitolati.` },
+    { q: `Qual è lo scopo della rubrica valutativa a 4 livelli nelle 10 schede didattiche dell'IIS Stradivari?`, opts: [`Valutare quanto è bravo il software`, `Valutare la reale padronanza disciplinare, la critica degli errori IA e la trasparenza del processo umano`, `Premiare chi copia meglio i prompt`, `Eliminare le prove pratiche`], ans: 1, exp: `Le rubriche valutano il processo umano autentico, la competenza tecnica e il controllo critico dell'output.` },
+    { q: `Chi deve figurare come contatto per le segnalazioni nell'informativa ex art. 6 D.M. 215/2026?`, opts: [`Un indirizzo generico di un social network`, `Un canale istituzionale dedicato della scuola (es. email) e i riferimenti del Titolare/DPO`, `Il numero privato di uno studente`, `Nessuno`], ans: 1, exp: `Il D.M. 215/2026 chiede canali specifici per richieste di chiarimento e segnalazione di malfunzionamenti o distorsioni.` },
+    { q: `In una scheda didattica conforme per il Liceo Artistico o Sistema Moda, dove avviene la produzione artistica/sartoriale valutata?`, opts: [`Esclusivamente con un clic automatico`, `Nella rielaborazione manuale, progettuale e critica svolta dallo studente in laboratorio`, `Sui profili privati degli studenti`, `Senza alcuna consegna`], ans: 1, exp: `L'IA può solo generare spunti o contro-esempi preparatori; la competenza valutata resta l'elaborazione umana autentica.` },
+    { q: `Se durante la verifica con la Checklist emerge che un tool invia dati extra-SEE senza garanzie né art. 28 GDPR, cosa bisogna fare?`, opts: [`Usarlo di nascosto`, `Non adottare lo strumento per attività con dati personali e consultare il DPO/Dirigente`, `Cancellare l'informativa`, `Chiedere agli studenti di usare email false personali`], ans: 1, exp: `Senza garanzie GDPR e DPO, lo strumento non può essere adottato per trattare dati scolastici.` }
+  ]
+};
+
+const PODCAST_LINES = [
+  { spk: `Elena (Docente IIS Stradivari)`, txt: `Benvenuti a questo episodio integrativo del corso di autoformazione per i docenti dell'IIS Stradivari di Cremona. Sono Elena e oggi dialoghiamo con Marco, formatore ed esperto di normativa scolastica sull'intelligenza artificiale.` },
+  { spk: `Marco (Formatore ed Esperto IA)`, txt: `Grazie Elena. L'obiettivo di questi quindici minuti è mettere ordine tra paura e entusiasmo: capire con serenità che cosa la legge vieta davvero e che cosa invece possiamo usare ogni giorno nelle aule e nei laboratori di Moda, Arredo, Artistico, Musicale e Liuteria.` },
+  { spk: `Elena (Docente IIS Stradivari)`, txt: `Partiamo dalla domanda che tutti i colleghi fanno in sala professori: ma l'intelligenza artificiale a scuola è stata vietata o si può usare?` },
+  { spk: `Marco (Formatore ed Esperto IA)`, txt: `Si può usare, ma va governata. Né il Regolamento europeo 2024/1689, cioè l'AI Act, né le Linee guida del MIM di agosto 2025 né il D.M. 215 del novembre 2026 vietano l'IA a scuola. Chiedono però di passare dall'uso spontaneo sul cellulare a un'organizzazione sicura, trasparente e umana.` },
+  { spk: `Elena (Docente IIS Stradivari)`, txt: `Chiarissimo. Ma perché si sente dire che la scuola è un ambito «ad alto rischio» nell'AI Act?` },
+  { spk: `Marco (Formatore ed Esperto IA)`, txt: `Attenzione a questa distinzione fondamentale: non tutto ciò che entra a scuola è ad alto rischio. L'Allegato III dell'AI Act classifica ad alto rischio quattro usi specifici nell'istruzione: decidere l'accesso o l'ammissione alle scuole, valutare i risultati dell'apprendimento o orientare i percorsi, determinare il livello educativo adeguato e sorvegliare gli studenti durante gli esami.` },
+  { spk: `Elena (Docente IIS Stradivari)`, txt: `Quindi se io uso un assistente per preparare a casa una scaletta di lezione sulla storia della liuteria o per semplificare un testo difficile senza inserire nomi di alunni, non sono nell'alto rischio?` },
+  { spk: `Marco (Formatore ed Esperto IA)`, txt: `Esattamente! Quello è un uso ordinario a rischio minimo, pienamente lecito e anzi prezioso, purché tu poi rilegga, corregga eventuali allucinazioni e adatti il materiale alla tua classe.` },
+  { spk: `Elena (Docente IIS Stradivari)`, txt: `E invece quali sono i divieti assoluti che non ammettono eccezioni, già in vigore dal 2 febbraio 2025?` },
+  { spk: `Marco (Formatore ed Esperto IA)`, txt: `L'articolo 5 dell'AI Act e l'articolo 5 del D.M. 215/2026 sono netti: a scuola è vietato qualsiasi sistema che pretenda di inferire le emozioni degli studenti o dei docenti analizzando volti, voce o espressioni in webcam. Sono vietati anche il social scoring, la profilazione predittiva sui comportamenti e la raccolta indiscriminata di immagini per creare database facciali.` },
+  { spk: `Elena (Docente IIS Stradivari)`, txt: `Passiamo a un tasto dolentissimo per i nostri docenti di lettere e materie teoriche: i rilevatori di testi IA, i cosiddetti AI detector. Posso usarli per scoprire chi ha copiato?` },
+  { spk: `Marco (Formatore ed Esperto IA)`, txt: `È una delle zone più rischiose. Gli AI detector non offrono alcuna certezza scientifica o giuridica: generano molti falsi positivi, penalizzando spesso proprio studenti con DSA o stranieri che scrivono in modo lineare. In più, incollare il tema di un minore su un sito gratuito esterno viola il GDPR. La strada maestra resta il colloquio orale e l'osservazione del processo in aula.` },
+  { spk: `Elena (Docente IIS Stradivari)`, txt: `Parliamo allora di GDPR e di D.M. 215/2026. Qual è la novità più concreta introdotta dal decreto di novembre 2026 per gli studenti?` },
+  { spk: `Marco (Formatore ed Esperto IA)`, txt: `L'articolo 6, comma 10 e l'Allegato Tecnico del D.M. 215/2026 stabiliscono che gli studenti devono accedere ai sistemi di IA generativa tramite utenze pseudonimizzate: cioè credenziali che non permettono al fornitore della piattaforma di risalire all'identità reale dello studente.` },
+  { spk: `Elena (Docente IIS Stradivari)`, txt: `E chi custodisce l'elenco che collega lo pseudonimo allo studente?` },
+  { spk: `Marco (Formatore ed Esperto IA)`, txt: `Solo il Dirigente Scolastico e i docenti interessati, in archivi cifrati e protetti. E attenzione alla scadenza: quei dati di associazione vanno cancellati irreversibilmente alla fine di ogni anno scolastico. Inoltre, l'utenza pseudonimizzata non autorizza mai a scrivere nel prompt dati personali, PEI, PDP o diagnosi cliniche.` },
+  { spk: `Elena (Docente IIS Stradivari)`, txt: `Ricordiamo anche la soglia d'età in Italia: 14 anni!` },
+  { spk: `Marco (Formatore ed Esperto IA)`, txt: `Giusto: sotto i 14 anni serve sempre il consenso esplicito e informato dei genitori quando il trattamento si fonda sul consenso. E comunque tutte le famiglie hanno diritto a un'informativa chiara e a un canale dedicato della scuola per chiedere spiegazioni o segnalare errori e discriminazioni.` },
+  { spk: `Elena (Docente IIS Stradivari)`, txt: `All'IIS Stradivari abbiamo cinque mondi creativi: Moda, Arredo, Liceo Artistico, Liceo Musicale e Liuteria. Come evitiamo che l'IA impoverisca la manualità di bottega?` },
+  { spk: `Marco (Formatore ed Esperto IA)`, txt: `Usandola come specchio critico e come strumento di inclusione, mai come sostituto della mano. Nel Sistema Moda o in Design e Arredo, il docente può proiettare varianti visive generate in aula per far scoprire agli allievi dove l'algoritmo sbaglia le proporzioni o viola la fisica degli incastri. In Liuteria, dove arrivano ragazzi da tutto il mondo, è formidabile per costruire glossari multilingue verificati dal maestro.` },
+  { spk: `Elena (Docente IIS Stradivari)`, txt: `E sul fronte del diritto d'autore e della marcatura di immagini o brani al Liceo Artistico e Musicale?` },
+  { spk: `Marco (Formatore ed Esperto IA)`, txt: `L'articolo 50 dell'AI Act impone di marcare chiaramente i contenuti generati o manipolati artificialmente. A livello didattico, chiediamo sempre agli studenti la Dichiarazione di Trasparenza: quali strumenti autorizzati hanno usato, quali prompt e soprattutto qual è stato il loro lavoro originale di modifica, pittura, composizione o esecuzione.` },
+  { spk: `Elena (Docente IIS Stradivari)`, txt: `Un ultimo sguardo alla governance: cosa devono ricordare Dirigente, Collegio, Consiglio d'Istituto e segreteria entro i prossimi passaggi?` },
+  { spk: `Marco (Formatore ed Esperto IA)`, txt: `Censire tutti i tool usati (anche quelli integrati in app note), coinvolgere sempre il DPO prima di nuove adozioni, aggiornare Regolamento e PTOF, garantire formazione continua anche con i fondi PNRR del D.M. 219/2025 e registrare le iniziative avviate nella Piattaforma Unica ai sensi dell'art. 7 del D.M. 215/2026. Ricordate: la tecnologia accelera, ma al centro della scuola restano sempre la persona e la relazione educativa.` }
+];
+
+const GLOSSARY_DATA = [
+  { t: `AI Act (Reg. UE 2024/1689)`, d: `Primo regolamento europeo completo sull'intelligenza artificiale, approvato il 13 giugno 2024 e basato su un approccio proporzionale al rischio.` },
+  { t: `AI Literacy (Alfabetizzazione IA)`, d: `Obbligo di legge (art. 4 AI Act, dal 2/2/2025; art. 6 c. 2 D.M. 215/2026) di formare personale e utenti su funzionamento, rischi, bias e limiti dell'IA.` },
+  { t: `AI Detector`, d: `Software statistico che stima se un testo sia generato da IA; soggetto a falsi positivi/negativi e privo di valore probatorio autonomo.` },
+  { t: `ACN (Agenzia Cybersicurezza Nazionale)`, d: `Autorità nazionale designata dalla L. 132/2025 insieme ad AGID per vigilanza e sicurezza dei sistemi IA.` },
+  { t: `AGID (Agenzia per l'Italia Digitale)`, d: `Autorità competente con ACN per la strategia e vigilanza nazionale sull'IA (L. 132/2025).` },
+  { t: `Allucinazione`, d: `Output generato con tono convincente ma contenente fatti, date, fonti o norme inventate o inesatte.` },
+  { t: `Allegato III (AI Act)`, d: `Elenco dei settori ad alto rischio; al punto 3 disciplina l'istruzione (ammissioni, valutazioni, livelli, proctoring).` },
+  { t: `Anonimizzazione`, d: `Processo irreversibile che impedisce di identificare una persona; solo i dati davvero anonimi escono dal campo del GDPR.` },
+  { t: `Antropocentrismo`, d: `Principio cardine di AI Act, L. 132/2025 e D.M. 215/2026: l'essere umano resta al centro di decisioni e relazioni.` },
+  { t: `Articolo 4 AI Act`, d: `Norma sull'obbligo di alfabetizzazione in materia di IA per fornitori e deployer, applicabile dal 2 febbraio 2025.` },
+  { t: `Articolo 5 AI Act`, d: `Elenco delle otto pratiche di IA vietate per rischio inaccettabile, applicabile dal 2 febbraio 2025.` },
+  { t: `Articolo 28 GDPR`, d: `Disciplina la nomina contrattuale del Responsabile esterno del trattamento (fornitore cloud/IA).` },
+  { t: `Articolo 35 GDPR (DPIA)`, d: `Impone la valutazione d'impatto sulla protezione dei dati prima di trattamenti ad alto rischio.` },
+  { t: `Articolo 50 AI Act`, d: `Stabilisce gli obblighi di trasparenza per chatbot e marcatura dei contenuti generati/manipolati artificialmente.` },
+  { t: `Bias algoritmico`, d: `Distorsione sistematica o discriminatoria negli output causata da dati di addestramento sbilanciati o storici.` },
+  { t: `Categorizzazione biometrica`, d: `Classificazione di persone tramite dati biometrici per dedurre etnia, opinioni politiche, religione o orientamento (vietata art. 5).` },
+  { t: `Centralità del docente`, d: `Principio MIM e D.M. 215/2026: l'IA supporta la progettazione ma la responsabilità pedagogica e valutativa resta al docente.` },
+  { t: `Chatbot`, d: `Sistema conversazionale testuale o vocale; deve dichiarare all'utente che sta interagendo con una macchina.` },
+  { t: `Consenso informato (minori 14 anni)`, d: `In Italia (art. 2-quinquies D.Lgs. 196/2003) sotto i 14 anni il consenso digitale spetta ai genitori.` },
+  { t: `D.M. 166/2025`, d: `Decreto Ministeriale del 9 agosto 2025 che adotta le Linee guida nazionali MIM sull'IA nelle scuole.` },
+  { t: `D.M. 215/2026`, d: `Decreto Ministeriale del 6 novembre 2026 con le prime indicazioni operative sull'IA a scuola (pseudonimizzazione, Piattaforma Unica, divieti).` },
+  { t: `D.M. 219/2025`, d: `Decreto che stanzia 100 milioni PNRR per la formazione del personale scolastico sull'IA (fino a 50.000 € a istituto).` },
+  { t: `Data Governance`, d: `Insieme di regole per garantire accuratezza, pertinenza, minimizzazione e assenza di bias nei dati usati dai sistemi IA.` },
+  { t: `Deepfake`, d: `Immagine, audio o video sintetico realistico manipolato dall'IA; soggetto a obbligo di marcatura ex art. 50 AI Act.` },
+  { t: `Delega cognitiva`, d: `Rischio educativo per cui lo studente delega all'IA lo sforzo di analisi e scrittura, perdendo competenze.` },
+  { t: `Deliberazione Garante 797/2025`, d: `Provvedimento del 30/12/2025 che avvia verifiche ispettive (anche via GdF) sull'IA nelle scuole.` },
+  { t: `Deployer (Utilizzatore)`, d: `Persona giuridica o ente pubblico (come la scuola) che utilizza un sistema IA sotto la propria autorità.` },
+  { t: `Diritto d'autore (Copyright)`, d: `Tutela legale dell'opera creativa umana; art. 53 AI Act impone trasparenza e policy copyright ai fornitori GPAI.` },
+  { t: `DPO (Data Protection Officer)`, d: `Responsabile della Protezione dei Dati dell'istituto, figura obbligatoria di consulenza e controllo GDPR.` },
+  { t: `FLOP (10^25)`, d: `Unità di misura della potenza di calcolo di training per identificare i modelli GPAI a rischio sistemico (art. 51 AI Act).` },
+  { t: `Fornitore (Provider)`, d: `Soggetto che sviluppa o fa sviluppare un sistema IA immettendolo sul mercato UE con proprio nome o marchio.` },
+  { t: `FRIA`, d: `Fundamental Rights Impact Assessment: valutazione d'impatto sui diritti fondamentali richiesta ai deployer pubblici per sistemi ad alto rischio.` },
+  { t: `GDPR (Reg. UE 2016/679)`, d: `Regolamento generale europeo sulla protezione dei dati personali, pienamente affiancato all'AI Act.` },
+  { t: `GPAI (General Purpose AI)`, d: `Modelli di IA per finalità generali (es. grandi LLM) capaci di svolgere molti compiti diversi (artt. 51–55 AI Act).` },
+  { t: `Human-in-the-loop`, d: `Modello di controllo in cui l'essere umano interviene attivamente in ogni decisione significativa assistita dall'IA.` },
+  { t: `Human-on-the-loop`, d: `Modello in cui l'umano monitora continuamente il sistema e può intervenire o correggere l'azione.` },
+  { t: `IA Agentica`, d: `Sistemi IA capaci di pianificare ed eseguire sequenze autonome di azioni su strumenti esterni; richiedono stretta supervisione.` },
+  { t: `IA Generativa`, d: `Sistemi che creano nuovi contenuti (testo, immagini, audio, video, codice) a partire da un prompt.` },
+  { t: `Inferenza delle emozioni`, d: `Analisi automatizzata di volto, voce o biometria per dedurre stati emotivi: vietata nelle scuole dall'art. 5 AI Act.` },
+  { t: `Legge 132/2025`, d: `Legge italiana sull'IA (23/9/2025) che recepisce i principi europei e delega decreti attuativi al Governo.` },
+  { t: `Log di sistema`, d: `Registrazione automatica («scatola nera») del funzionamento del sistema IA per ricostruire eventi e responsabilità.` },
+  { t: `Marcatura meccanica`, d: `Watermark o metadato leggibile automaticamente che segnala un contenuto generato o manipolato da IA (art. 50).` },
+  { t: `Minimizzazione dei dati`, d: `Principio GDPR (art. 5) per cui si trattano solo i dati strettamente necessari e pertinenti allo scopo.` },
+  { t: `Piattaforma Unica (Art. 7 D.M. 215/2026)`, d: `Ambiente digitale ministeriale su cui le scuole devono registrare le iniziative IA avviate.` },
+  { t: `Privacy by design / by default`, d: `Progettazione tecnica e impostazioni predefinite che tutelano la riservatezza fin dall'origine (art. 25 GDPR).` },
+  { t: `Proctoring automatizzato`, d: `Sorveglianza digitale degli studenti durante esami/prove; classificato ad alto rischio nell'Allegato III AI Act.` },
+  { t: `Prompt`, d: `Istruzione o domanda testuale/multimodale inserita dall'utente in un sistema di IA generativa.` },
+  { t: `Pseudonimizzazione`, d: `Sostituzione dell'identità diretta con codici; obbligatoria per gli accessi studenteschi (art. 6 c. 10 D.M. 215/2026), resta dato personale.` },
+  { t: `Referente IA d'Istituto`, d: `Docente o Animatore Digitale nominato dal Dirigente per coordinare implementazione, mappatura e monitoraggio IA.` },
+  { t: `Sandbox normativa`, d: `Spazio controllato istituito dagli Stati membri (entro 2/8/2026) per testare sistemi IA innovativi sotto supervisione.` },
+  { t: `Shadow AI`, d: `Utilizzo spontaneo e non censito di strumenti IA esterni nell'organizzazione, con rischi di violazione privacy.` },
+  { t: `Social scoring`, d: `Valutazione o classificazione delle persone in base a comportamenti sociali o tratti personali; pratica vietata in UE.` }
+];
+
+// ========== STATE PERSISTENCE (via notebookAppApi) ==========
+let appState = {
+  completedModules: [],
+  checklist: Array(CHECKLIST_ITEMS.length).fill(false),
+  quizAnswers: {},
+  fcIndex: 0,
+  fcFilter: `all`
+};
+
+async function saveState() {
+  try {
+    if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+      await window.notebookAppApi.setAppState(appState);
+      const msg = document.getElementById(`save-status-msg`);
+      if (msg) msg.textContent = `Progresso salvato`;
+    }
+  } catch (e) {
+    // Silent fallback
+  }
+}
+
+async function loadState() {
+  try {
+    if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+      const saved = await window.notebookAppApi.getAppState();
+      if (saved && typeof saved === `object`) {
+        if (Array.isArray(saved.completedModules)) appState.completedModules = saved.completedModules;
+        if (Array.isArray(saved.checklist) && saved.checklist.length === CHECKLIST_ITEMS.length) {
+          appState.checklist = saved.checklist;
+        }
+        if (saved.quizAnswers && typeof saved.quizAnswers === `object`) appState.quizAnswers = saved.quizAnswers;
+        if (typeof saved.fcIndex === `number`) appState.fcIndex = saved.fcIndex;
+        if (typeof saved.fcFilter === `string`) appState.fcFilter = saved.fcFilter;
+      }
+    }
+  } catch (e) {
+    // Start fresh
+  }
+}
+
+// ========== PROGRESS & MODULE COMPLETION ==========
+const MODULE_MINUTES = { m1: 30, m2: 75, m3: 60, m4: 75, m5: 75, m6: 60, m7: 45, m8: 60, m9: 60 };
+
+function updateProgressUI() {
+  const doneSet = new Set(appState.completedModules);
+  const count = doneSet.size;
+  let totalMin = 0;
+  doneSet.forEach(function (id) {
+    if (MODULE_MINUTES[id]) totalMin += MODULE_MINUTES[id];
+  });
+  const hrs = Math.floor(totalMin / 60);
+  const mins = totalMin % 60;
+  const minsPad = mins < 10 ? `0` + mins : String(mins);
+
+  const label = document.getElementById(`progress-label`);
+  if (label) label.textContent = `${count} / 9 moduli completati · ${hrs}h ${minsPad}m / 9h`;
+
+  const fill = document.getElementById(`progress-fill`);
+  if (fill) fill.style.width = `${Math.round((count / 9) * 100)}%`;
+
+  const wrap = document.getElementById(`progress-bar-wrap`);
+  if (wrap) wrap.setAttribute(`aria-valuenow`, String(count));
+
+  for (let i = 1; i <= 9; i++) {
+    const id = `m` + i;
+    const isDone = doneSet.has(id);
+    const btn = document.querySelector(`button[data-mod="${id}"]`);
+    if (btn) {
+      btn.classList.toggle(`completed`, isDone);
+      btn.textContent = isDone ? `Completato ✓` : `Segna come completato`;
+      btn.setAttribute(`aria-pressed`, isDone ? `true` : `false`);
+    }
+    const tocSt = document.getElementById(`toc-st-` + i);
+    if (tocSt) {
+      tocSt.classList.toggle(`done`, isDone);
+      if (isDone) {
+        tocSt.textContent = `✓`;
+      } else {
+        const defaultLabels = { 1:`M1`, 2:`1h 15m`, 3:`1h 00m`, 4:`1h 15m`, 5:`1h 15m`, 6:`1h 00m`, 7:`45m`, 8:`1h 00m`, 9:`1h 00m` };
+        tocSt.textContent = defaultLabels[i];
+      }
+    }
+  }
+}
+
+function toggleModule(modId) {
+  const idx = appState.completedModules.indexOf(modId);
+  if (idx === -1) {
+    appState.completedModules.push(modId);
+  } else {
+    appState.completedModules.splice(idx, 1);
+  }
+  updateProgressUI();
+  saveState();
+}
+
+function handleResetProgress(btn) {
+  if (!btn) return;
+  if (btn.dataset.armed !== `true`) {
+    btn.dataset.armed = `true`;
+    btn.textContent = `Conferma azzeramento`;
+    setTimeout(function () {
+      if (btn.dataset.armed === `true`) {
+        btn.dataset.armed = `false`;
+        btn.textContent = `Azzera stato`;
+      }
+    }, 4000);
+    return;
+  }
+  btn.dataset.armed = `false`;
+  btn.textContent = `Azzera stato`;
+  appState.completedModules = [];
+  appState.checklist = Array(CHECKLIST_ITEMS.length).fill(false);
+  appState.quizAnswers = {};
+  updateProgressUI();
+  renderChecklist();
+  renderQuiz();
+  saveState();
+}
+
+// ========== SECTION 8: GUIDED CASES ==========
+let allCasesExpanded = false;
+
+function renderCases() {
+  const container = document.getElementById(`cases-container`);
+  const riskSel = document.getElementById(`case-filter-risk`);
+  const areaSel = document.getElementById(`case-filter-area`);
+  if (!container || !riskSel || !areaSel) return;
+
+  const rFilter = riskSel.value;
+  const aFilter = areaSel.value;
+  const filtered = CASES_DATA.filter(function (c) {
+    return (rFilter === `all` || c.risk === rFilter) && (aFilter === `all` || c.area === aFilter);
+  });
+
+  if (filtered.length === 0) {
+    container.innerHTML = `<div class="callout callout-method"><p>Nessun caso corrisponde ai filtri selezionati. Ripristina «Tutti» per visualizzare i 22 casi.</p></div>`;
+    return;
+  }
+
+  let html = ``;
+  filtered.forEach(function (c) {
+    const badgeCls = c.risk === `consentito` ? `badge-green` : (c.risk === `cautela` ? `badge-amber` : `badge-red`);
+    html += `<article class="case-card">
+      <div class="case-meta">
+        <span class="badge badge-blue">Caso ${c.id} · ${c.area}</span>
+        <span class="badge ${badgeCls}">${c.badge}</span>
+      </div>
+      <h3 style="font-size:1.05rem;margin:0;">${c.q}</h3>
+      <details ${allCasesExpanded ? `open` : ``}>
+        <summary style="cursor:pointer;font-weight:700;color:var(--secondary);padding:0.25rem 0;">Mostra risposta motivata e norma</summary>
+        <div class="case-answer">
+          <p style="margin:0 0 0.4rem;">${c.ans}</p>
+          <p style="margin:0;font-family:var(--font-label);font-size:0.78rem;color:var(--primary);"><strong>Riferimento:</strong> ${c.norm}</p>
+        </div>
+      </details>
+    </article>`;
+  });
+  container.innerHTML = html;
+}
+
+function toggleAllCases(expand) {
+  allCasesExpanded = expand;
+  renderCases();
+}
+
+// ========== SECTION 9: CHECKLIST, TEMPLATES, ACTIVITIES ==========
+function renderChecklist() {
+  const box = document.getElementById(`checklist-items`);
+  if (!box) return;
+  let html = ``;
+  CHECKLIST_ITEMS.forEach(function (text, idx) {
+    const checked = appState.checklist[idx] ? `checked` : ``;
+    html += `<div class="checklist-item">
+      <input type="checkbox" id="chk-${idx}" ${checked} onchange="toggleChecklist(${idx}, this.checked)">
+      <label for="chk-${idx}">${text}</label>
+    </div>`;
+  });
+  box.innerHTML = html;
+  updateChecklistSummary();
+}
+
+function toggleChecklist(idx, val) {
+  appState.checklist[idx] = Boolean(val);
+  updateChecklistSummary();
+  saveState();
+}
+
+function updateChecklistSummary() {
+  const count = appState.checklist.filter(Boolean).length;
+  const lbl = document.getElementById(`checklist-score-label`);
+  const verd = document.getElementById(`checklist-verdict`);
+  if (lbl) lbl.textContent = `${count} / ${CHECKLIST_ITEMS.length} verifiche completate`;
+  if (verd) {
+    if (count === CHECKLIST_ITEMS.length) {
+      verd.textContent = `Tool conforme pronto per approvazione`;
+      verd.className = `badge badge-green`;
+    } else if (count >= 6) {
+      verd.textContent = `Conformità parziale: completare i punti mancanti`;
+      verd.className = `badge badge-amber`;
+    } else {
+      verd.textContent = `Verifica in corso: non utilizzare senza ok DPO/DS`;
+      verd.className = `badge badge-red`;
+    }
+  }
+}
+
+function copyTemplate(elId, btn) {
+  const el = document.getElementById(elId);
+  if (!el || !btn) return;
+  const text = el.innerText || el.textContent || ``;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function () {
+      const orig = btn.textContent;
+      btn.textContent = `Copiato negli appunti ✓`;
+      setTimeout(function () { btn.textContent = orig; }, 2200);
+    }).catch(function () {
+      btn.textContent = `Seleziona e copia manualmente`;
+    });
+  } else {
+    btn.textContent = `Seleziona il testo manualmente`;
+  }
+}
+
+function renderActivities() {
+  const container = document.getElementById(`activities-container`);
+  const sel = document.getElementById(`activity-filter`);
+  if (!container || !sel) return;
+  const val = sel.value;
+  const items = ACTIVITIES_DATA.filter(function (a) { return val === `all` || a.ind === val; });
+
+  let html = ``;
+  items.forEach(function (a) {
+    html += `<article class="activity-card">
+      <div class="case-meta" style="margin-bottom:0.5rem;">
+        <span class="badge badge-gold">${a.ind}</span>
+        <span class="dossier-meta">${a.classe} · Durata: ${a.durata}</span>
+      </div>
+      <h4 style="margin-bottom:0.5rem;">${a.title}</h4>
+      <p style="margin:0 0 0.4rem;"><strong>Fasi operative:</strong> ${a.fasi}</p>
+      <p style="margin:0 0 0.4rem;"><strong>Ruolo dell'IA:</strong> ${a.ruoloIA}</p>
+      <p style="margin:0 0 0.4rem;"><strong>Dati coinvolti e tutele:</strong> ${a.dati}</p>
+      <p style="margin:0 0 0.75rem;"><strong>Evidenze attese:</strong> ${a.evidenze}</p>
+      <div class="table-wrap" style="margin:0;">
+        <table>
+          <thead><tr><th>Livello 1 (Iniziale)</th><th>Livello 2 (Base)</th><th>Livello 3 (Intermedio)</th><th>Livello 4 (Avanzato)</th></tr></thead>
+          <tbody><tr><td>${a.rubrica[0]}</td><td>${a.rubrica[1]}</td><td>${a.rubrica[2]}</td><td>${a.rubrica[3]}</td></tr></tbody>
+        </table>
+      </div>
+    </article>`;
+  });
+  container.innerHTML = html;
+}
+
+// ========== SECTION 10: FLASHCARDS & QUIZ ==========
+let fcFlipped = false;
+
+function getFilteredFlashcards() {
+  return FLASHCARDS_DATA.filter(function (f) {
+    return appState.fcFilter === `all` || f.mod === appState.fcFilter;
+  });
+}
+
+function renderFlashcard() {
+  const list = getFilteredFlashcards();
+  if (list.length === 0) return;
+  if (appState.fcIndex >= list.length) appState.fcIndex = 0;
+  if (appState.fcIndex < 0) appState.fcIndex = list.length - 1;
+
+  const card = list[appState.fcIndex];
+  const sideLbl = document.getElementById(`fc-side-label`);
+  const modBadge = document.getElementById(`fc-mod-badge`);
+  const textEl = document.getElementById(`fc-text`);
+  const counterEl = document.getElementById(`fc-counter`);
+
+  if (sideLbl) sideLbl.textContent = fcFlipped ? `Risposta e Riferimento` : `Domanda / Concetto`;
+  if (modBadge) modBadge.textContent = card.mod;
+  if (textEl) textEl.textContent = fcFlipped ? card.a : card.q;
+  if (counterEl) counterEl.textContent = `Carta ${appState.fcIndex + 1} di ${list.length}`;
+}
+
+function filterFlashcards() {
+  const sel = document.getElementById(`fc-module-select`);
+  if (!sel) return;
+  appState.fcFilter = sel.value;
+  appState.fcIndex = 0;
+  fcFlipped = false;
+  renderFlashcard();
+  saveState();
+}
+
+function flipFlashcard() {
+  fcFlipped = !fcFlipped;
+  renderFlashcard();
+}
+
+function nextFlashcard() {
+  const list = getFilteredFlashcards();
+  appState.fcIndex = (appState.fcIndex + 1) % list.length;
+  fcFlipped = false;
+  renderFlashcard();
+  saveState();
+}
+
+function prevFlashcard() {
+  const list = getFilteredFlashcards();
+  appState.fcIndex = (appState.fcIndex - 1 + list.length) % list.length;
+  fcFlipped = false;
+  renderFlashcard();
+  saveState();
+}
+
+function renderQuiz() {
+  const sel = document.getElementById(`quiz-module-select`);
+  const container = document.getElementById(`quiz-container`);
+  if (!sel || !container) return;
+  const mod = sel.value;
+  const questions = QUIZ_DATA[mod] || [];
+
+  let html = `<div class="quiz-block">`;
+  questions.forEach(function (qObj, qi) {
+    const key = `${mod}_${qi}`;
+    const chosen = appState.quizAnswers[key];
+    const hasChosen = typeof chosen === `number`;
+
+    html += `<div class="quiz-q">
+      <p style="font-weight:700;margin:0 0 0.5rem;">${qi + 1}. ${qObj.q}</p>
+      <div class="quiz-options">`;
+    qObj.opts.forEach(function (opt, oi) {
+      let cls = `quiz-opt-btn`;
+      if (hasChosen) {
+        if (oi === qObj.ans) cls += ` correct`;
+        else if (oi === chosen) cls += ` wrong`;
+      }
+      html += `<button type="button" class="${cls}" onclick="answerQuiz('${mod}', ${qi}, ${oi})">${opt}</button>`;
+    });
+    html += `</div>`;
+    if (hasChosen) {
+      const ok = chosen === qObj.ans;
+      html += `<div class="quiz-feedback ${ok ? `callout-ok` : `callout-law`}" style="border-left:4px solid ${ok ? `var(--positive)` : `var(--primary)`};">
+        <strong>${ok ? `Risposta esatta!` : `Risposta non corretta.`}</strong> ${qObj.exp}
+      </div>`;
+    }
+    html += `</div>`;
+  });
+  html += `</div>`;
+  container.innerHTML = html;
+  updateQuizTotalScore();
+}
+
+function answerQuiz(mod, qi, oi) {
+  appState.quizAnswers[`${mod}_${qi}`] = oi;
+  renderQuiz();
+  saveState();
+}
+
+function updateQuizTotalScore() {
+  let score = 0;
+  let total = 0;
+  Object.keys(QUIZ_DATA).forEach(function (m) {
+    QUIZ_DATA[m].forEach(function (qObj, qi) {
+      total++;
+      if (appState.quizAnswers[`${m}_${qi}`] === qObj.ans) score++;
+    });
+  });
+  const el = document.getElementById(`quiz-total-score`);
+  if (el) el.textContent = `Punteggio complessivo: ${score} / ${total} risposte esatte`;
+}
+
+// ========== SECTION 12: PODCAST & WEB SPEECH API ==========
+let podIndex = 0;
+let podPlaying = false;
+
+function renderPodcastScript() {
+  const container = document.getElementById(`podcast-script`);
+  if (!container) return;
+  let html = ``;
+  PODCAST_LINES.forEach(function (line, idx) {
+    html += `<div class="script-line" id="pod-line-${idx}">
+      <span class="speaker-tag">${line.spk}</span>
+      <p style="margin:0;">${line.txt}</p>
+    </div>`;
+  });
+  container.innerHTML = html;
+}
+
+function highlightPodLine(idx) {
+  PODCAST_LINES.forEach(function (_, i) {
+    const el = document.getElementById(`pod-line-` + i);
+    if (el) el.classList.toggle(`speaking`, i === idx);
+  });
+}
+
+function speakNextPodLine() {
+  if (!podPlaying) return;
+  if (podIndex >= PODCAST_LINES.length) {
+    stopPodcast();
+    const st = document.getElementById(`pod-status`);
+    if (st) st.textContent = `Episodio completato.`;
+    return;
+  }
+  const line = PODCAST_LINES[podIndex];
+  highlightPodLine(podIndex);
+  const st = document.getElementById(`pod-status`);
+  if (st) st.textContent = `In riproduzione: intervento ${podIndex + 1} di ${PODCAST_LINES.length} (${line.spk})`;
+
+  if (!(`speechSynthesis` in window)) {
+    if (st) st.textContent = `Sintesi vocale non supportata da questo browser: leggi il copione integrale qui sotto.`;
+    podPlaying = false;
+    return;
+  }
+  const utter = new SpeechSynthesisUtterance(line.txt);
+  utter.lang = `it-IT`;
+  const rateSel = document.getElementById(`pod-rate`);
+  utter.rate = rateSel ? parseFloat(rateSel.value) || 1 : 1;
+  utter.pitch = line.spk.indexOf(`Elena`) === 0 ? 1.08 : 0.92;
+
+  const voices = window.speechSynthesis.getVoices().filter(function (v) { return v.lang && v.lang.toLowerCase().indexOf(`it`) === 0; });
+  if (voices.length > 1) {
+    utter.voice = line.spk.indexOf(`Elena`) === 0 ? voices[0] : voices[1];
+  } else if (voices.length === 1) {
+    utter.voice = voices[0];
+  }
+
+  utter.onend = function () {
+    if (podPlaying) {
+      podIndex++;
+      speakNextPodLine();
+    }
+  };
+  utter.onerror = function () {
+    podPlaying = false;
+  };
+  window.speechSynthesis.speak(utter);
+}
+
+function startPodcast() {
+  if (`speechSynthesis` in window) window.speechSynthesis.cancel();
+  podIndex = 0;
+  podPlaying = true;
+  speakNextPodLine();
+}
+
+function pauseResumePodcast() {
+  if (!(`speechSynthesis` in window)) return;
+  const st = document.getElementById(`pod-status`);
+  if (window.speechSynthesis.paused) {
+    window.speechSynthesis.resume();
+    if (st) st.textContent = `Riproduzione ripresa (intervento ${podIndex + 1})`;
+  } else if (window.speechSynthesis.speaking) {
+    window.speechSynthesis.pause();
+    if (st) st.textContent = `In pausa all'intervento ${podIndex + 1}`;
+  }
+}
+
+function stopPodcast() {
+  podPlaying = false;
+  podIndex = 0;
+  if (`speechSynthesis` in window) window.speechSynthesis.cancel();
+  highlightPodLine(-1);
+  const st = document.getElementById(`pod-status`);
+  if (st) st.textContent = `Pronto · ${PODCAST_LINES.length} interventi (~15 minuti)`;
+}
+
+// ========== SECTION 13: GLOSSARY ==========
+function renderGlossary() {
+  const input = document.getElementById(`glossary-search`);
+  const container = document.getElementById(`glossary-container`);
+  const countEl = document.getElementById(`glossary-count`);
+  if (!container) return;
+
+  const q = input ? input.value.trim().toLowerCase() : ``;
+  const filtered = GLOSSARY_DATA.filter(function (item) {
+    return !q || item.t.toLowerCase().indexOf(q) !== -1 || item.d.toLowerCase().indexOf(q) !== -1;
+  });
+
+  if (countEl) countEl.textContent = `${filtered.length} termini visualizzati (su ${GLOSSARY_DATA.length})`;
+
+  if (filtered.length === 0) {
+    container.innerHTML = `<div class="callout callout-method"><p>Nessun termine trovato per «${q}». Prova con un'altra parola chiave.</p></div>`;
+    return;
+  }
+
+  let html = ``;
+  filtered.forEach(function (item) {
+    html += `<div class="glossary-card">
+      <div class="glossary-term">${item.t}</div>
+      <p style="margin:0;font-size:0.9375rem;">${item.d}</p>
+    </div>`;
+  });
+  container.innerHTML = html;
+}
+
+// ========== TOC ACTIVE SECTION TRACKER ==========
+function setupTocHighlight() {
+  const links = document.querySelectorAll(`.toc-link`);
+  links.forEach(function (link) {
+    link.addEventListener(`click`, function () {
+      links.forEach(function (l) { l.classList.remove(`active`); });
+      link.classList.add(`active`);
+    });
+  });
+}
+
+// ========== BOOTSTRAP ==========
+document.addEventListener(`DOMContentLoaded`, async function () {
+  await loadState();
+
+  const fcSel = document.getElementById(`fc-module-select`);
+  if (fcSel) fcSel.value = appState.fcFilter;
+
+  updateProgressUI();
+  renderCases();
+  renderChecklist();
+  renderActivities();
+  renderFlashcard();
+  renderQuiz();
+  renderPodcastScript();
+  renderGlossary();
+  setupTocHighlight();
+
+  if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+    window.notebookAppApi.notifyAppReady();
+  }
+});
+</script>
+</body>
+</html>

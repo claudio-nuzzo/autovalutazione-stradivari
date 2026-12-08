@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="stradilab-theme.css?v=21">
+  <link rel="stylesheet" href="stradilab-theme.css?v=23">
   <link rel="stylesheet" href="teaching-method.css?v=6">
 </head>
 <body>
@@ -87,6 +87,8 @@
           <button class="tab" data-tab="corso" role="tab" aria-selected="false"><b>04</b>Corso DigComp</button>
           <div class="sidebar-resource-label" id="teacherResourcesLabel" role="presentation" hidden>Strumenti per la classe · fuori dal corso</div>
           <button class="tab" data-tab="ptofo" role="tab" aria-selected="false"><b>05</b>Griglie di valutazione (PTOF)</button>
+          <div class="sidebar-resource-label corsi-docenti-label" role="presentation" hidden>Autoformazione · corsi da 10 ore</div>
+          <button class="tab corsi-docenti-tab" data-tab="corsi-docenti" role="tab" aria-selected="false" hidden><b>06</b>Corsi docenti · 10 ore</button>
         </div>
         <div class="status"><strong id="roleStatus">Profilo alunno</strong><div class="progress"><i id="globalProgress"></i></div><span id="progressLabel">0 attività completate</span></div>
       </aside>
@@ -180,7 +182,12 @@
         <section class="section" id="tab-corso" role="tabpanel" hidden>
           <div class="section-head"><div><div class="kicker">04 · Corso interattivo</div><h2>Corso DigComp 3.0</h2><p class="lead" id="courseLead">Otto capitoli per capire le competenze digitali e provarle con attività pratiche.</p></div><span class="role-pill" id="courseRole">Profilo alunno</span></div>
           <div class="course-intro"><strong>Che cos’è DigComp 3.0?</strong><span>È il quadro europeo delle competenze digitali: 5 aree e 21 competenze utili nella vita quotidiana, nello studio e nel lavoro. L’IA compare in tutte le aree, ma non serve in ogni materia. Ogni capitolo propone esempi e un’attività da adattare alla propria classe.</span><span><strong>Docenti · 4 ore previste:</strong> 60 minuti sul metodo di insegnamento, 165 minuti per gli otto capitoli e le attività, 15 minuti per le domande di ripasso. Le domande si svolgono dopo il corso, senza voto minimo. Il check DigComp è facoltativo. Le griglie di valutazione (PTOF) sono disponibili a parte: gli allievi possono usarle per autovalutarsi e i docenti per valutare e discutere i criteri con la classe. Non fanno parte del corso. Per creare l’attestato di partecipazione, completa il percorso e dichiara di aver svolto le 4 ore previste. Serve l’accesso istituzionale. Inserisci il PDF nel portale Formazione interna: l’Istituto deve convalidare le ore.</span></div>
-          <div class="course-map" id="courseMap"></div><div class="lesson" id="lesson"></div><div class="glossary"><div class="glossary-head"><div><div class="kicker">Glossario essenziale</div><p>Le parole più importanti, spiegate in breve.</p></div><button class="btn secondary glossary-toggle" id="advancedGlossaryToggle" type="button" aria-expanded="false" aria-controls="advancedGlossary">Altre parole utili</button></div><div class="glossary-grid" id="glossary"></div><div class="advanced-glossary" id="advancedGlossary" hidden><div class="advanced-glossary-intro"><div><div class="kicker">Per capire strumenti, IA e progettazione digitale</div><h3>Altre parole utili</h3></div><p>Le parole tecniche sono spiegate con esempi. Apri questa sezione quando incontri un termine nuovo.</p></div><div class="advanced-glossary-groups" id="advancedGlossaryGroups"></div></div></div><section class="teacher-course-test" id="teacherCourseTest" hidden><div class="kicker">Autoformazione docenti · 4 ore</div><h3>Domande di ripasso DigComp 3.0</h3><p>Rispondi alle 30 domande per ripassare gli argomenti del corso. Non c’è un voto minimo: l’attestazione documenta la partecipazione dichiarata al percorso di 4 ore. Puoi rileggere i capitoli e cambiare le risposte. Il PDF è riservato ai docenti interni autenticati e deve essere registrato e validato dall’Istituto.</p><div id="teacherTestContent"></div></section>
+          <details class="dc-framework" id="digcompFramework"></details><div class="course-map" id="courseMap"></div><div class="lesson" id="lesson"></div><div class="glossary"><div class="glossary-head"><div><div class="kicker">Glossario essenziale</div><p>Le parole più importanti, spiegate in breve.</p></div><button class="btn secondary glossary-toggle" id="advancedGlossaryToggle" type="button" aria-expanded="false" aria-controls="advancedGlossary">Altre parole utili</button></div><div class="glossary-grid" id="glossary"></div><div class="advanced-glossary" id="advancedGlossary" hidden><div class="advanced-glossary-intro"><div><div class="kicker">Per capire strumenti, IA e progettazione digitale</div><h3>Altre parole utili</h3></div><p>Le parole tecniche sono spiegate con esempi. Apri questa sezione quando incontri un termine nuovo.</p></div><div class="advanced-glossary-groups" id="advancedGlossaryGroups"></div></div></div><section class="teacher-course-test" id="teacherCourseTest" hidden><div class="kicker">Autoformazione docenti · 4 ore</div><h3>Domande di ripasso DigComp 3.0</h3><p>Rispondi alle 30 domande per ripassare gli argomenti del corso. Non c’è un voto minimo: l’attestazione documenta la partecipazione dichiarata al percorso di 4 ore. Puoi rileggere i capitoli e cambiare le risposte. Il PDF è riservato ai docenti interni autenticati e deve essere registrato e validato dall’Istituto.</p><div id="teacherTestContent"></div></section>
+        </section>
+        <section class="section" id="tab-corsi-docenti" role="tabpanel" hidden>
+          <div class="section-head"><div><div class="kicker">06 · Autoformazione docenti</div><h2>Tre corsi da 10 ore</h2><p class="lead">Percorsi autonomi costruiti con NotebookLM a partire da webinar e documenti verificati, adattati da StradiLab. Ogni corso ha moduli da studiare, una verifica finale di 30 domande e un attestato da 10 ore da caricare in Formazione interna.</p></div><span class="role-pill">Profilo docente</span></div>
+          <div class="notice"><strong>Come funziona.</strong> Apri un corso, segna i moduli man mano che li completi, supera la verifica finale (almeno 21 risposte corrette su 30, con domande di tipo diverso) e dichiara le ore svolte. Con l’account docente d’istituto ottieni l’attestato PDF. I progressi restano su questo dispositivo e sono separati per account.</div>
+          <div class="corsi-grid" id="corsiGrid"></div>
         </section>
       </div>
     </section>
@@ -200,14 +207,16 @@
   <script type="application/x-stradilab" data-src="assessment-vote.js"></script>
   <script type="application/x-stradilab" data-src="vendor/jspdf.js"></script>
   <script type="application/x-stradilab" data-src="certificate-archive.js?v=2"></script>
-  <script type="application/x-stradilab" data-src="digcomp-course.js?v=26"></script>
+  <script type="application/x-stradilab" data-src="digcomp-course.js?v=27"></script>
   <script type="application/x-stradilab" data-src="role-state.js?v=7"></script>
   <script type="application/x-stradilab" data-src="progress-drive-model.js"></script>
   <script type="application/x-stradilab" data-src="progress-drive.js"></script>
   <script type="application/x-stradilab" data-src="stradilab-auth.js?v=2"></script>
   <script type="application/x-stradilab" data-src="teacher-auth.js?v=3"></script>
   <script type="application/x-stradilab" data-src="results-pdf.js?v=6"></script>
-  <script type="application/x-stradilab" data-src="app.js?v=5"></script>
+  <script type="application/x-stradilab" data-src="corsi/corsi-config.js?v=2"></script>
+  <script type="application/x-stradilab" data-src="corsi-hub.js?v=1"></script>
+  <script type="application/x-stradilab" data-src="app.js?v=6"></script>
   <script src="tab-lock.js"></script>
 </body>
 </html>

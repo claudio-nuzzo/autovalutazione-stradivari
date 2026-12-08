@@ -24,6 +24,8 @@ jobs:
       - run: node --check autovalutazione-app/progress-drive.js
       - run: node --check autovalutazione-app/progress-storage.js
       - run: node --check autovalutazione-app/tab-lock.js
+      - run: node --check autovalutazione-app/corso.js
+      - run: node --check autovalutazione-app/corsi-hub.js
       - run: npm run test:archive
       - run: npm run test:workerd
       - run: npm run test:progress

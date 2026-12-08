@@ -62,3 +62,11 @@ Il percorso segue sei passaggi: livello, argomento, teoria, ripasso, esercizi, v
 La sezione «Teoria e ripasso» è sempre nella navigazione inferiore. Le 30 pillole restano in Deepstrad: il portale contiene soltanto un richiamo, senza duplicarle. Il glossario, le sintesi delle tre analisi e il creatore di sfide restano disponibili. La banca di 1431 attività, le verifiche finali, le gare, l’accesso e il salvataggio degli esiti su Drive sono conservati.
 
 `npm run build:theory` valida i tre file editoriali JSON e genera `theory-data.js`; la CI confronta il risultato con le sorgenti per impedire di pubblicare una copia vecchia. I testi sono stati rivisti da un secondo lettore e ripuliti dalle formule artificiose. La revisione editoriale resta distinta dalla verifica automatica della struttura.
+
+## Corsi docenti da 10 ore · aggiornamento 8 dicembre 2026
+
+Nella sezione «06 · Corsi docenti · 10 ore» (solo profilo docente) ci sono tre corsi di autoformazione: DigComp 3.0 a scuola, Intelligenza artificiale a scuola (D.M. 215/2026, AI Act, GDPR) e Pratiche didattiche alle superiori. I contenuti sono siti generati con NotebookLM a partire da webinar e documenti verificati (`autovalutazione-app/corsi/*.html`), mostrati dentro la pagina comune `corso.html?c=<slug>` con lo stile StradiLab.
+
+Ogni corso ha: moduli rilevati automaticamente dalle sezioni del sito (pulsante «Segna il modulo come completato», sincronizzato anche con i pulsanti del sito); verifica finale di 30 domande (`corsi/*-verifica.json`: 14 a risposta singola, 6 a risposta multipla, 5 vero/falso, 3 abbinamenti, 2 sequenze; opzioni rimescolate a ogni tentativo; soglia 21/30); attestato PDF da 10 ore per il docente autenticato che ha completato i moduli, superato la verifica e dichiarato le ore. L’attestato si scarica e va caricato in Formazione interna: non passa dall’archivio centrale, che oggi accetta solo l’attestato DigComp da 4 ore. I progressi restano nel browser, separati per account (`stradilab-corso:v1:<email>:<slug>`). Configurazione in `corsi/corsi-config.js`; test: `node tests/corsi-docenti.cjs`.
+
+Il corso DigComp da 4 ore (scheda 04) è stato arricchito con il quadro DigComp 3.0 in una pagina, le competenze di ogni capitolo, attività pronte per la classe, errori comuni e indicazioni dai webinar su IA e Linee guida.

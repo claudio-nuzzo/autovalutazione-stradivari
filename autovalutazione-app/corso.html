@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Corso docenti · Didattica e metodi · Stradivari</title>
+  <meta name="description" content="Corsi di autoformazione docenti da 10 ore dell'IIS Antonio Stradivari di Cremona.">
+  <link rel="icon" href="https://stradilab.org/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stradilab-theme.css?v=22">
+  <link rel="stylesheet" href="corso.css?v=2">
+</head>
+<body class="course-page">
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="https://stradilab.org" aria-label="StradiLab — home">STRADI<span>LAB</span></a>
+      <nav class="topnav" aria-label="Collegamenti">
+        <a href="./#corsi-docenti">← Didattica e metodi</a>
+        <a href="https://formazione-interna.stradilab.org/" target="_blank" rel="noopener">Formazione interna</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap course-main">
+    <section class="course-hero">
+      <div>
+        <div class="eyebrow">Autoformazione docenti · <span id="courseHours">10</span> ore</div>
+        <h1 id="courseTitle">Corso</h1>
+        <p id="courseSubtitle"></p>
+      </div>
+      <div class="course-hero-panel">
+        <div class="kicker">Il tuo percorso</div>
+        <div class="course-progress"><i id="courseProgressBar"></i></div>
+        <strong id="courseProgressLabel">0%</strong>
+        <div id="sl-login"></div>
+        <p class="course-auth" id="courseAuth" role="status" aria-live="polite">Accedi con l’account @istitutostradivari.it per salvare i progressi sul tuo profilo e ottenere l’attestato.</p>
+      </div>
+    </section>
+
+    <nav class="course-steps" aria-label="Fasi del corso">
+      <button type="button" class="course-step active" data-view="studio"><b>1</b>Studia i moduli<small>9 ore</small></button>
+      <button type="button" class="course-step" data-view="verifica"><b>2</b>Verifica finale<small>30 domande · 1 ora</small></button>
+      <button type="button" class="course-step" data-view="attestato"><b>3</b>Attestato<small>10 ore</small></button>
+    </nav>
+
+    <section class="course-view" id="view-studio">
+      <div class="course-layout">
+        <aside class="course-modules" aria-label="Moduli del corso">
+          <div class="kicker">Moduli</div>
+          <ol id="moduleList"></ol>
+          <p class="course-hint">Apri un modulo, studialo nel riquadro e segnalo come completato. I progressi restano su questo dispositivo, separati per account.</p>
+        </aside>
+        <div class="course-content">
+          <div class="course-content-bar"><span id="currentModule">Caricamento dei contenuti…</span><button type="button" class="btn" id="markModule" disabled>Segna il modulo come completato</button></div>
+          <iframe id="courseFrame" title="Contenuti del corso" loading="eager"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="course-view" id="view-verifica" hidden>
+      <div class="section-head"><div><div class="kicker">Verifica finale</div><h2>30 domande sul corso</h2><p class="lead">Domande di tipo diverso: risposta singola, risposte multiple, vero o falso, abbinamenti e sequenze. Servono almeno <strong id="passMark">21</strong> risposte corrette. Puoi ripetere la verifica: le opzioni cambiano ordine a ogni tentativo.</p></div></div>
+      <div id="testGate" class="notice"></div>
+      <form id="testForm" novalidate></form>
+      <div id="testResult" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="course-view" id="view-attestato" hidden>
+      <div class="section-head"><div><div class="kicker">Attestato di partecipazione</div><h2>Chiudi il percorso</h2><p class="lead">L’attestato richiede l’accesso con account docente, tutti i moduli completati, la verifica superata e la dichiarazione delle ore svolte.</p></div></div>
+      <ul class="certificate-checklist" id="certificateChecklist"></ul>
+      <label class="teach-options" id="declarationLabel"><input type="checkbox" id="declaration"><span>Dichiaro di aver svolto personalmente il percorso di 10 ore, comprese letture, attività e verifica finale. La durata non è misurata automaticamente.</span></label>
+      <div class="certificate-actions"><button class="btn" type="button" id="makeCertificate" disabled>Scarica l’attestato PDF</button><span id="certificateStatus" role="status" aria-live="polite"></span></div>
+      <p class="course-hint">Carica il PDF nel <a href="https://formazione-interna.stradilab.org/" target="_blank" rel="noopener">portale Formazione interna</a>: le ore sono riconosciute dopo la validazione dell’Istituto.</p>
+    </section>
+  </main>
+
+  <div id="pdfReport" aria-hidden="true"></div>
+
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="corsi/corsi-config.js?v=2"></script>
+  <script src="vendor/jspdf.js"></script>
+  <script src="certificate-archive.js?v=2"></script>
+  <script src="stradilab-auth.js?v=2"></script>
+  <script src="corso.js?v=2"></script>
+</body>
+</html>
