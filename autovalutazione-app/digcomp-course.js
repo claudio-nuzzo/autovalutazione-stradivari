@@ -560,7 +560,7 @@
       const snapshot = {schoolYear: '2026/27', name: teacherName, course, finalTest: {completed: Boolean(teacherTestResult)},
         method: window.StradivariTeaching?.getResults?.(), declaration: trainingDeclared, completedAt: courseCompletedAt};
       const archive = await window.StradilabCertificateArchive.archive(snapshot, () => bytes);
-      if (status) status.textContent = 'PDF scaricato e copia salvata nell’Archivio generale 2026/27, in Formazione e attestati → Corso DigComp 3.0.';
+      if (status) status.textContent = 'Attestazione salvata nell’Archivio generale 2026/27, in Formazione e attestati → Corso DigComp 3.0. Il PDF è stato scaricato.';
       let download = document.getElementById('downloadArchivedCertificate');
       if (!download && card) { download = document.createElement('button'); download.id = 'downloadArchivedCertificate'; download.className = 'btn secondary'; download.type = 'button'; card.appendChild(download); }
       if (download) {
