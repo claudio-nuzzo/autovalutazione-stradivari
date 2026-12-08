@@ -8,11 +8,14 @@
     `stradivari-assessment-v1:${email}:alunno`, `stradivari-assessment-v1:${email}:docente`,
     `stradivari-digcomp-v1-suppressed:${email}`
   ];
+  // Corsi docenti da 10 ore: chiavi aggiunte dopo, facoltative per i registri scritti prima.
+  const courses = email => ['digcomp', 'ia-scuola', 'pratiche'].map(slug => `stradilab-corso:v1:${email}:${slug}`);
   function validate(email, entries) {
-    const keys = allowed(email);
-    if (!/^[^@\s]+@istitutostradivari\.it$/.test(email) || !Array.isArray(entries) || entries.length !== keys.length ||
-        new Set(entries.map(entry => entry?.key)).size !== keys.length ||
-        !entries.every(entry => keys.includes(entry.key) && (entry.value === null || typeof entry.value === 'string'))) {
+    const keys = allowed(email), optional = courses(email);
+    const listed = Array.isArray(entries) ? entries.map(entry => entry?.key) : [];
+    if (!/^[^@\s]+@istitutostradivari\.it$/.test(email) || !Array.isArray(entries) ||
+        new Set(listed).size !== entries.length || !keys.every(key => listed.includes(key)) ||
+        !entries.every(entry => (keys.includes(entry.key) || optional.includes(entry.key)) && (entry.value === null || typeof entry.value === 'string'))) {
       throw Error('Il registro di recupero locale non è valido.');
     }
   }

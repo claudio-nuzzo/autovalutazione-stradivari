@@ -8,3 +8,5 @@ a{color:var(--sl-red)}
 button,.btn{font-family:Inter,system-ui,sans-serif!important}
 :focus-visible{outline:3px solid var(--sl-gold)!important;outline-offset:2px}
 @media print{body{background:#fff!important}}
+/* L'avanzamento è mostrato dal portale: si nascondono contatori e azzeramenti interni al sito. */
+.progress-cluster,.progress-pill,#reset-progress-btn{display:none!important}
