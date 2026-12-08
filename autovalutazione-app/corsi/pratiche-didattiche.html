@@ -1,0 +1,2305 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="artifact-type" content="narrative">
+<meta name="design-style" content="briefing">
+<title>Pratiche didattiche alle superiori: classe, inclusione, competenze socio-emotive — IIS «A. Stradivari» Cremona</title>
+<style>
+:root {
+  color-scheme: light;
+  --background: #f6f4ef;
+  --surface-container-low: #ffffff;
+  --surface-container: #ede9df;
+  --surface-container-high: #e3ddd0;
+  --on-surface: #16130f;
+  --on-surface-variant: #4f4940;
+  --outline: #2e2923;
+  --outline-variant: #d2cabd;
+
+  --primary: #9b2335;
+  --on-primary: #ffffff;
+  --primary-container: #f8e8ea;
+  --on-primary-container: #661320;
+  --secondary: #294c70;
+  --on-secondary: #ffffff;
+  --secondary-container: #e8eff6;
+  --gold: #d8a12e;
+  --gold-soft: #faf1dc;
+  --gold-ink: #6b4b08;
+
+  --positive: #226649;
+  --positive-soft: #e6f2ec;
+  --warning: #8a5a00;
+  --error: #9b2335;
+  --on-error: #ffffff;
+  --focus: #294c70;
+
+  --data-1: #9b2335;
+  --data-2: #294c70;
+  --data-3: #d8a12e;
+  --data-4: #226649;
+  --data-context: #c7bfb0;
+
+  --font-headline: Georgia, 'Times New Roman', Times, serif;
+  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-label: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --display-size: clamp(2rem, 1.4rem + 2.4vw, 3.1rem);
+  --headline-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.05rem);
+  --subhead-size: clamp(1.125rem, 1.02rem + 0.45vw, 1.35rem);
+  --body-size: clamp(1rem, 0.96rem + 0.18vw, 1.09rem);
+  --label-size: 0.78rem;
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+
+  --rounded: 0.5rem;
+  --rounded-lg: 0.875rem;
+  --rounded-pill: 999px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-short: 200ms;
+  --card-border: 1px solid var(--outline-variant);
+  --section-rule: 2px solid var(--outline);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+  overflow-x: clip;
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: 1.65;
+}
+header { position: static !important; }
+
+a { color: var(--secondary); text-decoration: underline; text-underline-offset: 3px; }
+a:hover { color: var(--primary); }
+button, input, select, textarea { font-family: inherit; font-size: inherit; }
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: var(--space-sm);
+  background: var(--secondary);
+  color: var(--on-secondary);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--rounded);
+  z-index: 1000;
+}
+.skip-link:focus { left: var(--space-md); }
+
+/* Fixed top utility bar */
+.fixed-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 900;
+  background: var(--surface-container-low);
+  border-bottom: 2px solid var(--primary);
+  box-shadow: 0 2px 12px rgba(22, 19, 15, 0.06);
+}
+.fixed-nav-inner {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: var(--space-sm) var(--space-lg);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+.brand-block {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+.brand-badge {
+  background: var(--primary);
+  color: var(--on-primary);
+  font-family: var(--font-label);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--rounded);
+}
+.brand-title {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--on-surface);
+}
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+.progress-pill {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  background: var(--surface-container);
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--rounded-pill);
+  border: var(--card-border);
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+}
+.progress-track {
+  width: 110px;
+  height: 8px;
+  background: var(--outline-variant);
+  border-radius: var(--rounded-pill);
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--primary);
+  transition: width var(--dur-short) var(--ease-out);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0.55rem 1.05rem;
+  border-radius: var(--rounded);
+  border: 1px solid var(--outline-variant);
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+}
+.btn:hover { background: var(--surface-container); border-color: var(--outline); }
+.btn-primary { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+.btn-primary:hover { background: var(--on-primary-container); }
+.btn-secondary { background: var(--secondary); color: var(--on-secondary); border-color: var(--secondary); }
+.btn-secondary:hover { background: var(--outline); }
+.btn-gold { background: var(--gold); color: var(--on-surface); border-color: var(--gold); }
+.btn-gold:hover { background: var(--gold-soft); }
+.btn-done { background: var(--positive); color: var(--on-primary); border-color: var(--positive); }
+.btn-sm { min-height: 36px; padding: 0.35rem 0.75rem; font-size: 0.875rem; }
+
+/* Shell layout */
+.app-shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 5.5rem var(--space-lg) var(--space-2xl);
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: var(--space-xl);
+  align-items: start;
+}
+.app-shell * { min-width: 0; }
+
+/* Sticky clickable index */
+.course-sidebar {
+  position: sticky;
+  top: 5.25rem;
+  background: var(--surface-container-low);
+  border: var(--card-border);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-md);
+  max-height: calc(100vh - 6.5rem);
+  overflow-y: auto;
+}
+.sidebar-head {
+  font-family: var(--font-headline);
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 var(--space-sm);
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid var(--outline-variant);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.toc-link {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding: 0.45rem 0.6rem;
+  border-radius: var(--rounded);
+  text-decoration: none;
+  color: var(--on-surface);
+  font-size: 0.86rem;
+  line-height: 1.35;
+}
+.toc-link:hover { background: var(--surface-container); color: var(--primary); }
+.toc-link.is-done { background: var(--positive-soft); color: var(--positive); font-weight: 600; }
+.toc-meta {
+  font-family: var(--font-label);
+  font-size: 0.72rem;
+  color: var(--on-surface-variant);
+  white-space: nowrap;
+}
+
+/* Main content */
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+.hero-header {
+  background: var(--surface-container-low);
+  border: var(--card-border);
+  border-top: 5px solid var(--primary);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-xl);
+}
+.dossier-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+  border-bottom: var(--section-rule);
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+.dossier-pill {
+  background: var(--gold);
+  color: var(--on-surface);
+  font-family: var(--font-label);
+  font-weight: 700;
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--rounded);
+}
+.dossier-meta {
+  font-family: var(--font-label);
+  font-size: var(--label-size);
+  color: var(--on-surface-variant);
+  text-transform: uppercase;
+}
+h1, h2, h3, h4 {
+  font-family: var(--font-headline);
+  color: var(--on-surface);
+  line-height: 1.2;
+}
+h1 { font-size: var(--display-size); margin: 0 0 var(--space-md); }
+h2 { font-size: var(--headline-size); margin: 0 0 var(--space-sm); }
+h3 { font-size: var(--subhead-size); margin: var(--space-lg) 0 var(--space-sm); color: var(--secondary); }
+h4 { font-size: 1.05rem; margin: var(--space-md) 0 var(--space-xs); }
+
+.standfirst {
+  font-size: 1.15rem;
+  color: var(--secondary);
+  font-weight: 600;
+  margin: 0 0 var(--space-lg);
+  max-width: 72ch;
+}
+
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+.kpi-card {
+  background: var(--background);
+  border: var(--card-border);
+  border-left: 4px solid var(--secondary);
+  border-radius: var(--rounded);
+  padding: var(--space-md);
+}
+.kpi-val {
+  font-family: var(--font-headline);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+.kpi-lbl {
+  font-size: 0.84rem;
+  color: var(--on-surface-variant);
+}
+
+/* Module section styling */
+.module-section {
+  background: var(--surface-container-low);
+  border: var(--card-border);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-xl);
+  scroll-margin-top: 5.5rem;
+}
+.module-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding-bottom: var(--space-md);
+  margin-bottom: var(--space-lg);
+  border-bottom: var(--section-rule);
+}
+.module-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xs);
+}
+.mod-num {
+  background: var(--secondary);
+  color: var(--on-secondary);
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--rounded);
+}
+.mod-duration {
+  background: var(--gold-soft);
+  color: var(--gold-ink);
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--rounded);
+}
+.prose-col { max-width: 72ch; }
+
+/* Epistemic badges: NORMA vs PROPOSTA */
+.tag-norma, .tag-proposta, .tag-fonte {
+  display: inline-block;
+  font-family: var(--font-label);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  vertical-align: middle;
+}
+.tag-norma { background: var(--secondary-container); color: var(--secondary); border: 1px solid var(--secondary); }
+.tag-proposta { background: var(--primary-container); color: var(--on-primary-container); border: 1px solid var(--primary); }
+.tag-fonte { background: var(--surface-container); color: var(--on-surface-variant); border: var(--card-border); }
+
+.callout {
+  background: var(--surface-container);
+  border-left: 5px solid var(--secondary);
+  border-radius: var(--rounded);
+  padding: var(--space-md) var(--space-lg);
+  margin: var(--space-lg) 0;
+}
+.callout-norma { border-left-color: var(--secondary); background: var(--secondary-container); }
+.callout-proposta { border-left-color: var(--primary); background: var(--primary-container); }
+.callout-gold { border-left-color: var(--gold); background: var(--gold-soft); }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  gap: var(--space-lg);
+  margin: var(--space-md) 0;
+}
+.info-card {
+  background: var(--background);
+  border: var(--card-border);
+  border-radius: var(--rounded);
+  padding: var(--space-md);
+}
+.info-card h4 { margin-top: 0; color: var(--primary); }
+
+/* Data tables */
+.table-wrap { overflow-x: auto; margin: var(--space-md) 0; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+th, td {
+  text-align: left;
+  padding: 0.7rem 0.85rem;
+  border-bottom: 1px solid var(--outline-variant);
+  vertical-align: top;
+}
+th {
+  background: var(--surface-container);
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 2px solid var(--outline);
+}
+
+/* Interactive filter bars */
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: end;
+  margin: var(--space-md) 0 var(--space-lg);
+}
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+.field-group label {
+  font-family: var(--font-label);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+}
+.field-input, .field-select {
+  min-height: 44px;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid var(--outline);
+  border-radius: var(--rounded);
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+}
+.field-select { padding-right: 2rem; }
+
+/* Activity cards & Case studies */
+.activity-card, .case-card {
+  background: var(--background);
+  border: var(--card-border);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+.activity-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  border-bottom: 1px solid var(--outline-variant);
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+.pill-row { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: var(--space-sm) 0; }
+.pill {
+  font-family: var(--font-label);
+  font-size: 0.74rem;
+  padding: 0.18rem 0.55rem;
+  border-radius: var(--rounded-pill);
+  background: var(--surface-container);
+  color: var(--on-surface);
+  border: var(--card-border);
+}
+details.sub-panel {
+  margin-top: var(--space-md);
+  background: var(--surface-container-low);
+  border: var(--card-border);
+  border-radius: var(--rounded);
+  padding: var(--space-sm) var(--space-md);
+}
+details.sub-panel summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--secondary);
+  padding: 0.3rem 0;
+}
+
+/* Flashcards */
+.flashcard-stage {
+  background: var(--background);
+  border: 2px solid var(--secondary);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-xl);
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+}
+.flashcard-front {
+  font-family: var(--font-headline);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--on-surface);
+  margin: var(--space-md) 0;
+}
+.flashcard-back {
+  background: var(--surface-container);
+  border-left: 4px solid var(--primary);
+  padding: var(--space-md);
+  border-radius: var(--rounded);
+  margin-top: var(--space-md);
+}
+
+/* Quizzes */
+.quiz-box {
+  background: var(--background);
+  border: var(--card-border);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-md);
+}
+.quiz-opts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: var(--space-md) 0;
+}
+.quiz-opt-btn {
+  text-align: left;
+  justify-content: flex-start;
+  font-weight: 500;
+}
+.quiz-opt-btn.is-correct { background: var(--positive-soft); border-color: var(--positive); color: var(--positive); font-weight: 700; }
+.quiz-opt-btn.is-wrong { background: var(--primary-container); border-color: var(--error); color: var(--on-primary-container); }
+.quiz-feedback {
+  margin-top: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--rounded);
+  background: var(--surface-container);
+  font-size: 0.94rem;
+}
+
+/* SVG Infographics */
+.infographic-card {
+  background: var(--background);
+  border: var(--card-border);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+.svg-wrap { width: 100%; overflow-x: auto; }
+.svg-wrap svg { width: 100%; height: auto; min-width: 600px; display: block; }
+
+/* Podcast script & TTS */
+.podcast-player {
+  background: var(--secondary-container);
+  border: 2px solid var(--secondary);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+.podcast-line {
+  padding: var(--space-md);
+  border-radius: var(--rounded);
+  border-left: 4px solid var(--outline-variant);
+  margin-bottom: var(--space-sm);
+  background: var(--background);
+}
+.podcast-line.is-speaking {
+  border-left-color: var(--primary);
+  background: var(--gold-soft);
+}
+.speaker-tag {
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--secondary);
+  margin-bottom: 0.25rem;
+}
+
+/* Glossary */
+.glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: var(--space-md);
+}
+.glossary-item {
+  background: var(--background);
+  border: var(--card-border);
+  border-radius: var(--rounded);
+  padding: var(--space-md);
+}
+.glossary-term {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.25rem;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+    padding-top: 6.75rem;
+  }
+  .course-sidebar {
+    position: static;
+    max-height: none;
+  }
+}
+@media (max-width: 640px) {
+  .app-shell { padding: 7.5rem var(--space-sm) var(--space-xl); }
+  .module-section, .hero-header { padding: var(--space-md); }
+  .fixed-nav-inner { padding: var(--space-sm); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Print stylesheet */
+@media print {
+  .fixed-nav, .course-sidebar, .no-print, .btn, .filter-row { display: none !important; }
+  .app-shell { display: block; padding: 0; max-width: 100%; }
+  .module-section, .hero-header, .activity-card, .case-card {
+    border: 1px solid #999;
+    break-inside: avoid-page;
+    box-shadow: none;
+    margin-bottom: 1.2rem;
+  }
+  body { background: #ffffff; color: #000000; font-size: 10.5pt; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Vai al contenuto principale</a>
+
+<nav class="fixed-nav" aria-label="Barra di navigazione e avanzamento del corso">
+  <div class="fixed-nav-inner">
+    <div class="brand-block">
+      <span class="brand-badge">IIS «A. Stradivari» Cremona</span>
+      <span class="brand-title">Pratiche didattiche alle superiori</span>
+    </div>
+    <div class="nav-controls">
+      <div class="progress-pill" aria-live="polite">
+        <span>Avanzamento: <strong id="progress-label">0 / 13 moduli (0h 00m / 9h)</strong></span>
+        <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-bar"></div></div>
+      </div>
+      <button type="button" class="btn btn-sm no-print" onclick="window.print()">Stampa dispensa</button>
+      <button type="button" class="btn btn-sm no-print" id="reset-progress-btn" onclick="resetCourseProgress(this)">Azzera progressi</button>
+    </div>
+  </div>
+</nav>
+
+<div class="app-shell">
+  <aside class="course-sidebar" aria-label="Indice dei moduli del corso">
+    <div class="sidebar-head">
+      <span>Mappa del corso (9 ore)</span>
+      <span class="toc-meta">+1h verifica finale</span>
+    </div>
+    <ol class="toc-list" id="toc-list">
+      <li><a class="toc-link" href="#mod-1" data-toc="mod-1"><span>1. Introduzione e mappa</span><span class="toc-meta">20 min</span></a></li>
+      <li><a class="toc-link" href="#mod-2" data-toc="mod-2"><span>2. Gestire la classe oggi</span><span class="toc-meta">55 min</span></a></li>
+      <li><a class="toc-link" href="#mod-3" data-toc="mod-3"><span>3. Il docente prima di tutto</span><span class="toc-meta">45 min</span></a></li>
+      <li><a class="toc-link" href="#mod-4" data-toc="mod-4"><span>4. Competenze socio-emotive</span><span class="toc-meta">60 min</span></a></li>
+      <li><a class="toc-link" href="#mod-5" data-toc="mod-5"><span>5. Inclusione e PEI</span><span class="toc-meta">80 min</span></a></li>
+      <li><a class="toc-link" href="#mod-6" data-toc="mod-6"><span>6. Intercultura e ambiente</span><span class="toc-meta">45 min</span></a></li>
+      <li><a class="toc-link" href="#mod-7" data-toc="mod-7"><span>7. Didattica attiva, gaming, IA</span><span class="toc-meta">55 min</span></a></li>
+      <li><a class="toc-link" href="#mod-8" data-toc="mod-8"><span>8. 15 Attività pronte</span><span class="toc-meta">60 min</span></a></li>
+      <li><a class="toc-link" href="#mod-9" data-toc="mod-9"><span>9. 10 Casi di studio</span><span class="toc-meta">40 min</span></a></li>
+      <li><a class="toc-link" href="#mod-10" data-toc="mod-10"><span>10. Flashcard e Quiz</span><span class="toc-meta">25 min</span></a></li>
+      <li><a class="toc-link" href="#mod-11" data-toc="mod-11"><span>11. Infografiche</span><span class="toc-meta">20 min</span></a></li>
+      <li><a class="toc-link" href="#mod-12" data-toc="mod-12"><span>12. Podcast a due voci</span><span class="toc-meta">20 min</span></a></li>
+      <li><a class="toc-link" href="#mod-13" data-toc="mod-13"><span>13. Glossario e Fonti</span><span class="toc-meta">15 min</span></a></li>
+    </ol>
+  </aside>
+
+  <main class="main-content" id="main-content">
+    <header class="hero-header">
+      <div class="dossier-bar">
+        <span class="dossier-pill">Autoformazione Docenti · 10 Ore</span>
+        <span class="dossier-meta">IIS «A. Stradivari» Cremona · Moda · Arredo · Liceo Artistico · Liceo Musicale · Liuteria</span>
+      </div>
+      <h1>Pratiche didattiche alle superiori: classe, inclusione, competenze socio-emotive</h1>
+      <p class="standfirst">Percorso operativo in 13 moduli (9 ore di studio, attività, casi reali e autoverifica; decima ora riservata alla verifica finale in istituto), fondato integralmente sui 14 webinar del dossier e calibrato sugli indirizzi artistici, musicali, artigianali e professionali.</p>
+      <div class="callout callout-gold">
+        <strong>Patto epistemologico del corso:</strong> ogni affermazione riporta il webinar di provenienza e distingue in modo esplicito ciò che è <span class="tag-norma">NORMA</span> (leggi, decreti, linee guida ministeriali vigenti) da ciò che è <span class="tag-proposta">PROPOSTA / OPINIONE</span> (strategie didattiche, modelli di ricerca e riflessioni dei relatori).
+      </div>
+      <div class="kpi-strip">
+        <div class="kpi-card"><div class="kpi-val">9h + 1h</div><div class="kpi-lbl">540 min di moduli + 1h verifica finale</div></div>
+        <div class="kpi-card"><div class="kpi-val">14 Webinar</div><div class="kpi-lbl">Erickson, Zanichelli, Deascuola, Rizzoli, Scuola Oltre</div></div>
+        <div class="kpi-card"><div class="kpi-val">15 Schede</div><div class="kpi-lbl">Adattate a Moda, Arredo, Artistico, Musicale, Liuteria</div></div>
+        <div class="kpi-card"><div class="kpi-val">50+ Card &amp; Termini</div><div class="kpi-lbl">Quiz per modulo, 10 casi, podcast TTS, 4 SVG</div></div>
+      </div>
+    </header>
+
+    <!-- MODULO 1 -->
+    <section id="mod-1" class="module-section">
+      <div class="module-head">
+        <div>
+          <div class="module-kicker"><span class="mod-num">Modulo 01</span><span class="mod-duration">20 min</span></div>
+          <h2>Introduzione e mappa del corso</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-complete-btn="mod-1" onclick="toggleModuleComplete('mod-1')">Segna come completato</button>
+      </div>
+      <div class="prose-col">
+        <p>Questo manuale di autoformazione nasce per i consigli di classe dell’IIS «A. Stradivari» di Cremona, un istituto in cui convivono laboratori di <strong>Moda</strong>, <strong>Arredo e Legno</strong>, <strong>Liuteria</strong>, <strong>Liceo Artistico</strong> e <strong>Liceo Musicale</strong>. Proprio in contesti ad alta intensità laboratoriale, performativa ed espressiva, l’apprendimento disciplinare non può essere separato dal clima relazionale, dalla regolazione emotiva e dalla progettazione inclusiva.</p>
+        <p><span class="tag-fonte">Fonte: «Le competenze socio emotive nel quadro della sperimentazione nazionale» (Deascuola)</span> Come ricorda il presidente del CSPI Damiano Previtali citando Aristide Gabelli (1888), le cognizioni lasciate a sé stesse decadono nel tempo; per permanere devono integrarsi con motivazione, senso e competenze non cognitive. Allo stesso modo, la ricerca OCSE 2023 mostra che perseveranza, motivazione e responsabilità correlano positivamente con i risultati nelle discipline di base.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Modulo</th><th>Contenuto chiave</th><th>Durata</th><th>Fonti principali</th></tr></thead>
+          <tbody>
+            <tr><td>01</td><td>Architettura del corso e patto epistemologico</td><td>20 min</td><td>Quadro trasversale dei 14 webinar</td></tr>
+            <tr><td>02</td><td>Gestire la classe oggi: comunicazione, conflitti, motivazione</td><td>55 min</td><td>Gestire la classe oggi (Zanichelli/Erickson)</td></tr>
+            <tr><td>03</td><td>Il docente prima di tutto: mindfulness e anti-burnout</td><td>45 min</td><td>Prima il docente (Rizzoli); Calmare la mente; Oltre il benessere</td></tr>
+            <tr><td>04</td><td>Competenze socio-emotive (L. 22/2025, DM 620/26) e valutazione</td><td>60 min</td><td>Competenze socio emotive; Valutare le competenze socio emotive</td></tr>
+            <tr><td>05</td><td>Inclusione: PEI ICF, GLO, Decreto Scuola, SIDI, visione, schede</td><td>80 min</td><td>PEI inclusivo; PEI e Decreto Scuola; PEI digitale; Visione/Dislessia</td></tr>
+            <tr><td>06</td><td>Intercultura, disuguaglianze (REVERSE-ED) e DM 33/2026</td><td>45 min</td><td>REVERSE-ED; DM 33/2026 Cittadinanza Ambientale</td></tr>
+            <tr><td>07</td><td>Didattica attiva, gaming (Videogame Therapy) e IA etica</td><td>55 min</td><td>Gestire la classe oggi; Gaming in classe; AI Ready</td></tr>
+            <tr><td>08</td><td>15 schede didattiche pronte per i 5 indirizzi Stradivari</td><td>60 min</td><td>Sintesi operativa da tutti i webinar</td></tr>
+            <tr><td>09</td><td>10 casi di studio realistici con domande e commenti</td><td>40 min</td><td>Casi d’aula superiori adattati allo Stradivari</td></tr>
+            <tr><td>10–13</td><td>50 flashcard, quiz per modulo, 4 SVG, podcast TTS, glossario, fonti</td><td>80 min</td><td>Verifica formativa e consolidamento finale (totale 9h; 10ª ora in presenza/verifica)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- MODULO 2 -->
+    <section id="mod-2" class="module-section">
+      <div class="module-head">
+        <div>
+          <div class="module-kicker"><span class="mod-num">Modulo 02</span><span class="mod-duration">55 min</span></div>
+          <h2>Gestire la classe oggi: clima, comunicazione, conflitti e motivazione</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-complete-btn="mod-2" onclick="toggleModuleComplete('mod-2')">Segna come completato</button>
+      </div>
+      <div class="prose-col">
+        <p><span class="tag-fonte">Fonte: «Gestire la classe oggi (scuola superiore)» (laZ Formazione – Zanichelli / Erickson, Laura Biancato e Mara Cinel)</span> <span class="tag-proposta">PROPOSTA DEI RELATORI</span> Le relatrici partono da quattro nuclei critici della secondaria di secondo grado: comunicazione efficace, motivazione e autostima, gestione dei conflitti, didattica attiva e coinvolgimento.</p>
+        <h3>1. Comunicazione bidirezionale contro il monologo</h3>
+        <p>Nel caso di Giovanna, docente di matematica appassionata ma ignorata dalla classe, l’errore più diffuso nei sondaggi tra insegnanti (74%) è «fare un discorso alla classe» richiamando le regole, oppure imporre norme rigide unilaterali o minacciare l’intervento di vicepreside/dirigente. Secondo Cinel, minacciare un’autorità esterna comunica agli studenti che il docente non sa gestire la relazione e può generare ironia invece che rispetto. La risposta efficace è l’<strong>autorevolezza empatica</strong>: mantenere chiara la distinzione dei ruoli aprendo però un ascolto non giudicante (ispirato alla Comunicazione Non Violenta, bacheca delle emozioni, sondaggi rapidi e canali asincroni concordati). In un laboratorio di Liuteria o Moda, ciò significa chiedere: «Che cosa vi blocca in questo passaggio tecnico?» invece di redarguire l’intero gruppo.</p>
+        <h3>2. Motivazione, autostima e garbo</h3>
+        <p>Biancato chiarisce un fraintendimento frequente: alimentare l’autostima non significa abbassare il livello o rendere tutto facile, bensì proporre difficoltà significative e raggiungibili. Nel caso di Marco, neo-docente di inglese di fronte a una seconda superiore spenta, gli errori principali sono focalizzarsi solo sul risultato ignorando il processo, trascurare gli sforzi individuali e creare confronti competitivi malsani («guarda lui invece ce la fa»), che possono umiliare e demolire la fiducia con una sola frase.</p>
+        <div class="callout callout-proposta">
+          <strong>Strategie pratiche proposte (Biancato &amp; Cinel):</strong>
+          <ul>
+            <li><strong>Garbo e accoglienza:</strong> entrare in aula guardando e sorridendo agli studenti; anticipare le difficoltà con fiducia («È complesso, ma lavorando insieme ce la farete»).</li>
+            <li><strong>Metodo SMART per obiettivi d’aula:</strong> <em>Specific</em> (cosa, con chi, con quali strumenti), <em>Measurable</em> (criteri/rubriche noti prima), <em>Achievable</em> (calibrato sui prerequisiti), <em>Relevant</em> (legato a contesti reali), <em>Time-bound</em> (scadenze brevi e attività variate).</li>
+            <li><strong>Reframing dell’errore e peer review:</strong> trattare l’errore come dato di lavoro (richiamando Daniela Lucangeli e Popper), integrando autovalutazione e revisione tra pari.</li>
+          </ul>
+        </div>
+        <h3>3. Gestire i conflitti, l’oppositività e l’ironia</h3>
+        <p>Quando una terza turbolenta manifesta reazioni oppositive (caso di Daniele, docente rigoroso con postura chiusa a braccia conserte), imporre l’autorità o negare spazio al dialogo alimenta la sfida. Cinel evidenzia che il comportamento oppositivo spesso maschera un disagio personale, modelli familiari conflittuali o mancanza di strumenti comunicativi: occorre indagare prima individualmente (col docente o lo psicopedagogista/coordinatore) e poi lavorare sul gruppo classe con pratiche di <em>Social Emotional Learning</em> (SEL), resilienza e feedback sul voto negativo che distinguano la prestazione dal valore della persona («Il tuo compito vale 4, non tu vali 4»).</p>
+        <p><strong>Gestione dell’ironia:</strong> in aula, l’ironia può assumere due volti opposti. Da un lato, la minaccia di figure esterne o la ricerca di scontro frontale suscita ironia difensiva e perdita di autorevolezza da parte dei ragazzi; dall’altro, un uso calibrato, benevolo e non sarcastico del registro leggero — mai rivolto contro lo studente meno capace — aiuta a disinnescare la tensione senza umiliare. Inoltre, come sottolinea Biancato, la coerenza dell’intero consiglio di classe e l’abolizione della media aritmetica sul registro (esperienza dell’ITET Einaudi di Bassano) riducono la conflittualità legata ai voti numerici.</p>
+      </div>
+    </section>
+
+    <!-- MODULO 3 -->
+    <section id="mod-3" class="module-section">
+      <div class="module-head">
+        <div>
+          <div class="module-kicker"><span class="mod-num">Modulo 03</span><span class="mod-duration">45 min</span></div>
+          <h2>Il docente prima di tutto: competenze socio-emotive, mindfulness e prevenzione del burnout</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-complete-btn="mod-3" onclick="toggleModuleComplete('mod-3')">Segna come completato</button>
+      </div>
+      <div class="prose-col">
+        <p><span class="tag-fonte">Fonti: «Prima il docente: competenze per educare» (Rizzoli Education, Cristina Prandi); «WEBINAR: Calmare la mente, gestire le emozioni con la mindfulness» e «WEBINAR: Oltre il benessere - La cura di chi cura» (Scuola Oltre, Monia Monti)</span></p>
+        <p><span class="tag-proposta">PROPOSTA DEI RELATORI</span> Non è possibile educare alle competenze socio-emotive senza allenare prima quelle dell’insegnante. Cristina Prandi richiama il modello <strong>CASEL</strong> (fondato nel 1994 al Fetzer Institute) applicato alla sostenibilità della professione docente per prevenire il burnout: lo stato emotivo con cui l’insegnante varca la soglia dell’aula (ad esempio l’irritazione per un imprevisto mattutino) contagia immediatamente il clima della classe.</p>
+        <div class="card-grid">
+          <div class="info-card">
+            <h4>Il Meta-momento (Prandi)</h4>
+            <p>Pausa consapevole basata sul respiro inserita tra uno stimolo stressante in aula e la risposta del docente. Permette di sostituire la reazione impulsiva «di pancia» con una scelta intenzionale coerente con il proprio miglior sé professionale.</p>
+          </div>
+          <div class="info-card">
+            <h4>Decisioni responsabili e comunità (Prandi)</h4>
+            <p>Valutare l’impatto socio-emotivo delle scelte didattiche, interrompere gli automatismi etici nella valutazione/inclusione e ridurre il carico lavorativo grazie a comunità di pratica dipartimentali che condividono materiali e routine.</p>
+          </div>
+          <div class="info-card">
+            <h4>Mindfulness e protocollo MBSR (Monti)</h4>
+            <p>Monia Monti ricorda la definizione di Jon Kabat-Zinn (protocollo MBSR dal 1979): portare attenzione intenzionale al momento presente in modo non giudicante, collegando la triade <em>mente–corpo–emozioni</em> per calmare la «scimmia mentale» che rimugina su passato e futuro.</p>
+          </div>
+          <div class="info-card">
+            <h4>Pratiche rapide per chi cura (Monti &amp; Prandi)</h4>
+            <p><strong>Termometro iniziale:</strong> annotare in 1 minuto stanchezza (1–10) e tensioni fisiche; <strong>Respiro nasale / addominale («onda del mare»):</strong> inspirare nutrendosi, espirare lasciando andare; <strong>Body scan breve:</strong> dalla testa ai piedi; <strong>Box Breathing 4-4-4-4</strong> in classe prima di una verifica o prova di strumento/laboratorio.</p>
+          </div>
+        </div>
+        <p>Prandi suggerisce inoltre tre dispositivi didattici che tutelano al contempo docente e studenti: le <strong>Thinking Routines</strong> (Project Zero di Harvard), il <strong>Diario di bordo della tenacia</strong> (dove gli studenti annotano i momenti in cui stavano per mollare e hanno proseguito) e i <strong>rituali di centratura</strong> con un post-it sul banco che ricorda un proprio punto di forza prima di una prova sfidante.</p>
+      </div>
+    </section>
+
+    <!-- MODULO 4 -->
+    <section id="mod-4" class="module-section">
+      <div class="module-head">
+        <div>
+          <div class="module-kicker"><span class="mod-num">Modulo 04</span><span class="mod-duration">60 min</span></div>
+          <h2>Competenze non cognitive e socio-emotive: norma, ricerca e valutazione nel tempo</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-complete-btn="mod-4" onclick="toggleModuleComplete('mod-4')">Segna come completato</button>
+      </div>
+      <div class="prose-col">
+        <p><span class="tag-fonte">Fonti: «Le competenze socio emotive nel quadro della sperimentazione nazionale» (Deascuola: Previtali, Gentile, Rucci) e «Valutare le competenze socio emotive e le ricadute nella scuola» (Deascuola: Laimo, Rucci, Stragapede)</span></p>
+        <div class="callout callout-norma">
+          <strong>Che cosa dice la <span class="tag-norma">NORMA</span>:</strong> la <strong>Legge 22/2025</strong> e il successivo <strong>DM 620/2026</strong> (citati da Previtali e Prandi) avviano la sperimentazione nazionale sulle competenze non cognitive/socio-emotive, chiedendo alle scuole aderenti di scegliere un framework scientifico di riferimento e di integrare queste competenze nel PTOF e nella progettazione curricolare. Previtali precisa che i documenti europei (Rapporto Draghi sulla competitività) e le ricerche OCSE/PIAAC mostrano l’urgenza di contrastare l’analfabetismo funzionale di ritorno e il calo nel problem solving collaborativo-digitale.
+        </div>
+        <h3>Il modello operativo (Gentile &amp; Pisanu, «Insegnare educando»)</h3>
+        <p><span class="tag-proposta">PROPOSTA DI RICERCA</span> Maurizio Gentile e Francesco Pisanu organizzano le risorse psicosociali per l’apprendimento in quattro dimensioni interdipendenti (<strong>effetto fionda</strong>: agire su una potenzia le altre):</p>
+        <ul>
+          <li><strong>Personalità</strong> (es. amicalità/cooperazione, coscienziosità, apertura);</li>
+          <li><strong>Capitale psicologico</strong> (speranza, efficacia, resilienza, ottimismo);</li>
+          <li><strong>Motivazione</strong> (valore attribuito al compito, persistenza);</li>
+          <li><strong>Concetto di sé</strong> (concetto di sé scolastico, autoefficacia, autostima).</li>
+        </ul>
+        <p><strong>Dati empirici chiave citati nei webinar:</strong> (1) su 17.000 studenti della secondaria di secondo grado, +1 punto nelle relazioni positive/amicalità tra pari si associa a <strong>+0,57 punti</strong> nei test standardizzati di apprendimento; (2) la meta-analisi di Cipriano su oltre mezzo milione di studenti indica che l’impatto più alto dei programmi socio-emotivi riguarda il <strong>clima di scuola e senso di sicurezza</strong> (effect size <code>0,293</code>), riducendo comportamenti problema e stress emotivo; (3) la meta-analisi di Roberts su 207 studi dimostra che i tratti di personalità sono educabili già con interventi ripetuti nell’arco di circa 8 settimane.</p>
+        <h3>Insegnare, osservare, documentare e valutare nel tempo</h3>
+        <p>Alessandra Rucci e Barbara Laimo insistono su una distinzione netta: <strong>valutare non significa dare voti alle emozioni</strong> né etichettare il carattere. Si valuta in ottica <strong>formativa (valutazione per l’apprendimento)</strong> solo ciò che è stato intenzionalmente insegnato, offrendo chiarezza sugli obiettivi («bussola degli obiettivi»), scelta moderata tra compiti equivalenti e feedback che alimentino la mentalità dinamica (<em>growth mindset</em>).</p>
+        <p>Ilaria Stragapede propone una roadmap in quattro verbi — <strong>Comprendere, Individuare, Osservare/Documentare, Interpretare</strong> — per rilevare le tracce quotidiane senza delegare tutto a esperti esterni: registri di osservazione sistematica su clima e cooperazione, <em>exit ticket</em> a fine lezione, routine di correzione tra pari (che educano la coscienziosità) e analisi congiunta dei dati in consiglio di classe per orientare le scelte didattiche successive.</p>
+      </div>
+    </section>
+
+    <!-- MODULO 5 -->
+    <section id="mod-5" class="module-section">
+      <div class="module-head">
+        <div>
+          <div class="module-kicker"><span class="mod-num">Modulo 05</span><span class="mod-duration">80 min</span></div>
+          <h2>Inclusione: PEI su base ICF, GLO, novità normative, SIDI, schede disciplinari e ruolo della visione</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-complete-btn="mod-5" onclick="toggleModuleComplete('mod-5')">Segna come completato</button>
+      </div>
+      <div class="prose-col">
+        <p><span class="tag-fonte">Fonti: «Attività didattiche per un PEI inclusivo alla secondaria di secondo grado» (Erickson: Virdis, Marteddu, Profili); «PEI e Decreto Scuola» (Erickson: Fogarolo, Zambotti); «Il PEI digitale: guida operativa su SIDI» (Scuola Oltre); «Se non fosse dislessia? Il ruolo della visione» (Scuola Oltre)</span></p>
+        <h3>1. Quadro normativo e criticità del «Decreto Scuola»</h3>
+        <div class="callout callout-norma">
+          <strong>Distinzione <span class="tag-norma">NORMA</span> vs <span class="tag-proposta">ANALISI CRITICA DEI RELATORI</span>:</strong>
+          <ul>
+            <li><strong>Normativa di base vigente:</strong> Legge 104/1992, D.Lgs. 66/2017, DI 182/2020 (modello nazionale di PEI su base bio-psico-sociale ICF articolato in 4 dimensioni: Socializzazione/Interazione/Relazione; Comunicazione/Linguaggio; Autonomia/Orientamento; Cognitiva, neuropsicologica e dell’apprendimento), D.Lgs. 62/2024 sul Progetto di Vita.</li>
+            <li><strong>Novità introdotte dal Decreto Scuola (d’urgenza, in vigore dal 1° ottobre):</strong> modifica parti limitate del D.Lgs. 66/2017 e della L. 104/1992. Il PEI ora <em>definisce</em> (non più solo «propone») con adeguata motivazione le ore di sostegno; prevede il PEI provvisorio a giugno e aggiornamenti/correttivi entro le prime due settimane di ottobre (o approvazione entro il 15 ottobre per nuovi ingressi); consente formalmente al GLO di approvare il PEI anche in assenza di una delle componenti regolarmente convocata (inclusa l’ASL). Il GLO intermedio di verifica resta invariato.</li>
+            <li><strong>Analisi critica (Flavio Fogarolo e Francesco Zambotti):</strong> i relatori segnalano che il decreto non semplifica ma irrigidisce le scadenze, rischia contenziosi tra GLO e USR sulle risorse e «ratifica cattive prassi» come l’assenza delle ASL (in tensione con il «necessario supporto» delle UVM già previsto dalla legge). Consiglio operativo dei relatori: usare gli «appigli» normativi esistenti per mantenere il PEI un documento educativo vivo e collegiale, senza ridurlo a un mero adempimento di segreteria.</li>
+          </ul>
+        </div>
+        <h3>2. Compilazione operativa del PEI digitale sulla piattaforma SIDI</h3>
+        <p><span class="tag-fonte">Fonte: «Il PEI digitale: una guida operativa alla compilazione sulla piattaforma SIDI» (Scuola Oltre)</span> Nella sezione dedicata alle 4 dimensioni ICF a testo libero vanno inseriti anzitutto i <strong>punti di forza</strong> su cui costruire gli interventi (non solo le criticità), distinguendo poi in modo rigoroso tra <strong>obiettivi</strong>, <strong>strategie</strong> (es. mediazione dell’adulto, modellamento) e <strong>strumenti</strong> (es. storie sociali, mappe, ausili tecnici). Nella sezione F4 vanno esplicitate <strong>barriere e facilitatori</strong> sia fisici (scale, laboratori) sia organizzativi (tempi di consegna). La tabella oraria, gli ausili tecnici e i criteri di valutazione disciplinari e del comportamento (medesimi criteri o personalizzati) precedono l’invio al Dirigente Scolastico per l’approvazione e la firma digitale dei componenti censiti dalla segreteria.</p>
+        <h3>3. Attività disciplinari inclusive alle superiori (Erickson)</h3>
+        <p><span class="tag-proposta">PROPOSTA OPERATIVA</span> Nel raccoglitore presentato da Salvatore Virdis, Angela Maria Marteddu e Silvia Claudia Profili, ogni scheda unisce una <strong>guida per docente curricolare e di sostegno</strong> (traguardi di competenza, obiettivi disciplinari, dimensione PEI prevalente, obiettivi personalizzati equipollenti, strategie di facilitazione, sviluppo potenziale e recupero) e una <strong>sezione operativa per lo studente</strong> basata sullo stesso argomento della classe:</p>
+        <ul>
+          <li><strong>Matematica e Scienze (Virdis):</strong> equazioni di primo grado con «bilancia algebrica» fisica e caccia al tesoro a gruppi; cellula procariote/eucariote con microscopi e modelli 3D in plastilina/materiali di recupero.</li>
+          <li><strong>Disegno e Storia dell’Arte (Marteddu):</strong> proiezioni ortogonali con triedro in cartoncino, solidi manipolabili, viste parziali pre-impostate e compito di realtà (progettare un oggetto utile per l’aula); arte egizia con tour virtuali, glossario visivo e creazione di cartelli da guida turistica.</li>
+          <li><strong>Diritto ed Economia (Profili):</strong> norma giuridica (distinzione tra norma giuridica e morale, caso pratico da giudice) e legge della domanda/offerta (lettura del punto di equilibrio e caso reale sull’ondata di freddo in Sicilia), con ruoli definiti nel piccolo gruppo (3–4 studenti), peer tutoring e scheda finale di autovalutazione metacognitiva.</li>
+        </ul>
+        <h3>4. Difficoltà di apprendimento, ruolo della visione e plusdotazione</h3>
+        <p><span class="tag-fonte">Fonte: «Se non fosse dislessia? Il ruolo della visione nelle difficoltà scolastiche» (Scuola Oltre)</span> <span class="tag-proposta">PROPOSTA INTERDISCIPLINARE</span> Alcune fatiche attribuite automaticamente a disturbi specifici di apprendimento possono avere una componente legata alla funzionalità visiva (es. affaticamento nella lettura, salto di riga, postura al banco). Il modello del «Cerchio del benessere» integra optometria visiva, psicologia del digitale, nutrizione e psicologia familiare, suggerendo ai docenti di osservare segnali corporei e visivi anche durante la cura della voce e del benessere dell’insegnante stesso.</p>
+        <p><strong>Nota sulla plusdotazione (rilevanza rispetto alle fonti):</strong> nei webinar analizzati non viene trattata in modo specifico la plusdotazione (<em>giftedness</em>) come quadro clinico-normativo dedicato; tuttavia, tutte le schede inclusive di Virdis, Marteddu e Profili prevedono una sezione esplicita di <strong>«ulteriore sviluppo potenziale»</strong> (es. escape room virtuali, modellazione complessa, ricerca interdisciplinare) per alzare l’asticella e valorizzare gli studenti più rapidi o curiosi all’interno dello stesso gruppo classe.</p>
+      </div>
+    </section>
+
+    <!-- MODULO 6 -->
+    <section id="mod-6" class="module-section">
+      <div class="module-head">
+        <div>
+          <div class="module-kicker"><span class="mod-num">Modulo 06</span><span class="mod-duration">45 min</span></div>
+          <h2>Intercultura, disuguaglianze educative, cittadinanza ed educazione ambientale</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-complete-btn="mod-6" onclick="toggleModuleComplete('mod-6')">Segna come completato</button>
+      </div>
+      <div class="prose-col">
+        <p><span class="tag-fonte">Fonti: «WEBINAR: Diseguaglianze educative e buone pratiche per contrastarle: il progetto REVERSE-ED» e «WEBINAR: DM 33/2026 – Dopo la candidatura: gestione del progetto Cittadinanza Ambientale» (Scuola Oltre, Debora Carmella Niutta)</span></p>
+        <h3>1. Contrasto alle disuguaglianze educative e intercultura (REVERSE-ED)</h3>
+        <p>Anche in relazione alle sfide delle classi numerose con studenti di recente immigrazione (emerse nel webinar Zanichelli/Erickson), il progetto di ricerca europeo/nazionale <strong>REVERSE-ED</strong> (avviato nel giugno 2024 con studi longitudinali quantitativi e qualitativi) documenta azioni educative di successo che superano la mera logica compensativa per garantire il pieno diritto all’apprendimento e alla partecipazione:</p>
+        <ul>
+          <li><strong>Gruppi interattivi (Interactive Groups):</strong> piccoli gruppi eterogenei guidati da docenti, educatori o volontari in cui gli studenti imparano spiegandosi reciprocamente le attività.</li>
+          <li><strong>Dialogo critico e argomentazione:</strong> sviluppo del pensiero critico attraverso la lettura dialogica e il confronto paritario.</li>
+          <li><strong>Partecipazione educativa della comunità ed Educazione familiare (Family Education):</strong> coinvolgimento attivo di famiglie e territorio nelle decisioni scolastiche e offerta di percorsi linguistici, digitali e sulle competenze di base per i genitori.</li>
+          <li><strong>Formazione pedagogica dialogica dei docenti:</strong> studio collegiale delle evidenze scientifiche per trasformare la pratica d’aula.</li>
+        </ul>
+        <h3>2. Cittadinanza ambientale e gestione progetti DM 33/2026</h3>
+        <div class="callout callout-norma">
+          <strong>Quadro operativo e amministrativo (<span class="tag-norma">NORMA</span> + <span class="tag-proposta">BUONE PRASSI GESTIONALI</span>):</strong> il <strong>DM 33/2026</strong> finanzia moduli da 30 o 60 ore (con finestra attuativa fino a fine ottobre 2027) coerenti con il PTOF e l’Educazione Civica. Debora Niutta sottolinea di non assumere impegni di spesa prima della lettera di autorizzazione formale; di verificare importo autorizzato, moduli e <strong>CUP</strong> (Codice Unico di Progetto) da riportare in ogni atto; di coinvolgere fin da subito DSGA, segreteria, personale ATA (anche per spazi e mense) e partner territoriali (enti locali, associazioni); e di garantire tracciabilità immediata su Albo online e piattaforma (bandi in graduatoria interni/plurime/esterni, presenze e firme giornaliere, evidenze fotografiche ed elaborati per eventuali verifiche dei revisori).
+        </div>
+        <p>All’IIS «A. Stradivari», questi fondi si prestano a progetti reali di <strong>riqualificazione degli spazi verdi dell’istituto o di aree pubbliche cremonesi</strong>, progettazione di arredi sostenibili (Arredo), riuso creativo di tessuti (Moda), tutela dei legni di risonanza (Liuteria) e campagne di comunicazione visiva o sonora di cittadinanza attiva.</p>
+      </div>
+    </section>
+
+    <!-- MODULO 7 -->
+    <section id="mod-7" class="module-section">
+      <div class="module-head">
+        <div>
+          <div class="module-kicker"><span class="mod-num">Modulo 07</span><span class="mod-duration">55 min</span></div>
+          <h2>Didattica attiva, Indicazioni nazionali, gaming in classe e uso etico dell’IA</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-complete-btn="mod-7" onclick="toggleModuleComplete('mod-7')">Segna come completato</button>
+      </div>
+      <div class="prose-col">
+        <p><span class="tag-fonte">Fonti: «Gestire la classe oggi» (Biancato); «Dal gioco al benessere scolastico: cosa dice la ricerca sul gaming in classe» (Scuola Oltre, Francesco Bocci); «AI Ready: per un uso etico e consapevole dell’intelligenza artificiale a scuola» (Scuola Oltre)</span></p>
+        <h3>1. Didattica attiva e raccordo con le Indicazioni nazionali / Linee guida</h3>
+        <p><span class="tag-proposta">PROPOSTA DIDATTICA</span> Come ricordato da Marteddu e Profili, i traguardi di competenza delle schede didattiche discendono dalle <strong>Indicazioni nazionali per i licei</strong> (rilevanti per Liceo Artistico e Musicale) e dalle <strong>Linee guida degli istituti tecnici e professionali</strong> (Moda, Arredo, Liuteria). Nel confronto tra due docenti di lettere (Laura, frontale e centrata sul test; Elisa, attiva e varia) Biancato dimostra che una metodologia è innovativa quando attiva attenzione e interazione anche senza tecnologia (es. analisi giuridica di un contratto reale tra Fedez e Mara Maionchi). Le tecniche chiave sono: <strong>microlearning / lezione segmentata</strong> (alternare attivazione, input breve, esercizio, riflessione finale), <strong>retrieval practice</strong>, <strong>aule tematiche</strong>, simulazioni storiche e uso mirato di risorse digitali.</p>
+        <h3>2. Gioco e gaming in classe: la ricerca sulla Videogame Therapy</h3>
+        <p>Francesco Bocci (ideatore della Videogame Therapy) propone una «quarta via» sul videogioco: né demonizzazione né <em>gamification</em> superficiale basata solo su punti e classifiche, bensì utilizzo degli stati di coscienza e del <strong>Group Flow</strong> (Keith Sawyer, Charles Walker). Negli studi esplorativi condotti con Marcello Sarini (secondaria di I grado a Sovere su 86 ragazzi con <em>Sonic Dash</em> e secondaria di II grado a Siena su 56 studenti con <em>Sonic Dash</em> e <em>Life is Strange</em>):</p>
+        <ul>
+          <li>Dopo 20 minuti di gioco condiviso, le classi hanno svolto i compiti successivi più rapidamente (a Siena <strong>17,5 secondi in meno</strong> in media) senza perdere accuratezza;</li>
+          <li>La classe si comporta come «un’orchestra» con una propria firma emotiva e metabolica (misurata anche tramite CO₂ ambientale);</li>
+          <li>I giochi d’azione attivano il flow prestazionale, mentre le <em>visual novel</em> narrative generano trasporto e risonanza emotiva, azzerando spesso le gerarchie tra bullo e bullizzato durante il gioco.</li>
+        </ul>
+        <p>Protocollo d’aula proposto in 3 tempi (anche in mini-sessioni da 2–3 minuti): <strong>Preparazione → Immersione → Rientro</strong> (lavorando su corpo, stima del tempo trascorso, parola emotiva e ponte con la realtà).</p>
+        <h3>3. Intelligenza Artificiale etica, sicura e conforme alle norme</h3>
+        <div class="callout callout-norma">
+          <strong>Vincoli legali e organizzativi (<span class="tag-norma">NORMA</span> da «AI Ready»):</strong>
+          <ul>
+            <li><strong>GDPR (Reg. UE 2016/679) e Art. 28:</strong> ogni fornitore di piattaforme IA utilizzate dalla scuola deve essere formalmente responsabilizzato come Responsabile del trattamento (Art. 28) e certificato conforme; entro il <strong>31/12/2026</strong> la certificazione di compliance sarà obbligatoria per i servizi adottati nella PA.</li>
+            <li><strong>AI Act (2024), Legge nazionale 132/2025 (Art. 4) e Linee guida MIM:</strong> occorrono informative dettagliate e consenso esplicito dei genitori per gli studenti minorenni, nonché una rigorosa valutazione preventiva dei rischi (il termine «rischi» ricorre 43 volte in 47 pagine delle linee guida ministeriali). Partire senza governance espone l’istituto a procedimenti del Garante (fino a 16 mesi).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULO 8: 15 ATTIVITÀ PRONTE ALL'USO -->
+    <section id="mod-8" class="module-section">
+      <div class="module-head">
+        <div>
+          <div class="module-kicker"><span class="mod-num">Modulo 08</span><span class="mod-duration">60 min</span></div>
+          <h2>Attività per la classe: 15 schede operative pronte all’uso</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-complete-btn="mod-8" onclick="toggleModuleComplete('mod-8')">Segna come completato</button>
+      </div>
+      <p class="prose-col">Ogni scheda traduce i principi dei webinar in un’unità immediatamente eseguibile nelle classi dell’IIS «A. Stradivari», completa di adattamenti specifici per i cinque indirizzi dell’istituto, varianti inclusive, evidenze da raccogliere, rubrica a 4 livelli ed errori da evitare.</p>
+      <div class="filter-row">
+        <div class="field-group">
+          <label for="act-filter-indirizzo">Filtra per indirizzo / ambito</label>
+          <select id="act-filter-indirizzo" class="field-select" onchange="filterActivities()">
+            <option value="all">Tutti gli indirizzi e ambiti (15)</option>
+            <option value="Moda">Indirizzo Moda</option>
+            <option value="Arredo">Indirizzo Arredo e Legno</option>
+            <option value="Artistico">Liceo Artistico</option>
+            <option value="Musicale">Liceo Musicale</option>
+            <option value="Liuteria">Liuteria</option>
+            <option value="Trasversale">Trasversale / Classe</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="act-search">Cerca parola chiave</label>
+          <input type="search" id="act-search" class="field-input" placeholder="Es. mindfulness, PEI, gaming…" oninput="filterActivities()">
+        </div>
+      </div>
+      <div id="activities-container"></div>
+    </section>
+
+    <!-- MODULO 9: 10 CASI DI STUDIO -->
+    <section id="mod-9" class="module-section">
+      <div class="module-head">
+        <div>
+          <div class="module-kicker"><span class="mod-num">Modulo 09</span><span class="mod-duration">40 min</span></div>
+          <h2>Casi di studio: 10 situazioni d’aula realistiche commentate</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-complete-btn="mod-9" onclick="toggleModuleComplete('mod-9')">Segna come completato</button>
+      </div>
+      <p class="prose-col">Dieci scenari ispirati alla vita quotidiana dell’IIS «A. Stradivari» di Cremona. Leggi lo scenario, rifletti sulle domande guida e apri il commento fondato sui webinar.</p>
+      <div id="cases-container"></div>
+    </section>
+
+    <!-- MODULO 10: FLASHCARD E QUIZ -->
+    <section id="mod-10" class="module-section">
+      <div class="module-head">
+        <div>
+          <div class="module-kicker"><span class="mod-num">Modulo 10</span><span class="mod-duration">25 min</span></div>
+          <h2>Flashcard interattive (50 card) e Quiz di autoverifica per modulo</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-complete-btn="mod-10" onclick="toggleModuleComplete('mod-10')">Segna come completato</button>
+      </div>
+
+      <h3>Flashcard di ripasso rapido (50 carte filtrabili per modulo)</h3>
+      <div class="filter-row">
+        <div class="field-group">
+          <label for="fc-module-select">Filtra mazzo per modulo</label>
+          <select id="fc-module-select" class="field-select" onchange="filterFlashcards()">
+            <option value="all">Tutti i moduli (50 card)</option>
+            <option value="M2">Modulo 2 — Gestire la classe</option>
+            <option value="M3">Modulo 3 — Docente &amp; Mindfulness</option>
+            <option value="M4">Modulo 4 — Socio-emotive &amp; Valutazione</option>
+            <option value="M5">Modulo 5 — Inclusione &amp; PEI</option>
+            <option value="M6">Modulo 6 — Intercultura &amp; DM 33/2026</option>
+            <option value="M7">Modulo 7 — Didattica attiva, Gaming &amp; IA</option>
+          </select>
+        </div>
+        <button type="button" class="btn" onclick="prevFlashcard()">Precedente</button>
+        <button type="button" class="btn btn-secondary" onclick="flipFlashcard()">Gira carta</button>
+        <button type="button" class="btn" onclick="nextFlashcard()">Successiva</button>
+      </div>
+      <div class="flashcard-stage" id="flashcard-stage" tabindex="0" role="button" aria-label="Flashcard interattiva: premi Invio o clicca per girare" onclick="flipFlashcard()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();flipFlashcard();}">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
+          <span class="pill" id="fc-badge">M2</span>
+          <span class="toc-meta" id="fc-counter">Carta 1 di 50</span>
+        </div>
+        <div class="flashcard-front" id="fc-front">Caricamento…</div>
+        <div class="flashcard-back" id="fc-back" hidden>
+          <div id="fc-answer"></div>
+          <p class="toc-meta" id="fc-source" style="margin-top:0.5rem;"></p>
+        </div>
+        <div class="toc-meta">Clicca o premi Spazio / Invio per mostrare o nascondere la risposta</div>
+      </div>
+
+      <h3>Quiz di autoverifica per modulo (40 domande con spiegazione)</h3>
+      <div class="filter-row">
+        <div class="field-group">
+          <label for="quiz-module-select">Scegli il modulo del quiz</label>
+          <select id="quiz-module-select" class="field-select" onchange="renderQuiz()">
+            <option value="M2">Modulo 2 — Gestire la classe oggi (5 domande)</option>
+            <option value="M3">Modulo 3 — Docente prima di tutto &amp; Mindfulness (5 domande)</option>
+            <option value="M4">Modulo 4 — Competenze socio-emotive &amp; Valutazione (5 domande)</option>
+            <option value="M5">Modulo 5 — Inclusione, PEI, GLO, SIDI, Visione (10 domande)</option>
+            <option value="M6">Modulo 6 — Intercultura, REVERSE-ED, DM 33/2026 (5 domande)</option>
+            <option value="M7">Modulo 7 — Didattica attiva, Gaming &amp; IA etica (5 domande)</option>
+            <option value="ALL">Simulazione trasversale Stradivari (5 domande)</option>
+          </select>
+        </div>
+        <div class="pill" id="quiz-score-pill" aria-live="polite">Punteggio salvato: 0 / 40</div>
+      </div>
+      <div id="quiz-container"></div>
+    </section>
+
+    <!-- MODULO 11: INFOGRAFICHE SVG -->
+    <section id="mod-11" class="module-section">
+      <div class="module-head">
+        <div>
+          <div class="module-kicker"><span class="mod-num">Modulo 11</span><span class="mod-duration">20 min</span></div>
+          <h2>Infografiche visive: conflitto, socio-emotive, percorso PEI e quadro normativo</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-complete-btn="mod-11" onclick="toggleModuleComplete('mod-11')">Segna come completato</button>
+      </div>
+
+      <div class="infographic-card">
+        <h3>1. Ciclo di gestione costruttiva del conflitto in aula</h3>
+        <p class="toc-meta">Fonti: «Gestire la classe oggi» (Biancato &amp; Cinel) + «Prima il docente» (Prandi)</p>
+        <div class="svg-wrap">
+          <svg viewBox="0 0 840 240" role="img" aria-labelledby="svg1-title svg1-desc">
+            <title id="svg1-title">Ciclo di gestione costruttiva del conflitto in 5 fasi</title>
+            <desc id="svg1-desc">Sequenza in cinque passi: stimolo critico, meta-momento del docente, ascolto individuale e non violento, feedback sul compito e non sulla persona, patto di classe e routine SEL.</desc>
+            <rect x="10" y="35" width="145" height="145" rx="12" fill="#f8e8ea" stroke="#9b2335" stroke-width="2"/>
+            <text x="82" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#9b2335">1. Stimolo critico</text>
+            <text x="82" y="92" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Oppositività, sfida,</text>
+            <text x="82" y="109" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">rifiuto del compito</text>
+            <text x="82" y="126" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">in aula o laboratorio</text>
+            <path d="M158 107 L180 107" stroke="#294c70" stroke-width="2.5" marker-end="url(#arr1)"/>
+
+            <rect x="183" y="35" width="145" height="145" rx="12" fill="#faf1dc" stroke="#d8a12e" stroke-width="2"/>
+            <text x="255" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#6b4b08">2. Meta-momento</text>
+            <text x="255" y="92" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Pausa di respiro (Prandi):</text>
+            <text x="255" y="109" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">evitare reazioni di pancia</text>
+            <text x="255" y="126" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">o minacce di autorità</text>
+            <path d="M331 107 L353 107" stroke="#294c70" stroke-width="2.5" marker-end="url(#arr1)"/>
+
+            <rect x="356" y="35" width="145" height="145" rx="12" fill="#e8eff6" stroke="#294c70" stroke-width="2"/>
+            <text x="428" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#294c70">3. Ascolto mirato</text>
+            <text x="428" y="92" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Colloquio singolo per</text>
+            <text x="428" y="109" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">comprendere il disagio</text>
+            <text x="428" y="126" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">(Cinel) + postura aperta</text>
+            <path d="M504 107 L526 107" stroke="#294c70" stroke-width="2.5" marker-end="url(#arr1)"/>
+
+            <rect x="529" y="35" width="145" height="145" rx="12" fill="#ffffff" stroke="#294c70" stroke-width="2"/>
+            <text x="601" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#294c70">4. Feedback &amp; Cura</text>
+            <text x="601" y="92" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Separare persona e</text>
+            <text x="601" y="109" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">prestazione; indicare</text>
+            <text x="601" y="126" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">strategie di recupero</text>
+            <path d="M677 107 L699 107" stroke="#294c70" stroke-width="2.5" marker-end="url(#arr1)"/>
+
+            <rect x="702" y="35" width="128" height="145" rx="12" fill="#e6f2ec" stroke="#226649" stroke-width="2"/>
+            <text x="766" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#226649">5. Riparazione</text>
+            <text x="766" y="92" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Routine SEL, lavoro</text>
+            <text x="766" y="109" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">in piccoli gruppi,</text>
+            <text x="766" y="126" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">coerenza del CdC</text>
+
+            <defs><marker id="arr1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#294c70"/></marker></defs>
+          </svg>
+        </div>
+      </div>
+
+      <div class="infographic-card">
+        <h3>2. Mappa delle competenze socio-emotive («Effetto Fionda» e dati empirici)</h3>
+        <p class="toc-meta">Fonti: «Competenze socio emotive» &amp; «Valutare le competenze socio emotive» (Deascuola: Gentile, Rucci, Laimo, Stragapede)</p>
+        <div class="svg-wrap">
+          <svg viewBox="0 0 840 280" role="img" aria-labelledby="svg2-title svg2-desc">
+            <title id="svg2-title">Mappa delle quattro dimensioni socio-emotive e ricadute scolastiche</title>
+            <desc id="svg2-desc">Quattro dimensioni interconnesse (Personalità, Capitale psicologico, Motivazione, Concetto di sé) convergono al centro sull'Apprendimento e sul Clima di scuola.</desc>
+            <rect x="30" y="20" width="230" height="95" rx="10" fill="#e8eff6" stroke="#294c70" stroke-width="2"/>
+            <text x="145" y="48" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#294c70">Personalità</text>
+            <text x="145" y="70" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#16130f">Amicalità (+0,57 pt test per +1 pt)</text>
+            <text x="145" y="88" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#16130f">Coscienziosità (peer review)</text>
+
+            <rect x="580" y="20" width="230" height="95" rx="10" fill="#f8e8ea" stroke="#9b2335" stroke-width="2"/>
+            <text x="695" y="48" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#9b2335">Capitale psicologico</text>
+            <text x="695" y="70" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#16130f">Resilienza, speranza, ottimismo,</text>
+            <text x="695" y="88" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#16130f">regolazione emotiva nell’errore</text>
+
+            <rect x="30" y="165" width="230" height="95" rx="10" fill="#faf1dc" stroke="#d8a12e" stroke-width="2"/>
+            <text x="145" y="193" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#6b4b08">Motivazione</text>
+            <text x="145" y="215" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#16130f">Percezione di valore del compito</text>
+            <text x="145" y="233" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#16130f">Perseveranza e mentalità dinamica</text>
+
+            <rect x="580" y="165" width="230" height="95" rx="10" fill="#e6f2ec" stroke="#226649" stroke-width="2"/>
+            <text x="695" y="193" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#226649">Concetto di sé</text>
+            <text x="695" y="215" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#16130f">Concetto di sé scolastico,</text>
+            <text x="695" y="233" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#16130f">autoefficacia e autostima (Laimo)</text>
+
+            <circle cx="420" cy="140" r="88" fill="#ffffff" stroke="#9b2335" stroke-width="3"/>
+            <text x="420" y="122" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#9b2335">Effetto Fionda</text>
+            <text x="420" y="143" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#16130f">Clima di scuola (ES 0,293)</text>
+            <text x="420" y="162" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#4f4940">Educabili in 8 settimane</text>
+            <text x="420" y="179" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#4f4940">(Roberts et al., 207 studi)</text>
+
+            <line x1="260" y1="68" x2="342" y2="108" stroke="#294c70" stroke-width="2" stroke-dasharray="4 3"/>
+            <line x1="580" y1="68" x2="498" y2="108" stroke="#9b2335" stroke-width="2" stroke-dasharray="4 3"/>
+            <line x1="260" y1="212" x2="342" y2="172" stroke="#d8a12e" stroke-width="2" stroke-dasharray="4 3"/>
+            <line x1="580" y1="212" x2="498" y2="172" stroke="#226649" stroke-width="2" stroke-dasharray="4 3"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="infographic-card">
+        <h3>3. Percorso del PEI su base ICF, GLO e piattaforma SIDI</h3>
+        <p class="toc-meta">Fonti: «PEI inclusivo» + «PEI e Decreto Scuola» + «Il PEI digitale su SIDI»</p>
+        <div class="svg-wrap">
+          <svg viewBox="0 0 840 230" role="img" aria-labelledby="svg3-title svg3-desc">
+            <title id="svg3-title">Flusso annuale e operativo del PEI digitale</title>
+            <desc id="svg3-desc">Quattro fasi del PEI: Profilo di funzionamento o Diagnosi, Redazione collegiale su SIDI con punti di forza e barriere/facilitatori, Convocazione GLO e approvazione, Verifica intermedia e attuazione in classe con schede inclusive.</desc>
+            <rect x="15" y="30" width="185" height="150" rx="10" fill="#e8eff6" stroke="#294c70" stroke-width="2"/>
+            <text x="107" y="58" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#294c70">1. Osservazione</text>
+            <text x="107" y="82" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Profilo di Funzionamento</text>
+            <text x="107" y="99" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">(o Diagnosi Funzionale)</text>
+            <text x="107" y="116" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">+ Punti di forza nelle</text>
+            <text x="107" y="133" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">4 dimensioni ICF</text>
+
+            <rect x="225" y="30" width="185" height="150" rx="10" fill="#faf1dc" stroke="#d8a12e" stroke-width="2"/>
+            <text x="317" y="58" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#6b4b08">2. Redazione SIDI</text>
+            <text x="317" y="82" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Obiettivi, Strategie e</text>
+            <text x="317" y="99" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Strumenti distinti;</text>
+            <text x="317" y="116" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Barriere e Facilitatori (F4);</text>
+            <text x="317" y="133" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Ore sostegno + ausili</text>
+
+            <rect x="435" y="30" width="185" height="150" rx="10" fill="#f8e8ea" stroke="#9b2335" stroke-width="2"/>
+            <text x="527" y="58" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#9b2335">3. GLO &amp; Firma</text>
+            <text x="527" y="82" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Docenti, Famiglia, ASL,</text>
+            <text x="527" y="99" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Studenti superiori;</text>
+            <text x="527" y="116" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Decreto Scuola: definisce</text>
+            <text x="527" y="133" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">ore; firma digitale DS</text>
+
+            <rect x="645" y="30" width="180" height="150" rx="10" fill="#e6f2ec" stroke="#226649" stroke-width="2"/>
+            <text x="735" y="58" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#226649">4. Classe &amp; Verifica</text>
+            <text x="735" y="82" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">Stesso argomento per</text>
+            <text x="735" y="99" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">tutti con facilitazioni;</text>
+            <text x="735" y="116" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">GLO intermedio;</text>
+            <text x="735" y="133" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#16130f">PEI provvisorio giugno</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="infographic-card">
+        <h3>4. Quadro normativo di riferimento nei webinar (2017–2026)</h3>
+        <p class="toc-meta">Linea temporale delle norme citate nei webinar, distinte dalle proposte didattiche</p>
+        <div class="svg-wrap">
+          <svg viewBox="0 0 840 210" role="img" aria-labelledby="svg4-title svg4-desc">
+            <title id="svg4-title">Linea temporale delle normative scolastiche citate nel corso</title>
+            <desc id="svg4-desc">Cronologia dal 2017 al 2026: D.Lgs 66/2017 e GDPR 2018, DI 182/2020, D.Lgs 62/2024 e AI Act, Legge 22/2025 e Legge 132/2025, Decreto Scuola ottobre, DM 620/26 e DM 33/2026, obbligo certificazione IA 31/12/2026.</desc>
+            <line x1="40" y1="100" x2="800" y2="100" stroke="#294c70" stroke-width="4"/>
+            <circle cx="80" cy="100" r="10" fill="#294c70"/><text x="80" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#294c70">2017–2018</text><text x="80" y="135" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#16130f">D.Lgs. 66/17 (PEI)</text><text x="80" y="150" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#16130f">+ GDPR UE</text>
+            <circle cx="220" cy="100" r="10" fill="#294c70"/><text x="220" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#294c70">2020</text><text x="220" y="135" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#16130f">DI 182/2020</text><text x="220" y="150" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#16130f">Modello PEI ICF</text>
+            <circle cx="360" cy="100" r="10" fill="#d8a12e"/><text x="360" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#6b4b08">2024</text><text x="360" y="135" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#16130f">D.Lgs. 62/24 (Vita)</text><text x="360" y="150" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#16130f">+ AI Act UE</text>
+            <circle cx="510" cy="100" r="10" fill="#9b2335"/><text x="510" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#9b2335">2025</text><text x="510" y="135" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#16130f">L. 22/25 (Non cogn.)</text><text x="510" y="150" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#16130f">L. 132/25 Art.4 + Decr. Sc.</text>
+            <circle cx="660" cy="100" r="10" fill="#9b2335"/><text x="660" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#9b2335">2026</text><text x="660" y="135" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#16130f">DM 620/26 (SEL)</text><text x="660" y="150" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#16130f">DM 33/26 (Ambiente)</text>
+            <circle cx="775" cy="100" r="10" fill="#226649"/><text x="775" y="65" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#226649">31/12/26</text><text x="775" y="135" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#16130f">Compliance GDPR</text><text x="775" y="150" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#16130f">obbligatoria per IA</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULO 12: PODCAST -->
+    <section id="mod-12" class="module-section">
+      <div class="module-head">
+        <div>
+          <div class="module-kicker"><span class="mod-num">Modulo 12</span><span class="mod-duration">20 min</span></div>
+          <h2>Podcast: «Bottega, spartito e classe inclusiva» (episodio di 15 minuti a due voci)</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-complete-btn="mod-12" onclick="toggleModuleComplete('mod-12')">Segna come completato</button>
+      </div>
+      <div class="podcast-player">
+        <p style="margin-top:0;"><strong>Dialogo audio tra la Prof.ssa Elena Ferri (Sostegno e Storia dell’Arte) e il Prof. Marco Bassi (Discipline giuridiche e Laboratorio di Liuteria)</strong> — lettore integrato con sintesi vocale del browser (<code>Web Speech API</code>).</p>
+        <div class="filter-row" style="margin-bottom:0.5rem;">
+          <button type="button" class="btn btn-primary" onclick="playPodcast()">Ascolta episodio completo</button>
+          <button type="button" class="btn" onclick="pauseResumePodcast()" id="pod-pause-btn">Pausa / Riprendi</button>
+          <button type="button" class="btn" onclick="stopPodcast()">Ferma</button>
+          <div class="field-group">
+            <label for="pod-rate">Velocità voce</label>
+            <select id="pod-rate" class="field-select" onchange="updatePodcastRate(this.value)">
+              <option value="0.9">0.9x (lenta)</option>
+              <option value="1" selected>1.0x (naturale)</option>
+              <option value="1.15">1.15x (vivace)</option>
+            </select>
+          </div>
+          <span class="pill" id="pod-status" aria-live="polite">Pronto per l’ascolto (30 battute · ~15 min)</span>
+        </div>
+      </div>
+      <div id="podcast-script"></div>
+    </section>
+
+    <!-- MODULO 13: GLOSSARIO E FONTI -->
+    <section id="mod-13" class="module-section">
+      <div class="module-head">
+        <div>
+          <div class="module-kicker"><span class="mod-num">Modulo 13</span><span class="mod-duration">15 min</span></div>
+          <h2>Glossario ragionato (52 termini) e Fonti dei webinar</h2>
+        </div>
+        <button type="button" class="btn btn-primary" data-complete-btn="mod-13" onclick="toggleModuleComplete('mod-13')">Segna come completato</button>
+      </div>
+
+      <h3>Glossario operativo con ricerca</h3>
+      <div class="filter-row">
+        <div class="field-group" style="flex:1;min-width:240px;">
+          <label for="glossary-search">Cerca termine o definizione</label>
+          <input type="search" id="glossary-search" class="field-input" placeholder="Es. ICF, GLO, Group Flow, Meta-momento, Art. 28…" oninput="filterGlossary()">
+        </div>
+        <span class="pill" id="glossary-count">52 termini visualizzati</span>
+      </div>
+      <div class="glossary-grid" id="glossary-grid"></div>
+
+      <h3>Fonti integrali del corso (11 webinar)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Titolo del webinar e canale</th><th>Relatori citati</th><th>Distinzione Norma vs Proposta</th></tr></thead>
+          <tbody id="sources-tbody"></tbody>
+        </table>
+      </div>
+      <div class="callout callout-gold">
+        <strong>Decima ora del percorso (non inclusa in questo sito):</strong> l’ultima ora del monte ore da 10 ore sarà dedicata alla verifica finale e al confronto collegiale in istituto presso l’IIS «A. Stradivari» di Cremona.
+      </div>
+    </section>
+  </main>
+</div>
+
+<api-shim></api-shim>
+<script>
+const MODULES = [
+  `mod-1`, `mod-2`, `mod-3`, `mod-4`, `mod-5`, `mod-6`, `mod-7`,
+  `mod-8`, `mod-9`, `mod-10`, `mod-11`, `mod-12`, `mod-13`
+];
+const MODULE_MINUTES = {
+  'mod-1': 20, 'mod-2': 55, 'mod-3': 45, 'mod-4': 60, 'mod-5': 80,
+  'mod-6': 45, 'mod-7': 55, 'mod-8': 60, 'mod-9': 40, 'mod-10': 25,
+  'mod-11': 20, 'mod-12': 20, 'mod-13': 15
+};
+
+const ACTIVITIES = [
+  {
+    id: 1,
+    indirizzo: `Moda`,
+    title: `Scheda 01 — Il contratto artistico e il figurino: diritto reale in atelier`,
+    source: `Gestire la classe oggi (Biancato) + PEI inclusivo (Profili)`,
+    objective: `Comprendere gli elementi essenziali di un contratto di lavoro/commissione e distinguere norma giuridica da norma morale.`,
+    duration: `60 min`,
+    materials: `Scheda caso reale semplificata (sul modello Fedez/Maionchi citato da Biancato), pennarelli bicolore, glossario giuridico illustrato.`,
+    steps: [
+      `1. Attivazione (10 min): lettura di una breve clausola di commissione moda con 3 errori nascosti.`,
+      `2. Micro-spiegazione (10 min): differenza tra norma giuridica coattiva e norma morale/deontologica.`,
+      `3. Lavoro in gruppi da 3–4 con ruoli (portavoce, scrittore, mappatore, verificatore): individuare gli errori contrattuali.`,
+      `4. Restituzione collegiale e scheda di autovalutazione a 5 voci.`
+    ],
+    adaptation: `Moda: contratto di fornitura tessuti o cessione bozzetti per una sfilata scolastica. Liuteria/Arredo: commissione di uno strumento o mobile su misura.`,
+    inclusive: `Testo ad alta leggibilità con parole chiave evidenziate a colori; glossario visuale; possibilità di risposta orale o su mappa pre-strutturata (Profili).`,
+    evidence: `Tabella errori corretta dal gruppo + scheda di autovalutazione individuale.`,
+    rubric: `L1 (Base): riconosce 1 clausola con guida | L2 (Intermedio): distingue norma giuridica/morale con supporti | L3 (Avanzato): individua tutti gli errori in autonomia | L4 (Esperto): propone riscrittura corretta della clausola.`,
+    errors: `Evitare la lezione frontale di 50 minuti o il confronto competitivo sui voti tra gruppi.`
+  },
+  {
+    id: 2,
+    indirizzo: `Arredo`,
+    title: `Scheda 02 — Triedro in cartoncino e oggetto utile per l’aula`,
+    source: `PEI inclusivo (Angela Maria Marteddu — Proiezioni ortogonali)`,
+    objective: `Rappresentare un oggetto tridimensionale semplice in proiezione ortogonale su tre piani collaborando nel gruppo.`,
+    duration: `90 min`,
+    materials: `Cartoncino per costruire il triedro, solidi geometrici o oggetti reali, griglie ortogonali compensative, scheda con vista mancante.`,
+    steps: [
+      `1. Dimostrazione visiva con triedro fisico appoggiando un oggetto concreto (15 min).`,
+      `2. Esercizio graduato: completare soltanto la vista mancante su una proiezione già avviata (20 min).`,
+      `3. Compito di realtà in gruppo: progettare un portacellulare da parete o contenitore per l’aula (40 min).`,
+      `4. Verifica reciproca tra coppie e autovalutazione dei ruoli (15 min).`
+    ],
+    adaptation: `Arredo: incastro ligneo o mensola modulare. Liuteria: sagoma di fondo/fascia o ponticello. Artistico: solido architettonico.`,
+    inclusive: `Griglie ortogonali pronte per chi ha difficoltà prassiche con le squadrette; solo tre viste essenziali; modellini fisici manipolabili.`,
+    evidence: `Elaborato grafico con scala concordata + fotografia del triedro con modello.`,
+    rubric: `L1: completa la vista mancante guidato | L2: rappresenta un solido semplice su griglia | L3: progetta l’oggetto d’aula con 3 viste corrette | L4: integra varianti o modellazione 3D.`,
+    errors: `Non partire subito dal foglio bianco chiedendo assi e misure senza supporto visivo.`
+  },
+  {
+    id: 3,
+    indirizzo: `Musicale`,
+    title: `Scheda 03 — Box Breathing 4-4-4-4 e centratura prima dell’audizione`,
+    source: `Prima il docente (Prandi) + Calmare la mente (Monti)`,
+    objective: `Ridurre l’ansia da prestazione prima di un’esecuzione strumentale o interrogazione attraverso regolazione fisiologica del respiro.`,
+    duration: `15 min (5 min prima della prova + 10 min rientro)`,
+    materials: `Post-it, cronometro silenzioso o gesto guida del docente.`,
+    steps: [
+      `1. Il docente effettua prima il proprio meta-momento (Prandi) per trasmettere calma alla classe.`,
+      `2. Tutti insieme (docente compreso): 4 cicli di Box Breathing (4s inspiro, 4s trattengo, 4s espiro, 4s trattengo).`,
+      `3. Ogni studente scrive su un post-it un proprio punto di forza tecnico/personale e lo appoggia sul leggio o banco.`,
+      `4. Dopo la prova, 1 riga sul Diario della tenacia.`
+    ],
+    adaptation: `Musicale: prima di un saggio o lettura a prima vista. Artistico/Moda/Liuteria: prima della consegna di una tavola o taglio delicato sul legno/tessuto.`,
+    inclusive: `Respirazione non forzata (chi si sente a disagio può limitarsi a osservare il respiro naturale); post-it anche con icona/parola singola.`,
+    evidence: `Post-it con punto di forza + nota breve sul diario di tenacia.`,
+    rubric: `L1: partecipa al rituale in silenzio | L2: identifica un punto di forza | L3: applica la tecnica autonomamente prima delle prove | L4: descrive la relazione tra respiro e resa esecutiva.`,
+    errors: `Non trasformare la mindfulness in un obbligo giudicante né commentare in modo sarcastico chi si emoziona.`
+  },
+  {
+    id: 4,
+    indirizzo: `Liuteria`,
+    title: `Scheda 04 — La bilancia algebrica in bottega: equazioni per dosaggi e proporzioni`,
+    source: `PEI inclusivo (Salvatore Virdis — Equazioni di primo grado)`,
+    objective: `Comprendere i principi di equivalenza e tradurre problemi reali in equazioni di primo grado semplici.`,
+    duration: `60 min`,
+    materials: `Modello fisico o disegnato di bilancia a due piatti, buste per «caccia al tesoro», pennarelli a 3 colori per segni/coefficienti/incognite.`,
+    steps: [
+      `1. Esempio concreto iniziale (10 min): peso totale su un piatto e incognita x sull’altro.`,
+      `2. Visualizzazione del 1° e 2° principio di equivalenza sulla bilancia (15 min).`,
+      `3. Caccia al tesoro in piccoli gruppi eterogenei: 4 buste con difficoltà crescente per sbloccare l’indizio finale (25 min).`,
+      `4. Autovalutazione 1–5 (partecipazione, comprensione, spiegazione ai pari) (10 min).`
+    ],
+    adaptation: `Liuteria: dosaggio di vernici o calcolo della lunghezza vibrante / spessori. Arredo: taglio di listelli senza scarto. Moda: calcolo metraggio stoffa.`,
+    inclusive: `Colori distinti per +/−, coefficienti e x; calcolatrice consentita; niente frazioni o parentesi complesse nella fase equipollente (Virdis).`,
+    evidence: `Soluzioni delle 4 buste + impostazione dell’equazione del compito di realtà.`,
+    rubric: `L1: imposta l’equazione con guida | L2: isola la x con numeri interi semplici | L3: risolve e verifica sostituendo la x | L4: affronta il compito interdisciplinare con frazioni.`,
+    errors: `Evitare di introdurre subito passaggi algebrici astratti («cambia segno») senza ancoraggio visivo.`
+  },
+  {
+    id: 5,
+    indirizzo: `Artistico`,
+    title: `Scheda 05 — Museo inclusivo: cartello esplicativo tra arte antica e contemporanea`,
+    source: `PEI inclusivo (Marteddu — Arte egizia)`,
+    objective: `Leggere un’opera d’arte nel contesto storico producendo un testo divulgativo accessibile con lessico appropriato.`,
+    duration: `70 min`,
+    materials: `LIM per tour virtuale museale, immagini con didascalie, glossario visivo, modello di cartello museale.`,
+    steps: [
+      `1. Brainstorming visivo su un’opera chiave (10 min).`,
+      `2. Tour virtuale breve e costruzione condivisa di una mappa concettuale con parole chiave (15 min).`,
+      `3. Compito di realtà in gruppo (ruolo di guide turistiche): creare un cartello esplicativo con 3 domande guida (35 min).`,
+      `4. Scheda di autovalutazione sull’ascolto e sul rispetto dei turni di parola (10 min).`
+    ],
+    adaptation: `Liceo Artistico: scultura, architettura o design storico. Moda: analisi di un abito d’archivio. Liuteria: analisi iconografica di uno strumento storico.`,
+    inclusive: `Testo a riempimento guidato come primo step; glossario con immagini; creazione del cartello in forma mista testo + schema grafico.`,
+    evidence: `Cartello esplicativo finito + griglia di autovalutazione collaborativa.`,
+    rubric: `L1: completa la didascalia guidato | L2: usa termini essenziali con glossario | L3: produce un cartello chiaro e storicamente situato | L4: collega motivi decorativi a un elaborato grafico personale.`,
+    errors: `Non presentare opere senza supporto visivo ad alta qualità né affidare ricerche libere su internet senza domande guida.`
+  },
+  {
+    id: 6,
+    indirizzo: `Trasversale`,
+    title: `Scheda 06 — Gruppi interattivi (REVERSE-ED) per il recupero dialogico`,
+    source: `REVERSE-ED (Scuola Oltre)`,
+    objective: `Superare i divari di partecipazione e competenza linguistica mediante rotazione in piccoli gruppi eterogenei.`,
+    duration: `60 min`,
+    materials: `4 stazioni di lavoro con compiti da 12 minuti ciascuna, schede visive, eventuale mediatore/volontario/docente di sostegno.`,
+    steps: [
+      `1. Divisione in 4 gruppi eterogenei per competenze e stili (5 min).`,
+      `2. Rotazione su 4 tavoli (12 min ciascuno): analisi visiva, esercizio pratico, glossario multilingue/tecnico, applicazione reale.`,
+      `3. Regola d’oro: nessuno passa allo step successivo finché tutti i membri del tavolo sanno spiegarlo.`,
+      `4. Sintesi plenaria di 7 minuti con exit ticket.`
+    ],
+    adaptation: `Applicabile in tutte le classi prime e seconde dell’istituto, specie in presenza di studenti NAI/BES o grandi dislivelli di ingresso.`,
+    inclusive: `Interdipendenza positiva; materiali iconici e bilingui essenziali; peer tutoring naturale senza stigmatizzare chi rallenta.`,
+    evidence: `Fogli di stazione firmati dai gruppi + exit ticket individuale.`,
+    rubric: `L1: partecipa aiutato dai pari | L2: esegue il proprio ruolo in almeno 2 stazioni | L3: spiega agli altri un passaggio | L4: facilita l’inclusione dei compagni in difficoltà.`,
+    errors: `Evitare gruppi omogenei «di livello» che cristallizzano i divari, o gruppi da 6–7 studenti dove qualcuno resta passivo.`
+  },
+  {
+    id: 7,
+    indirizzo: `Arredo`,
+    title: `Scheda 07 — Domanda, offerta ed equilibrio nel mercato artigianale locale`,
+    source: `PEI inclusivo (Silvia Claudia Profili)`,
+    objective: `Interpretare le curve di domanda e offerta su piano cartesiano analizzando uno shock di mercato reale.`,
+    duration: `60 min`,
+    materials: `Scheda operativa con tabella dati e griglia cartesiana, materiale manipolativo (spaghi o listelli colorati per le curve).`,
+    steps: [
+      `1. Micro-lezione con LIM sul prezzo di equilibrio (12 min).`,
+      `2. Esercizio a riempimento per fissare il lessico economico (10 min).`,
+      `3. Costruzione manuale/grafica delle curve su dati forniti e individuazione del punto E (20 min).`,
+      `4. Compito di realtà (18 min): cosa accade se aumenta il costo del legno pregiato o dei filati?`
+    ],
+    adaptation: `Arredo/Liuteria: variazione prezzo dell’abete rosso della Val di Fiemme o dei pannelli. Moda: rincaro di lane/sete.`,
+    inclusive: `Assi cartesiani già graduati; curve distinguibili per colore; spiegazione tra pari e audiolettura del testo del caso.`,
+    evidence: `Grafico completato con punto di equilibrio E + risposta argomentata sul caso reale.`,
+    rubric: `L1: legge il punto E su grafico pronto | L2: traccia le curve con supporto visivo | L3: costruisce il grafico e prevede la variazione | L4: argomenta strategie di mercato sostenibili.`,
+    errors: `Evitare di valutare la sola memorizzazione delle formule senza collegarle a scenari produttivi reali.`
+  },
+  {
+    id: 8,
+    indirizzo: `Trasversale`,
+    title: `Scheda 08 — Gaming in classe in 3 tempi: Preparazione, Immersione, Rientro`,
+    source: `Dal gioco al benessere scolastico (Francesco Bocci & Marcello Sarini)`,
+    objective: `Sintonizzare il clima emotivo di una classe disallineata attraverso una breve esperienza condivisa di gioco digitale o narrativo.`,
+    duration: `35 min (5 prep + 15 gioco + 15 rientro) o mini-pillola da 10 min`,
+    materials: `Tablet/LIM con gioco d’azione breve oppure visual novel (es. capitolo introduttivo basato su scelte), lavagna per stima del tempo.`,
+    steps: [
+      `1. Preparazione (5 min): definire cornice, assenza di voto e obiettivo (esplorare lo stato di attenzione).`,
+      `2. Immersione (10–15 min): gioco simultaneo in aula (azione per attivare; narrativo per risonanza emotiva).`,
+      `3. Rientro guidato su 4 punti (15 min): Corpo (come stavano spalle/respiro?), Tempo (quanti minuti pensate siano passati?), Parola (un’emozione provata), Ponte (dove fuori da qui vi sentite così?).`,
+      `4. Diario docente di 2 righe sulla «firma» della classe.`
+    ],
+    adaptation: `Adatto a qualsiasi classe prima/terza difficile dopo ore di laboratori intensi o verifiche.`,
+    inclusive: `Nel gioco condiviso sparisce lo stigma scolastico tra studenti forti e fragili; nessuno è valutato sulla performance videoludica.`,
+    evidence: `Mappa delle parole emotive raccolte al rientro + nota di osservazione docente.`,
+    rubric: `L1: partecipa rispettando la consegna | L2: nomina una sensazione fisica o temporale | L3: esprime un collegamento tra gioco e vissuto scolastico | L4: riflette sul proprio ruolo nell’orchestra-classe.`,
+    errors: `Non trasformare l’attività in gara a punti/badge (gamification) né saltare la fase di rientro, che è il cuore educativo.`
+  },
+  {
+    id: 9,
+    indirizzo: `Moda`,
+    title: `Scheda 09 — Economia circolare e recupero spazi: modulo DM 33/2026`,
+    source: `DM 33/2026 Cittadinanza Ambientale (Debora Niutta)`,
+    objective: `Progettare un intervento concreto di riuso o riqualificazione sostenibile documentandone fasi e risultati.`,
+    duration: `2 ore (parte di un modulo da 30 ore)`,
+    materials: `Scarti di laboratorio (tessuti Moda o sfridi legno Arredo), scheda di analisi stato iniziale, fotocamera/tablet per documentazione.`,
+    steps: [
+      `1. Analisi dello stato di uno spazio scolastico o degli scarti di laboratorio (25 min).`,
+      `2. Co-progettazione con ente/associazione locale di un manufatto o area verde riqualificata (35 min).`,
+      `3. Realizzazione del prototipo o intervento sul campo (45 min).`,
+      `4. Scheda di documentazione fotografica e relazionale per il portfolio del progetto (15 min).`
+    ],
+    adaptation: `Moda: upcycling di capi dismessi. Arredo: fioriere o panche sostenibili per il cortile. Musicale: mappa sonora ecologica del giardino.`,
+    inclusive: `Compiti pratici graduati per abilità manuali e organizzative; lavoro cooperativo con ruoli chiari.`,
+    evidence: `Scheda tecnica firmata + foto prima/dopo + relazione di gruppo.`,
+    rubric: `L1: collabora alla fase esecutiva | L2: rispetta criteri di sostenibilità | L3: progetta e documenta l’intervento | L4: cura la restituzione pubblica alla comunità.`,
+    errors: `Dimenticare firme/presenze giornaliere e documentazione coerente con il PTOF e il CUP del progetto.`
+  },
+  {
+    id: 10,
+    indirizzo: `Liuteria`,
+    title: `Scheda 10 — La cellula al microscopio e in 3D: struttura dei legni e biologica`,
+    source: `PEI inclusivo (Salvatore Virdis — Cellula procariote ed eucariote)`,
+    objective: `Distinguere cellule procariote ed eucariote (vegetali e animali) riconoscendo organelli principali con osservazione reale e modellazione.`,
+    duration: `75 min`,
+    materials: `Microscopio/vetrini a rotazione, schede illustrate, plastilina o materiali di recupero per modello 3D.`,
+    steps: [
+      `1. Attivazione visiva alla LIM con immagini microscopiche reali (10 min).`,
+      `2. Osservazione a coppie/fila ordinata al microscopio (20 min).`,
+      `3. Costruzione in piccolo gruppo di un modello 3D cellulare tattile con etichette (30 min).`,
+      `4. Presentazione orale breve con lessico essenziale corretto (15 min).`
+    ],
+    adaptation: `Liuteria/Arredo: confronto mirato con la cellula vegetale e la parete cellulare del legno di risonanza/essenza. Moda: fibre naturali vegetali/animali.`,
+    inclusive: `Modello tattile per alunni con difficoltà visuo-spaziali o cognitive; mappa concettuale con immagini; tempi distesi.`,
+    evidence: `Modello 3D etichettato + breve esposizione orale.`,
+    rubric: `L1: riconosce 2 parti della cellula sul modello | L2: distingue procariote/eucariote | L3: nomina strutture e funzioni essenziali | L4: collega la cellula vegetale alle fibre/legni di indirizzo.`,
+    errors: `Evitare di lasciare 25 studenti inattivi in attesa di un unico microscopio: organizzare stazioni parallele.`
+  },
+  {
+    id: 11,
+    indirizzo: `Trasversale`,
+    title: `Scheda 11 — Correzione tra pari per educare la coscienziosità`,
+    source: `Valutare le competenze socio emotive (Alessandra Rucci & Barbara Laimo)`,
+    objective: `Sviluppare accuratezza, puntualità e metacognizione tramite routine strutturate di peer review.`,
+    duration: `40 min`,
+    materials: `Elaborati anonimizzati o di coppia, checklist a 4 criteri semplici, penna verde (mai solo segni rossi di errore).`,
+    steps: [
+      `1. Condivisione chiara della «bussola degli obiettivi» e dei 4 criteri della checklist (5 min).`,
+      `2. Scambio di elaborati a coppie e verifica reciproca punto per punto (15 min).`,
+      `3. Dialogo costruttivo a coppie: «Un punto forte che vedo / Un miglioramento concreto» (10 min).`,
+      `4. Revisione del proprio lavoro e compilazione dell’exit ticket finale (10 min).`
+    ],
+    adaptation: `Applicabile a relazioni tecniche di Liuteria/Arredo, bozzetti di Moda, analisi armoniche al Musicale o saggi di Artistico.`,
+    inclusive: `Checklist con simboli e frasi brevi; abbinamento attento delle coppie per sicurezza relazionale (Laimo).`,
+    evidence: `Checklist compilata dal pari + versione revisionata dell’elaborato.`,
+    rubric: `L1: applica la checklist con guida | L2: segnala errori evidenti con garbo | L3: fornisce suggerimenti pertinenti e corregge il proprio testo | L4: formula feedback autoregolativi efficaci.`,
+    errors: `Non trasformare la peer review in classifica competitiva tra compagni.`
+  },
+  {
+    id: 12,
+    indirizzo: `Artistico`,
+    title: `Scheda 12 — IA generativa e critica delle fonti: laboratorio di etica digitale`,
+    source: `AI Ready (Scuola Oltre) + Gestire la classe oggi (Biancato)`,
+    objective: `Analizzare criticamente limiti, rischi di privacy/copyright e qualità di un testo o immagine assistita da IA nel rispetto delle norme.`,
+    duration: `50 min`,
+    materials: `Output stampato o proiettato dal docente (senza inserire dati personali di minori su piattaforme non autorizzate), scheda di analisi critica.`,
+    steps: [
+      `1. Richiamo delle regole d’istituto (GDPR, nessun dato personale o volto di studenti su app non certificate Art. 28) (10 min).`,
+      `2. Confronto in gruppi tra un’opera/testo autentico e una sintesi/prompt generato (20 min).`,
+      `3. Caccia alle allucinazioni, ai bias culturali e alle questioni di diritto d’autore (15 min).`,
+      `4. Decalogo di classe per l’uso etico nei laboratori artistici/musicali (5 min).`
+    ],
+    adaptation: `Artistico/Moda: analisi di moodboard vs originalità autoriale. Musicale: confronto tra partitura analizzata dall’uomo e riassunto automatico.`,
+    inclusive: `Materiale già predisposto dal docente su carta o LIM; domande guida graduate; nessuna registrazione obbligatoria su account privati.`,
+    evidence: `Scheda comparativa + decalogo condiviso della classe.`,
+    rubric: `L1: riconosce 1 limite evidente | L2: rispetta le regole su dati e privacy | L3: argomenta differenze qualitative ed etiche | L4: formula criteri d’uso responsabili per il proprio indirizzo.`,
+    errors: `Mai far iscrivere studenti minorenni a piattaforme IA prive di consenso genitoriale (L. 132/2025) e valutazione GDPR.`
+  },
+  {
+    id: 13,
+    indirizzo: `Musicale`,
+    title: `Scheda 13 — Thinking Routine «Vedo – Penso – Mi chiedo» su una partitura o dipinto`,
+    source: `Prima il docente (Prandi — Project Zero Harvard)`,
+    objective: `Educare l’osservazione attenta, l’empatia cognitiva e l’apertura all’altro prima del giudizio immediato.`,
+    duration: `45 min`,
+    materials: `Partitura proiettata con ascolto breve o riproduzione d’opera d’arte, scheda a 3 colonne.`,
+    steps: [
+      `1. Osservazione/ascolto silenzioso per 3 minuti (rallentare i ritmi come richiamato dall’enciclica citata da Previtali).`,
+      `2. Compilazione individuale: «Cosa vedo/sento oggettivamente? Cosa penso significhi? Cosa mi chiedo?» (15 min).`,
+      `3. Condivisione in cerchio ascoltando senza interrompere (15 min).`,
+      `4. Connessione con gli obiettivi disciplinari della lezione (12 min).`
+    ],
+    adaptation: `Musicale: ascolto di un brano cameristico o liutistico. Artistico/Moda: analisi di un dettaglio sartoriale o architettonico.`,
+    inclusive: `Nessuna risposta «sbagliata» nella fase iniziale; possibilità di disegnare o usare parole chiave nella colonna «Penso».`,
+    evidence: `Tabella a 3 colonne compilata + sintesi orale.`,
+    rubric: `L1: descrive 2 elementi concreti | L2: distingue osservazione da interpretazione | L3: formula domande pertinenti | L4: integra le domande dei compagni nella propria analisi.`,
+    errors: `Evitare di correggere subito le ipotesi degli studenti prima di aver raccolto le osservazioni di tutti.`
+  },
+  {
+    id: 14,
+    indirizzo: `Trasversale`,
+    title: `Scheda 14 — Obiettivi SMART e lezione segmentata (microlearning) da 50 minuti`,
+    source: `Gestire la classe oggi (Biancato — SMART & Microlearning)`,
+    objective: `Mantenere alta attenzione e autonomia in classi demotivate spezzando l’ora in 4 micro-unità con obiettivi trasparenti.`,
+    duration: `50 min`,
+    materials: `Lavagna con obiettivi SMART visibili, timer a vista, cartoncini per exit ticket.`,
+    steps: [
+      `1. Min 0–8 (Retrieval): 3 domande lampo sulla lezione precedente per agganciare la memoria.`,
+      `2. Min 8–20 (Input): spiegazione frontale essenziale e concreta (massimo 12 minuti, come raccomanda Profili).`,
+      `3. Min 20–42 (Azione): compito cooperativo a tempo breve con criteri noti prima.`,
+      `4. Min 42–50 (Metacognizione): exit ticket (Rucci): «Cosa ho imparato? Su cosa ho dubbi? Cosa posso migliorare?».`
+    ],
+    adaptation: `Struttura universale per tutte le ore teoriche di lettere, matematica, diritto, storia dell’arte e teoria musicale.`,
+    inclusive: `Riduce il carico attentivo prolungato; rende visibili fin dall’inizio tempi, criteri e aspettative (prevedibilità inclusiva).`,
+    evidence: `Exit ticket raccolti a fine ora per calibrare la lezione successiva.`,
+    rubric: `L1: completa almeno 2 fasi guidato | L2: utilizza la griglia SMART | L3: autoregola i tempi nelle 4 fasi | L4: formula domande metacognitive precise nell’exit ticket.`,
+    errors: `Sforare i 15 minuti di spiegazione continua perdendo l’attenzione dell’aula.`
+  },
+  {
+    id: 15,
+    indirizzo: `Arredo`,
+    title: `Scheda 15 — Ergonomia visiva e posturale nei laboratori di disegno, taglio e liuteria`,
+    source: `Se non fosse dislessia? Il ruolo della visione + Oltre il benessere (Monti)`,
+    objective: `Prevenire l’affaticamento visivo e posturale riconoscendo segnali di stress oculare e adottando micro-pause consapevoli.`,
+    duration: `30 min (ripetibile come routine settimanale)`,
+    materials: `Scheda di autocheck visivo/posturale, luce naturale o lampade da banco orientate correttamente.`,
+    steps: [
+      `1. Check iniziale: verificare distanza occhi–foglio/banco, illuminazione e assenza di riflessi (5 min).`,
+      `2. Osservazione guidata di segnali di fatica (mal di testa, salto di riga, avvicinamento eccessivo al foglio) (10 min).`,
+      `3. Pausa di 2 minuti: distogliere lo sguardo dal vicino verso un punto lontano (finestra) associando 3 respiri lenti (5 min).`,
+      `4. Diario di classe sulle condizioni ergonomiche che migliorano il lavoro (10 min).`
+    ],
+    adaptation: `Cruciale per Liuteria (lavoro di precisione), Moda (cucito/modellistica), Arredo/Artistico (tavole tecniche e monitor CAD).`,
+    inclusive: `Aiuta a distinguere difficoltà visive/ergonomiche non diagnosticate da presunti cali di impegno o DSA; tutela anche gli alunni con fragilità visive.`,
+    evidence: `Checklist ergonomica del banco di lavoro + annotazione dei miglioramenti.`,
+    rubric: `L1: regola la postazione su indicazione | L2: riconosce 2 segnali di fatica | L3: applica autonomamente le micro-pause | L4: propone miglioramenti dell’ambiente laboratoriale.`,
+    errors: `Ignorare segnali visivi o posturali etichettando lo studente come svogliato o disattento.`
+  }
+];
+
+const CASES = [
+  {
+    title: `Caso 1 — Terza Moda: classe passiva durante l’ora di Diritto`,
+    scenario: `Una docente appassionata spiega per 45 minuti i diritti dei lavoratori. Nessuno disturba, ma metà classe guarda fuori dalla finestra e non fa i compiti. La docente pensa di fare un duro discorso disciplinare all’inizio della prossima ora.`,
+    questions: `1) Perché il «discorso alla classe» spesso fallisce? 2) Quali 3 mosse concrete proporresti dalla prossima lezione?`,
+    comment: `Nel webinar «Gestire la classe oggi», Mara Cinel mostra che il monologo sulle regole conferma una comunicazione unidirezionale. Conviene passare a una postura d’ascolto in cerchio («Cosa rende difficile seguire?»), ridurre la spiegazione a 10–15 minuti (Profili) e agganciare la Costituzione a un caso reale del settore moda (Biancato: esempio contratto musicale/artigianale) con piccoli gruppi da 3–4 studenti.`
+  },
+  {
+    title: `Caso 2 — Seconda Liuteria: lo studente oppositivo in laboratorio`,
+    scenario: `Uno studente di 15 anni risponde con sarcasmo alle correzioni sullo sgrossamento della tavola armonica e incrocia le braccia rifiutando di proseguire. Il docente alza la voce e minaccia di mandarlo dal Dirigente.`,
+    questions: `1) Quale rischio corre la relazione educativa minacciando l’intervento del Dirigente? 2) Come gestire l’episodio nell’immediato e nel dopo-lezione?`,
+    comment: `Cinel avverte che delegare l’autorità a superiori mina la percezione di autorevolezza del docente. Occorre prima un meta-momento del docente (Prandi) per evitare reazioni di pancia, poi spostare il confronto fuori dal palcoscenico dei compagni: un breve colloquio individuale per comprendere il disagio (paura di rovinare il legno? frustrazione?) e concordare un obiettivo SMART immediato.`
+  },
+  {
+    title: `Caso 3 — Primo Liceo Musicale: ansia paralizzante prima dell’esame di strumento`,
+    scenario: `Durante le prove di esecuzione individuale, due studentesse vanno in blocco emotivo nonostante ottime competenze tecniche; altri compagni ridacchiano creando ulteriore tensione.`,
+    questions: `1) Come intervenire sul clima di sicurezza relazionale della classe? 2) Quale routine inserire prima delle esecuzioni?`,
+    comment: `Laimo ricorda che la sicurezza relazionale e la cooperazione tra pari sono condizioni non negoziabili dell’apprendimento. Si può introdurre il Box Breathing 4-4-4-4 collettivo (Prandi) unito all’ancoraggio addominale di Monti («onda del mare»), più un biglietto con un proprio punto di forza sul leggio, trasformando gli ascoltatori in pari che danno un feedback costruttivo (1 forza + 1 suggerimento).`
+  },
+  {
+    title: `Caso 4 — Quarta Arredo: voto negativo e «crollo» dell’autostima`,
+    scenario: `Un ragazzo con buone doti manuali prende 4 nella verifica scritta di tecnologia del legno e dichiara: «Tanto la teoria non fa per me, sono negato».`,
+    questions: `1) Come restituire un voto negativo senza distruggere il concetto di sé scolastico? 2) Come gestire il calcolo dei voti?`,
+    comment: `Cinel e Laimo sottolineano che bisogna separare la persona dalla prestazione («Il compito di oggi ha preso 4 per questi tre motivi precisi; ecco le strategie per arrivare a 6»), evitando confronti competitivi. Inoltre, Biancato porta l’esempio dell’ITET Einaudi che ha rimosso la media aritmetica visibile sul registro per valorizzare il percorso complessivo e la resilienza.`
+  },
+  {
+    title: `Caso 5 — GLO d’inizio anno allo Stradivari: assenza dell’ASL e fretta burocratica`,
+    scenario: `In ottobre il coordinatore propone un GLO lampo di 15 minuti leggendo il PEI per la prima volta durante la riunione, dicendo che «tanto il Decreto Scuola permette di approvare anche senza l’ASL».`,
+    questions: `1) Cosa prevede esattamente la norma e cosa criticano i relatori? 2) Come salvaguardare la qualità del PEI?`,
+    comment: `Norma: il Decreto Scuola consente l’approvazione del PEI nel GLO anche in assenza di una componente regolarmente convocata (inclusa ASL). Tuttavia, Fogarolo e Zambotti avvertono che ridurre il GLO a 15 minuti burocratici senza pre-lettura dei documenti viola il senso inclusivo del D.Lgs. 66/17. Occorre condividere la bozza su SIDI in anticipo, valorizzare i punti di forza nelle 4 dimensioni e sollecitare forme di collaborazione con l’ASL.`
+  },
+  {
+    title: `Caso 6 — Seconda Liceo Artistico: studente lento nella lettura ma brillante nel disegno`,
+    scenario: `Un ragazzo fatica moltissimo a leggere le consegne scritte di Storia dell’Arte, salta le righe e si avvicina troppo al foglio. Il consiglio di classe ipotizza subito una dislessia non certificata.`,
+    questions: `1) Quale ipotesi aggiuntiva suggerisce il webinar sulla visione? 2) Quali adattamenti d’aula immediati adottare?`,
+    comment: `Il webinar «Se non fosse dislessia? Il ruolo della visione» invita a non attribuire ogni difficoltà di lettura a un DSA prima di verificare il funzionamento visivo e posturale (illuminazione, salto di riga, affaticamento oculare). In parallelo alle valutazioni specialistiche richieste alla famiglia, si applicano facilitazioni visive immediate (font pulito, interlinea ampia, consegne orali e mappe per immagini come suggerisce Marteddu).`
+  },
+  {
+    id: 7,
+    title: `Caso 7 — Prima Moda con 29 studenti e 5 alunni di recente immigrazione`,
+    scenario: `La classe presenta forti divari linguistici nella comprensione delle schede di laboratorio. Alcuni docenti chiedono attività separate fuori dall’aula per gli studenti NAI.`,
+    questions: `1) Perché separare sistematicamente gli alunni contraddice le fonti del corso? 2) Quali pratiche di REVERSE-ED applicare?`,
+    comment: `Sia l’approccio del PEI inclusivo (Erickson) sia il progetto REVERSE-ED indicano di lavorare sullo stesso argomento in classe tramite Gruppi Interattivi eterogenei, glossari visivi/multilingui, tutoraggio tra pari (Profili) e coinvolgimento di comunità e famiglie (Family Education), evitando l’isolamento fuori aula.`
+  },
+  {
+    title: `Caso 8 — Terza Liceo Artistico: conflitto sull’uso non autorizzato di generatori IA`,
+    scenario: `Un docente chiede agli studenti di casa di iscriversi gratuitamente a un’app di generazione immagini IA con la propria mail personale per produrre i bozzetti del trimestre.`,
+    questions: `1) Quali violazioni normative rischia la scuola? 2) Qual è la procedura corretta secondo «AI Ready»?`,
+    comment: `Norma (GDPR, Art. 28, L. 132/2025 Art. 4, Linee guida MIM): per gli studenti minorenni servono informative dettagliate e consenso dei genitori, verifica della compliance GDPR del fornitore (obbligatoria per legge dal 31/12/2026) e responsabilizzazione formale del fornitore ex Art. 28. Un docente non può imporre in autonomia app non validate dall’istituto.`
+  },
+  {
+    title: `Caso 9 — Progetto DM 33/2026 «Bottega Verde» in Arredo: rischio amministrativo`,
+    scenario: `Appena pubblicata la graduatoria regionale provvisoria degli ammessi, il referente ordina subito il legname sostenibile per non perdere tempo, rinviando firme e registri alla fine dei lavori.`,
+    questions: `1) Quali due errori gravi commette rispetto alle indicazioni di Debora Niutta?`,
+    comment: `Primo errore: mai impegnare spese prima della lettera formale di autorizzazione e verifica di importo e CUP. Secondo errore: le presenze su piattaforma e le firme di esperto/tutor vanno inserite giornalmente e la documentazione (bandi, selezioni, foto, relazioni) va archiviata in un fascicolo unico fin dall’inizio per superare i controlli dei revisori.`
+  },
+  {
+    title: `Caso 10 — Quarta Musicale e Liuteria: classe frammentata tra «primi della classe» e isolati`,
+    scenario: `Due sottogruppi non si parlano e durante i lavori di gruppo emergono prese in giro verso uno studente timido ma molto capace al computer.`,
+    questions: `1) Come intervenire con l’approccio di Bocci/Sarini sul Group Flow e di Gentile sull’amicalità?`,
+    comment: `Gentile dimostra che aumentare l’amicalità (+1 pt → +0,57 pt negli apprendimenti) richiede strutture di interdipendenza positiva. Una sessione guidata di gaming collaborativo o narrativo con successivo «Rientro» (Bocci) mette tutti sullo stesso piano: spesso lo studente emarginato emerge per competenza strategica, azzerando le dinamiche di bullismo e rendendo visibile l’orchestra-classe.`
+  }
+];
+
+const FLASHCARDS = [
+  { m: `M2`, q: `Qual è la differenza tra "parlare agli studenti" e "parlare con gli studenti"?`, a: `Nel primo caso c’è un monologo autoritario e unidirezionale; nel secondo si instaura ascolto attivo e comunicazione bidirezionale (M. Cinel).`, s: `Gestire la classe oggi` },
+  { m: `M2`, q: `Perché minacciare l’intervento del Dirigente in aula è spesso controproducente?`, a: `Comunica alla classe che il docente non riesce a gestire da solo la relazione, generando talvolta ironia anziché rispetto (M. Cinel).`, s: `Gestire la classe oggi` },
+  { m: `M2`, q: `Cosa significa l’acronimo SMART nella progettazione di obiettivi d’aula?`, a: `Specific, Measurable, Achievable, Relevant, Time-bound: obiettivi chiari, con criteri noti, realistici, concreti e a breve scadenza (L. Biancato).`, s: `Gestire la classe oggi` },
+  { m: `M2`, q: `Cosa intende Laura Biancato per "garbo" nell’insegnamento?`, a: `Accoglienza concreta attraverso postura aperta, sguardo, sorriso all’ingresso e incoraggiamento graduato verso sfide significative.`, s: `Gestire la classe oggi` },
+  { m: `M2`, q: `Come va comunicato un voto negativo secondo Mara Cinel?`, a: `Separando il valore della persona dal giudizio sulla singola prestazione e accompagnandolo con un feedback sulle strategie di recupero.`, s: `Gestire la classe oggi` },
+  { m: `M2`, q: `Perché l’ITET Einaudi ha tolto la media aritmetica visibile dal registro elettronico?`, a: `Per valorizzare il percorso formativo, i progressi e le riflessioni metacognitive anziché un calcolo aritmetico fittizio (Biancato & Cinel).`, s: `Gestire la classe oggi` },
+  { m: `M2`, q: `Quali sono i 4 pilastri della Comunicazione Non Violenta applicata in classe?`, a: `Osservazione senza giudizio, espressione di sentimenti/vissuti, identificazione dei bisogni e richieste chiare (Cinel).`, s: `Gestire la classe oggi` },
+  { m: `M2`, q: `Qual è il limite della lezione frontale continua secondo Biancato?`, a: `Non va demonizzata se breve (10–15 min), ma se esclusiva lascia gli studenti passivi e distaccati dalla motivazione profonda.`, s: `Gestire la classe oggi` },
+
+  { m: `M3`, q: `Cos’è il "Meta-momento" descritto da Cristina Prandi?`, a: `Una pausa consapevole attraverso il respiro tra uno stimolo stressante e la reazione del docente, per agire in linea con il proprio miglior sé professionale.`, s: `Prima il docente` },
+  { m: `M3`, q: `Come si definisce la Mindfulness secondo Jon Kabat-Zinn (citato da Monia Monti)?`, a: `Portare attenzione al momento presente in modo intenzionale e non giudicante, unendo la triade mente–corpo–emozioni.`, s: `Calmare la mente / Oltre il benessere` },
+  { m: `M3`, q: `Cos’è il protocollo MBSR e da quando si diffonde?`, a: `Mindfulness-Based Stress Reduction, nato nel 1979 da studi medico-psicologici e oggi diffuso anche in ambito scolastico.`, s: `Calmare la mente` },
+  { m: `M3`, q: `Come funziona la tecnica del Box Breathing in classe?`, a: `4 secondi inspiro, 4 trattengo, 4 espiro, 4 trattengo (ripetuto 2–3 volte prima di una verifica per abbassare l’ansia).`, s: `Prima il docente` },
+  { m: `M3`, q: `Cos’è il "Diario di bordo della tenacia"?`, a: `Uno strumento in cui gli studenti non annotano i voti alti, ma i momenti in cui stavano per mollare e hanno scelto di continuare (Prandi).`, s: `Prima il docente` },
+  { m: `M3`, q: `Cosa sono le Thinking Routines?`, a: `Protocolli di pensiero ideati da Project Zero (Harvard) per rendere visibili emozioni, ragionamenti e inclinazioni degli studenti.`, s: `Prima il docente` },
+  { m: `M3`, q: `Cos’è la pratica dell’"onda del mare" sul respiro addominale?`, a: `Portare attenzione all’addome che si espande e si contrae come un’onda, allontanandosi dal rimuginio mentale (Monti).`, s: `Calmare la mente` },
+  { m: `M3`, q: `Perché le comunità di pratica di dipartimento prevengono il burnout?`, a: `Perché la condivisione di lezioni e materiali riduce il carico pomeridiano individuale e rafforza le decisioni responsabili (Prandi).`, s: `Prima il docente` },
+
+  { m: `M4`, q: `Quali norme nazionali avviano la sperimentazione sulle competenze socio-emotive?`, a: `NORMA: la Legge 22/2025 e il successivo DM 620/2026.`, s: `Competenze socio emotive / Prima il docente` },
+  { m: `M4`, q: `Quali sono le 4 dimensioni del modello di Gentile e Pisanu («Insegnare educando»)?`, a: `Personalità, Capitale psicologico, Motivazione e Concetto di sé.`, s: `Competenze socio emotive` },
+  { m: `M4`, q: `Cosa significa la metafora dell’"effetto fionda" (Gentile)?`, a: `Lavorando intenzionalmente su una dimensione socio-emotiva si potenziano per riflesso anche le altre dimensioni dell’apprendimento.`, s: `Competenze socio emotive` },
+  { m: `M4`, q: `Qual è la correlazione trovata su 17.000 studenti superiori tra amicalità e test standardizzati?`, a: `+1 punto nelle relazioni positive tra pari produce mediamente +0,57 punti nei risultati standardizzati di apprendimento (Gentile).`, s: `Competenze socio emotive` },
+  { m: `M4`, q: `Qual è l’effetto più rilevante rilevato dalla meta-analisi di Cipriano su oltre 500.000 studenti?`, a: `Il miglioramento del clima di scuola e del senso di sicurezza (effect size 0,293).`, s: `Competenze socio emotive / Valutare` },
+  { m: `M4`, q: `In quanto tempo i tratti di personalità mostrano educabilità secondo Roberts et al. (207 studi)?`, a: `Già dopo interventi strutturati e ripetuti di circa 8 settimane (citato da A. Rucci).`, s: `Competenze socio emotive` },
+  { m: `M4`, q: `In che modo Barbara Laimo distingue concetto di sé scolastico, autoefficacia e autostima?`, a: `Concetto di sé: come mi percepisco a scuola; autoefficacia: quanto penso di poter affrontare quel compito; autostima: quanto mi sento degno di valore.`, s: `Valutare le competenze socio emotive` },
+  { m: `M4`, q: `Quale caratteristica educa la correzione tra pari strutturata secondo Rucci?`, a: `Educa la coscienziosità (accuratezza e puntualità) attraverso l’aiuto reciproco anziché la competizione.`, s: `Valutare le competenze socio emotive` },
+  { m: `M4`, q: `Quali sono i 4 verbi della roadmap di Ilaria Stragapede?`, a: `Comprendere, Individuare, Osservare/Documentare, Interpretare i dati per orientare le scelte didattiche.`, s: `Valutare le competenze socio emotive` },
+
+  { m: `M5`, q: `Quali sono le 4 dimensioni del PEI su base ICF (DI 182/2020)?`, a: `Socializzazione/Interazione/Relazione; Comunicazione/Linguaggio; Autonomia/Orientamento; Cognitiva, neuropsicologica e dell’apprendimento.`, s: `PEI inclusivo / PEI digitale` },
+  { m: `M5`, q: `Cosa ha cambiato il Decreto Scuola riguardo alle ore di sostegno nel PEI?`, a: `NORMA: il PEI ora "definisce" con adeguata motivazione il numero di ore di sostegno, non le "propone" più soltanto (Fogarolo).`, s: `PEI e Decreto Scuola` },
+  { m: `M5`, q: `Il GLO intermedio è stato abolito dal Decreto Scuola?`, a: `No: Fogarolo chiarisce che il GLO intermedio di verifica e monitoraggio resta pienamente in vigore.`, s: `PEI e Decreto Scuola` },
+  { m: `M5`, q: `Cosa dispone il Decreto Scuola sull’assenza di una componente (es. ASL) al GLO?`, a: `NORMA: il GLO può approvare il PEI anche in assenza di una componente regolarmente convocata se l’assenza impedisce il rispetto dei termini.`, s: `PEI e Decreto Scuola` },
+  { m: `M5`, q: `Qual è la principale critica di Flavio Fogarolo e Francesco Zambotti al Decreto Scuola?`, a: `Irrigidisce scadenze e burocrazia, ratifica l’assenza delle ASL anziché risolverla e spinge verso un modello medico-centrico a rischio contenziosi.`, s: `PEI e Decreto Scuola` },
+  { m: `M5`, q: `Cosa va inserito obbligatoriamente nella valutazione delle 4 dimensioni sul PEI digitale SIDI?`, a: `I punti di forza dell’alunno su cui costruire gli interventi educativi e didattici, non solo le criticità.`, s: `Il PEI digitale su SIDI` },
+  { m: `M5`, q: `Che differenza c’è tra strategie e strumenti nel PEI digitale SIDI?`, a: `Le strategie sono azioni metodologiche (es. modellamento, mediazione dell’adulto); gli strumenti sono supporti concreti (es. mappe, storie sociali, ausili).`, s: `Il PEI digitale su SIDI` },
+  { m: `M5`, q: `Cosa comprende la voce F4 del PEI digitale?`, a: `Barriere e facilitatori del contesto scolastico, sia fisici (es. scale) sia organizzativi (es. tempi di consegna).`, s: `Il PEI digitale su SIDI` },
+  { m: `M5`, q: `Qual è il principio cardine delle schede Erickson «PEI inclusivo» alla secondaria di II grado?`, a: `Tutti lavorano sullo stesso argomento disciplinare della classe, con opportune facilitazioni, compiti di realtà e autovalutazione.`, s: `PEI inclusivo` },
+  { m: `M5`, q: `Come visualizza i principi di equivalenza Salvatore Virdis in Matematica?`, a: `Con la "bilancia algebrica" a due piatti e una caccia al tesoro in buste a difficoltà crescente.`, s: `PEI inclusivo` },
+  { m: `M5`, q: `Quale strumento manipolativo propone Angela Maria Marteddu per le proiezioni ortogonali?`, a: `Un triedro in cartoncino realizzato dagli studenti su cui appoggiare solidi reali, prima di passare alle viste mancanti.`, s: `PEI inclusivo` },
+  { m: `M5`, q: `Cosa può mascherare una presunta dislessia secondo il webinar sulla visione?`, a: `Disfunzioni della funzionalità visiva e dell’ergonomia di lettura (salto di riga, affaticamento), da valutare in rete nel "Cerchio del benessere".`, s: `Se non fosse dislessia?` },
+  { m: `M5`, q: `Come affrontano le schede Erickson gli studenti più rapidi o curiosi (ulteriore sviluppo potenziale)?`, a: `Proponendo estensioni sfidanti (escape room virtuali, modellazioni complesse, ricerche storiche) sullo stesso nucleo tematico.`, s: `PEI inclusivo` },
+
+  { m: `M6`, q: `Cosa sono i "Gruppi Interattivi" del progetto REVERSE-ED?`, a: `Piccoli gruppi eterogenei guidati da docenti/educatori/volontari in cui gli studenti apprendono aiutandosi e spiegandosi reciprocamente le attività.`, s: `REVERSE-ED` },
+  { m: `M6`, q: `Cos’è la "Family Education" in REVERSE-ED?`, a: `Percorsi formativi offerti dalla scuola alle famiglie (lingua, digitale, competenze di base) per sostenerle nel supporto educativo ai figli.`, s: `REVERSE-ED` },
+  { m: `M6`, q: `Cosa NON fare appena escono gli elenchi dei progetti ammessi al DM 33/2026?`, a: `Non assumere impegni di spesa effettivi finché la scuola non riceve la lettera formale di autorizzazione (D. Niutta).`, s: `DM 33/2026 Cittadinanza Ambientale` },
+  { m: `M6`, q: `Quale codice deve accompagnare ogni atto del progetto DM 33/2026 fino a ottobre 2027?`, a: `Il CUP (Codice Unico di Progetto), da verificare subito nell’autorizzazione e condividere con DSGA e segreteria.`, s: `DM 33/2026 Cittadinanza Ambientale` },
+  { m: `M6`, q: `Perché le presenze nei moduli DM 33/2026 vanno inserite e firmate subito?`, a: `Perché inserimenti tardivi possono invalidare l’attività in sede di verifica dei revisori (D. Niutta).`, s: `DM 33/2026 Cittadinanza Ambientale` },
+
+  { m: `M7`, q: `Cos’è il "Group Flow" studiato da Sawyer e Walker (citato da Francesco Bocci)?`, a: `Uno stato di flusso collettivo in cui un gruppo funziona in sincronia ottimale come un’orchestra o un quartetto jazz.`, s: `Dal gioco al benessere scolastico` },
+  { m: `M7`, q: `Quale differenza emerse a Siena tra Sonic Dash e Life is Strange?`, a: `Entrambi migliorarono la rapidità nei compiti successivi (−17,5 s) a parità di accuratezza, ma Life is Strange attivò un trasporto narrativo ed emotivo molto più alto.`, s: `Dal gioco al benessere scolastico` },
+  { m: `M7`, q: `Quali sono i 3 tempi del protocollo di Videogame Therapy adattato alla classe?`, a: `Preparazione, Immersione e Rientro (lavorando su corpo, percezione del tempo, parola emotiva e ponte con la realtà).`, s: `Dal gioco al benessere scolastico` },
+  { m: `M7`, q: `Cos’è la "Retrieval Practice" unita al Microlearning?`, a: `Recuperare attivamente in avvio di lezione le conoscenze pregresse e segmentare l’ora in brevi blocchi per obiettivi distinti (Biancato).`, s: `Gestire la classe oggi` },
+  { m: `M7`, q: `Cosa prevede l’Art. 28 GDPR per i fornitori di IA usati a scuola?`, a: `Il fornitore deve essere nominato/responsabilizzato formalmente come responsabile del trattamento e garantire la compliance.`, s: `AI Ready` },
+  { m: `M7`, q: `Quale scadenza indica il webinar «AI Ready» per l’obbligo di certificazione GDPR delle app IA?`, a: `NORMA: il 31 dicembre 2026.`, s: `AI Ready` },
+  { m: `M7`, q: `Cosa richiede l’Art. 4 della Legge 132/2025 per l’uso dell’IA con studenti minorenni?`, a: `NORMA: informative chiare e dettagliate e autorizzazione esplicita dei genitori, previa valutazione preventiva dei rischi.`, s: `AI Ready` }
+];
+
+const QUIZZES = {
+  M2: [
+    { q: `Nel caso di Giovanna (classe spenta che non partecipa), quale errore è risultato più frequente tra i docenti nel sondaggio del webinar?`, opts: [`Imporre regole più rigide`, `Fare un discorso alla classe richiamando le regole`, `Minacciare l’intervento del Dirigente`, `Cambiare programma`], ans: 1, exp: `Il 74% ha risposto «faccio un discorso alla classe», che spesso si riduce a un monologo unidirezionale inefficace se manca l’ascolto.` },
+    { q: `Quale effetto produce minacciare l’intervento di figure più autorevoli (vicepreside/dirigente)?`, opts: [`Rafforza sempre la stima verso il docente`, `Può suscitare ironia e l’idea che il docente non sappia gestire da solo la classe`, `Sostituisce la valutazione formativa`, `Elimina le reazioni oppositive`], ans: 1, exp: `Mara Cinel evidenzia che delegare la propria autorità rischia di far perdere credibilità relazionale davanti agli adolescenti.` },
+    { q: `Nell’acronimo SMART illustrato da Laura Biancato, cosa indica la lettera R?`, opts: [`Rigido nei tempi`, `Ripetitivo`, `Relevant (significativo e legato a contesti reali)`, `Rilassato`], ans: 2, exp: `Relevant significa proporre compiti autentici e vicini agli interessi e al vissuto dello studente.` },
+    { q: `Come va gestito un voto negativo secondo Cinel?`, opts: [`Confrontando il voto con quello dei compagni più bravi`, `Mostrando che il voto valuta la singola prestazione e offrendo strategie di miglioramento`, `Evitando di restituirlo fino a fine quadrimestre`, `Aggiungendo punti extra senza spiegazione`], ans: 1, exp: `Bisogna scindere la persona dal compito («non sei tu che vali 4, è questa prova») accompagnando sempre un feedback operativo.` },
+    { q: `Quale scelta collegiale ha attuato l’ITET Einaudi di Bassano per favorire la valutazione formativa?`, opts: [`Ha abolito i voti in pagella`, `Ha eliminato la visualizzazione della media aritmetica sul registro elettronico`, `Ha reso obbligatori solo test a scelta multipla`, `Ha raddoppiato le interrogazioni`], ans: 1, exp: `Biancato riferisce che togliere la media aritmetica dal registro aiuta studenti e genitori a concentrarsi sul percorso di crescita.` }
+  ],
+  M3: [
+    { q: `Che cos’è il «Meta-momento» proposto da Cristina Prandi?`, opts: [`Una verifica orale improvvisa`, `Una pausa consapevole tramite il respiro tra stimolo stressante e risposta`, `Un verbale del consiglio di classe`, `Un’app di gamification`], ans: 1, exp: `Il meta-momento evita la reazione impulsiva «di pancia» e attiva una risposta coerente con il proprio sé professionale.` },
+    { q: `Nella pratica di mindfulness descritta da Monia Monti, qual è la triade su cui si porta attenzione?`, opts: [`Libro–banco–registro`, `Mente–corpo–emozioni`, `Voto–media–pagella`, `Teoria–laboratorio–esame`], ans: 1, exp: `La mindfulness allena la consapevolezza intenzionale e non giudicante dell’interazione tra pensieri, sensazioni corporee ed emozioni.` },
+    { q: `Come si esegue il Box Breathing consigliato in classe prima di una prova?`, opts: [`10 secondi di apnea forzata`, `Cicli da 4 secondi: inspiro, trattengo, espiro, trattengo`, `Respirazione rapida toracica`, `Solo a fine giornata fuori scuola`], ans: 1, exp: `Il ritmo 4-4-4-4 abbassa l’attivazione ansiosa e migliora postura e focalizzazione prima della verifica.` },
+    { q: `Cosa annotano gli studenti nel «Diario di bordo della tenacia»?`, opts: [`Solo i voti superiori all’8`, `I momenti in cui stavano per arrendersi e hanno deciso di continuare`, `Le assenze dei compagni`, `Gli errori grammaticali altrui`], ans: 1, exp: `Rende visibile la perseveranza e la regolazione emotiva nei passaggi più faticosi.` },
+    { q: `Qual è una leva organizzativa citata da Prandi per prevenire il burnout docente?`, opts: [`Lavorare in isolamento totale`, `Comunità di pratica dipartimentali che condividono materiali e lezioni`, `Aumentare la lezione frontale`, `Sopprimere le pause`], ans: 1, exp: `Condividere buone pratiche e risorse in dipartimento riduce il carico pomeridiano individuale.` }
+  ],
+  M4: [
+    { q: `Quale norma avvia la sperimentazione nazionale sulle competenze socio-emotive/non cognitive?`, opts: [`Legge 22/2025 e DM 620/2026`, `Legge 104/1992`, `DM 33/2026`, `Solo regolamenti locali`], ans: 0, exp: `NORMA: la Legge 22/2025 e il DM 620/2026 inquadrano la sperimentazione nazionale richiesta alle scuole.` },
+    { q: `Quali sono le quattro dimensioni del quadro «Insegnare educando» di Gentile e Pisanu?`, opts: [`Lettura, scrittura, calcolo, disegno`, `Personalità, Capitale psicologico, Motivazione, Concetto di sé`, `Memoria, attenzione, velocità, udito`, `Autonomia, privacy, voto, comportamento`], ans: 1, exp: `Le 4 dimensioni interagiscono tramite «effetto fionda» sostenendo gli apprendimenti disciplinari.` },
+    { q: `Nella ricerca su 17.000 studenti superiori citata da Gentile, +1 punto di amicalità/relazioni positive produce mediamente:`, opts: [`Nessun effetto sui test`, `+0,57 punti nei test standardizzati di apprendimento`, `−0,5 punti`, `Solo voti di condotta più alti`], ans: 1, exp: `Le relazioni positive di cooperazione costituiscono un «carburante socio-emotivo» misurabile anche in test standardizzati.` },
+    { q: `Quale pratica didattica suggerita da Alessandra Rucci educa specificamente la coscienziosità?`, opts: [`La competizione individuale`, `Routine strutturate di correzione tra pari con strumenti condivisi`, `La media matematica sul registro`, `Le punizioni collettive`], ans: 1, exp: `La correzione tra pari in coppie educa accuratezza, puntualità e responsabilità senza alimentare rivalità.` },
+    { q: `Cosa significa valutare le competenze socio-emotive secondo Laimo e Stragapede?`, opts: [`Mettere un voto numerico al carattere dello studente`, `Osservare e documentare evidenze quotidiane in ottica formativa per migliorare la didattica`, `Somministrare test psicologici clinici in classe`, `Delegare tutto a esperti esterni`], ans: 1, exp: `Non si danno voti alle emozioni: si raccolgono tracce osservabili per restituire feedback e guidare le decisioni del consiglio di classe.` }
+  ],
+  M5: [
+    { q: `Che cosa cambia il Decreto Scuola (in vigore dal 1° ottobre) riguardo al numero di ore di sostegno nel PEI?`, opts: [`Elimina le ore di sostegno alle superiori`, `Il PEI ora "definisce" con adeguata motivazione le ore di sostegno anziché "proporle"`, `Affida la decisione al solo genitore`, `Abolisce il GLO`], ans: 1, exp: `NORMA: passaggio terminologico e sostanziale da «propone» a «definisce», oggetto di analisi critica da parte di Fogarolo e Zambotti.` },
+    { q: `Che cosa è accaduto al GLO intermedio con il Decreto Scuola?`, opts: [`È stato abolito`, `È rimasto invariato nei modelli e nella normativa`, `Si tiene solo alle elementari`, `È diventato facoltativo per i licei`], ans: 1, exp: `Flavio Fogarolo chiarisce espressamente che il GLO intermedio di verifica non è stato abolito.` },
+    { q: `Quando il GLO può approvare validamente il PEI anche senza l’ASL secondo il Decreto Scuola?`, opts: [`Mai, è sempre nullo`, `Quando la componente è stata regolarmente convocata ma la mancata partecipazione impedisce il rispetto dei termini`, `Solo se manca anche il dirigente`, `Solo nei mesi estivi`], ans: 1, exp: `NORMA inserita nel decreto; i relatori però criticano la rinuncia a garantire il «necessario supporto» UVM.` },
+    { q: `Nella piattaforma PEI digitale SIDI, cosa bisogna scrivere nelle 4 dimensioni ICF?`, opts: [`Solo la diagnosi clinica copiata`, `I punti di forza dell’alunno su cui costruire gli interventi`, `Solo l’elenco delle assenze`, `I voti dell’anno precedente`], ans: 1, exp: `La piattaforma richiede esplicitamente i punti di forza su cui innestare gli interventi educativi e didattici.` },
+    { q: `Nella progettazione del PEI digitale, qual è un errore frequente segnalato nel webinar su SIDI?`, opts: [`Confondere le strategie metodologiche con gli strumenti materiali (es. scrivere «gioco di ruolo» e basta)`, `Compilare la tabella oraria`, `Inserire gli ausili tecnici`, `Salvare le pagine`], ans: 0, exp: `Occorre distinguere sempre strategia (es. mediazione dell’adulto) e strumento concreto (es. storie sociali, mappa visiva).`, },
+    { q: `Qual è la scelta inclusiva di fondo delle schede Erickson per le superiori (Virdis, Marteddu, Profili)?`, opts: [`Far svolgere allo studente con disabilità un’altra materia fuori classe`, `Partire dallo stesso argomento della classe con opportuni adattamenti, facilitazioni e ruoli di gruppo`, `Eliminare i compiti di realtà`, `Usare solo schede nozionistiche`], ans: 1, exp: `Tutti lavorano sullo stesso nucleo disciplinare in ottica di appartenenza e collaborazione.` },
+    { q: `Quale dimensione del PEI è indicata come prevalente da Virdis per le equazioni di 1° grado e da Marteddu per le proiezioni ortogonali?`, opts: [`Solo motoria`, `Autonomia e Orientamento`, `Solo medica`, `Nessuna`], ans: 1, exp: `Entrambe le schede privilegiano Autonomia e Orientamento pur intrecciando le altre tre dimensioni.` },
+    { q: `Nella scheda sull’Arte Egizia di Marteddu, qual è il compito di realtà proposto ai gruppi?`, opts: [`Copiare a memoria 20 date`, `Creare un cartello esplicativo lavorando come guide turistiche`, `Fare un test vero/falso individuale`, `Dipingere senza contesto storico`], ans: 1, exp: `Il cartello da guida turistica attiva la dimensione di Relazione, Interazione e Socializzazione.` },
+    { q: `Che cosa suggerisce il webinar «Se non fosse dislessia?» davanti a fatica nella lettura e salto di riga?`, opts: [`Ignorare la postura`, `Considerare anche il ruolo della funzionalità visiva in un approccio multidisciplinare`, `Aumentare la quantità di testo piccolo`, `Sospendere la lettura`], ans: 1, exp: `Le difficoltà visive non rilevate possono simulare o aggravare quadri attribuiti a DSA.` },
+    { q: `Come viene gestita l’eccellenza/rapidità di apprendimento (analoga ai bisogni di plusdotazione) nelle schede Erickson?`, opts: [`Con una sezione di «ulteriore sviluppo potenziale» (laboratori interdisciplinari, escape room, solidi complessi)`, `Fermando lo studente in attesa dei compagni`, `Non è mai prevista`, `Con compiti ripetitivi identici`], ans: 0, exp: `Pur non trattando la plusdotazione come tema a sé nei webinar, le schede prevedono un livello sfidante ulteriore per alzare l’asticella.` }
+  ],
+  M6: [
+    { q: `Quale caratteristica definisce i «Gruppi Interattivi» del progetto REVERSE-ED?`, opts: [`Gruppi divisi per livello di voto`, `Piccoli gruppi eterogenei con supporto di adulti/volontari dove gli alunni si spiegano reciprocamente`, `Lezione frontale plenaria`, `Lavoro individuale isolato`], ans: 1, exp: `L’eterogeneità e la spiegazione reciproca accelerano l’apprendimento di tutti e riducono le disuguaglianze.` },
+    { q: `Che cosa prevede la «Family Education» in REVERSE-ED?`, opts: [`Esclusione dei genitori dalle scelte`, `Percorsi formativi scolastici per le famiglie su lingua, digitale e competenze di base`, `Solo colloqui disciplinari`, `Multe scolastiche`], ans: 1, exp: `Rafforzare le competenze dei genitori potenzia il successo formativo degli studenti.` },
+    { q: `Nel webinar sul DM 33/2026 (Cittadinanza Ambientale), quando è consentito impegnare le spese?`, opts: [`Subito dopo l’invio della candidatura`, `Alla pubblicazione degli elenchi provvisori`, `Solo dopo aver ricevuto la formale lettera di autorizzazione`, `Dopo la fine dell’anno scolastico`], ans: 2, exp: `Debora Niutta raccomanda di attendere sempre la lettera di autorizzazione e verificare importo, moduli e CUP.` },
+    { q: `Entro quando devono concludersi le attività finanziate dal DM 33/2026 secondo il webinar?`, opts: [`Fine ottobre 2027`, `Dicembre 2025`, `Giugno 2026`, `Gennaio 2029`], ans: 0, exp: `La finestra temporale illustrata nel webinar si estende fino a fine ottobre 2027, con monitoraggio continuo.` },
+    { q: `Perché nei bandi di selezione esperti del DM 33/2026 conviene seguire l’ordine interno → plurima → esterni/enti?`, opts: [`Per risparmiare tempo procedurale e integrare competenze specifiche del territorio in trasparenza`, `Per evitare l’Albo online`, `Per escludere i docenti interni`, `Non esiste alcuna graduatoria`], ans: 0, exp: `Un bando unico con priorità interno/plurima/esterni accelera l’avvio garantendo tracciabilità ai revisori.` }
+  ],
+  M7: [
+    { q: `Secondo Francesco Bocci, qual è la «quarta via» nell’uso dei videogiochi a scuola?`, opts: [`Vietarli totalmente`, `Ridurli a classifiche e punti (gamification)`, `Usarli per attivare stati di coscienza e Group Flow in un protocollo preparazione–immersione–rientro`, `Lasciare i ragazzi giocare senza guida`], ans: 2, exp: `Il gioco sintonizza l’orchestra-classe; la fase di rientro trasforma lo stato emotivo in consapevolezza condivisa.` },
+    { q: `Che cosa hanno mostrato gli studi di Sovere e Siena dopo 20 minuti di gaming condiviso in classe?`, opts: [`Un peggioramento dei compiti successivi`, `Una riduzione dei tempi di esecuzione (−17,5 s a Siena) mantenendo la stessa accuratezza`, `Un aumento del bullismo`, `Nessuna differenza tra le classi`], ans: 1, exp: `Il gioco condiviso ha «accordato» le classi rendendo il lavoro successivo più fluido, pur evidenziando firme diverse da classe a classe.` },
+    { q: `Secondo il webinar «AI Ready», entro quale data le applicazioni IA usate nella PA/scuola dovranno avere certificazione di compliance GDPR?`, opts: [`31 dicembre 2026`, `1° marzo 2025`, `15 ottobre 2028`, `Non esiste scadenza`], ans: 0, exp: `NORMA: il webinar indica il 31/12/2026 come scadenza per la certificazione GDPR.` },
+    { q: `Quale adempimento giuridico riguarda i fornitori di sistemi IA adottati dalla scuola?`, opts: [`Nessuno se l’app è gratuita`, `Responsabilizzazione formale del fornitore ex Art. 28 GDPR e informative/consenso genitori per minori (Art. 4 L. 132/2025)`, `Basta una foto in classe`, `Solo una mail informale`], ans: 1, exp: `NORMA: GDPR Art. 28, AI Act e L. 132/2025 impongono valutazione dei rischi, responsabilità del fornitore e tutela dei minorenni.` },
+    { q: `Perché l’esempio del contratto tra Fedez e Mara Maionchi citato da Biancato è efficace?`, opts: [`Perché usa visori VR costosi`, `Perché è analogico ma aggancia la teoria giuridica a un contesto reale motivante per gli adolescenti`, `Perché dura due ore di monologo`, `Perché sostituisce la Costituzione`], ans: 1, exp: `La didattica attiva non coincide con la tecnologia: nasce dal rendere significativo e problematico il contenuto.` }
+  ],
+  ALL: [
+    { q: `Allo Stradivari, un docente di Liuteria vuole integrare competenze socio-emotive senza togliere ore di laboratorio. Quale scelta è più coerente con i webinar?`, opts: [`Delegare tutto a uno sportello esterno`, `Attivare micro-routine (Box Breathing, obiettivi SMART, peer review tra banchi) dentro il lavoro di bottega`, `Assegnare un saggio teorico aggiuntivo a casa`, `Introdurre classifiche competitive settimanali`], ans: 1, exp: `Rucci e Gentile dimostrano che l’educazione socio-emotiva dà risultati duraturi quando è integrata nella didattica quotidiana delle discipline.` },
+    { q: `Un docente dell’indirizzo Moda nota che uno studente con PEI non riesce a seguire la tavola tecnica. Quale approccio riflette le schede Erickson?`, opts: [`Dargli un disegno elementare scollegato dal programma`, `Mantenere lo stesso tema progettuale della classe fornendo griglie pre-impostate, glossario visivo e lavoro in piccolo gruppo`, `Esentarlo dal laboratorio`, `Chiedergli di copiare il libro`], ans: 1, exp: `Inclusione significa partire dallo stesso argomento di classe adattando barriere e facilitatori.` },
+    { q: `Quale affermazione distingue correttamente NORMA e PROPOSTA nel corso?`, opts: [`Il Box Breathing è obbligatorio per legge; il PEI digitale è un’opinione`, `Il Decreto Scuola e l’Art. 28 GDPR sono norme; il modello SMART, il Meta-momento e i 3 tempi di Bocci sono proposte metodologiche`, `Tutti i framework citati sono leggi statali`, `Il DM 33/2026 è una teoria psicologica`], ans: 1, exp: `Distinguere vincoli giuridici (norma) e strumenti psicopedagogici (proposta) garantisce rigore professionale.` },
+    { q: `Durante un GLO, il consiglio di classe discute come compilare la sezione F4 su SIDI. Che cosa deve inserire?`, opts: [`Solo i voti di matematica`, `Barriere (es. scale, tempi rigidi) e facilitatori (es. schede visive, tutoraggio tra pari) del contesto`, `Solo il codice fiscale del fornitore IA`, `Il verbale della mensa`], ans: 1, exp: `La sezione F4 traduce l’approccio bio-psico-sociale ICF osservando come il contesto ostacola o facilita l’alunno.` },
+    { q: `Quale sintesi esprime meglio il filo rosso degli 11 webinar?`, opts: [`La tecnologia risolve da sola il clima di classe`, `L’apprendimento disciplinare profondo nasce dall’intreccio tra cura del docente, clima inclusivo, didattica attiva e rigore normativo`, `La lezione frontale va sempre vietata`, `L’autovalutazione serve solo ai licei`], ans: 1, exp: `Tutti i relatori convergono sull’unità tra dimensione cognitiva, relazionale-emotiva e progettazione inclusiva.` }
+  ]
+};
+
+const PODCAST_LINES = [
+  { sp: `Elena Ferri (Sostegno e Storia dell’Arte)`, tx: `Benvenuti colleghe e colleghi dell’Istituto Stradivari di Cremona. Oggi siamo qui, tra i banchi di Storia dell’Arte e il profumo di legno e vernici della nostra scuola, per tirare le fila delle nove ore di autoformazione prima della decima ora di verifica finale in istituto.` },
+  { sp: `Marco Bassi (Diritto e Laboratorio di Liuteria)`, tx: `Ciao Elena! Sai cosa mi ha colpito di più mettendo insieme questi quattordici webinar? Che da noi a Cremona — tra Moda, Arredo, Liceo Artistico, Liceo Musicale e Liuteria — il confine tra mente, mano ed emozione non è mai stato teorico. Però spesso ci mancava una grammatica comune che tenesse insieme aula e laboratorio.` },
+  { sp: `Elena`, tx: `Esatto. E la prima regola di questa grammatica è distinguere subito che cosa è norma vincolante da che cosa è proposta didattica o opinione dei relatori. Partiamo proprio dalla gestione della classe: nel webinar Zanichelli–Erickson «Gestire la classe oggi (scuola superiore)», Laura Biancato e Mara Cinel partono dal disagio quotidiano di chi entra in aula e trova ragazzi spenti oppure oppositivi.` },
+  { sp: `Marco`, tx: `Sì, e il sondaggio tra gli insegnanti collegati mi ha fatto sorridere con amarezza: il settantaquattro per cento davanti al silenzio passivo fa «il discorso alla classe» richiamando le regole. Cinel ci avverte che quel discorso, se resta un monologo, suona autoritario e non apre dialogo. Peggio ancora minacciare l’intervento del vicepreside o del dirigente: gli adolescenti fiutano la delega e rispondono con ironia invece che con rispetto.` },
+  { sp: `Elena`, tx: `Allora cosa funziona? Autorevolezza sì, con ruoli chiari e distinti tra docente e studente, ma dentro un ascolto empatico, la Comunicazione Non Violenta e un clima accogliente. Biancato usa una parola bellissima: garbo. Entrare in aula guardando gli studenti, sorridendo, usando anche una bacheca delle emozioni o brevi sondaggi di feedback, e progettando compiti con il metodo SMART: specifici, misurabili con rubriche note prima, raggiungibili sui prerequisiti, rilevanti per la realtà e con tempi brevi.` },
+  { sp: `Marco`, tx: `E nei momenti in cui i ragazzi si bloccano sull’inglese o sul disegno tecnico e dicono «non fa per me», Biancato chiarisce che non bisogna abbassare l’asticella o rendere tutto facile: servono sfide significative, reframing dell’errore — ricordando Daniela Lucangeli e Popper — e nessun confronto competitivo malsano tra compagni.` },
+  { sp: `Elena`, tx: `E in laboratorio, quando un ragazzo di quindici anni incrocia le braccia e ti sfida con oppositività come nel caso di Daniele, prima di reagire entra in gioco il terzo modulo: «Prima il docente». Cristina Prandi nel webinar Rizzoli Education ci ricorda il meta-momento.` },
+  { sp: `Marco`, tx: `Quel secondo di pausa consapevole basata sul respiro tra lo stimolo irritante e la nostra risposta. Se arrivo in classe nervoso per il parcheggio o un collegio teso, contagio l’intera aula. Prandi e Monia Monti — nei due webinar di Scuola Oltre «Calmare la mente, gestire le emozioni con la mindfulness» e «Oltre il benessere - La cura di chi cura» — ci offrono strumenti concreti e senza misticismi: il termometro iniziale della stanchezza, il body scan breve, l’attenzione al respiro addominale come «onda del mare», e in classe il Box Breathing quattro-quattro-quattro-quattro prima di una prova.` },
+  { sp: `Elena`, tx: `Senza dimenticare che Prandi applica al docente stesso il modello CASEL e l’assunzione di decisioni responsabili: condividere materiali nelle comunità di pratica di dipartimento riduce il carico pomeridiano e previene il burnout, mentre in classe il Diario di bordo della tenacia e le Thinking Routines di Project Zero aiutano i ragazzi a raccontare quando stavano per mollare e hanno tenuto duro.` },
+  { sp: `Marco`, tx: `Io ho provato il Box Breathing prima di una verifica di taglio sulla tavola armonica in quarta Liuteria: due minuti di respiro guidato e un post-it sul banco con un punto di forza personale. Nessuna magia, ma i ragazzi hanno impugnato le sgorbie con tutt’altra postura.` },
+  { sp: `Elena`, tx: `E qui ci agganciamo al quarto modulo: le competenze non cognitive e socio-emotive non sono più solo buon senso. Sul piano normativo abbiamo la Legge 22 del 2025 e il DM 620 del 2026 sulla sperimentazione nazionale, come ci hanno spiegato Damiano Previtali, Maurizio Gentile e Alessandra Rucci su Deascuola, richiamando anche Aristide Gabelli e i dati OCSE e PIAAC sull’analfabetismo funzionale di ritorno.` },
+  { sp: `Marco`, tx: `Ricordiamo i numeri del modello «Insegnare educando» di Gentile e Pisanu, perché zittiscono ogni scetticismo: quattro dimensioni — personalità, capitale psicologico, motivazione e concetto di sé — legate dall’effetto fionda. Su diciassettemila studenti delle superiori, un punto in più nelle relazioni positive tra pari — l’amicalità — corrisponde in media a zero virgola cinquantasette punti in più nei test standardizzati di apprendimento. Non stiamo parlando di «fare i buoni», stiamo parlando del carburante che fa girare le conoscenze disciplinari.` },
+  { sp: `Elena`, tx: `E la meta-analisi di Cipriano su oltre mezzo milione di studenti conferma l’impatto più alto sul clima di scuola e sul senso di sicurezza, mentre Roberts su duecentosette studi prova che i tratti sono educabili già in otto settimane di pratiche ripetute. Ma attenzione alla trappola su cui mettono in guardia Barbara Laimo, Alessandra Rucci e Ilaria Stragapede nel secondo webinar Deascuola: valutare le competenze socio-emotive non significa mettere un voto numerico al carattere! Significa valutare in ottica formativa, seguire la roadmap Comprendere–Individuare–Osservare–Interpretare, raccogliere tracce quotidiane — come la correzione tra pari per educare la coscienziosità, o gli exit ticket a fine ora — e separare sempre il valore della persona dal voto del singolo compito.` },
+  { sp: `Marco`, tx: `A proposito di voti, mi ha colpito moltissimo la scelta dell’ITET Einaudi di Bassano raccontata da Biancato e Cinel: togliere la visualizzazione della media aritmetica dal registro elettronico, dopo un confronto in collegio docenti, per abituare studenti e famiglie a guardare il percorso e non un numero fittizio.` },
+  { sp: `Elena`, tx: `Parliamo ora del quinto modulo, l’inclusione, che in un istituto articolato come lo Stradivari è il cuore della collegialità. Qui dobbiamo essere chirurgici tra norma vigente e analisi critica.` },
+  { sp: `Marco`, tx: `Sì. La cornice resta la Legge 104 del 1992, il D.Lgs. 66 del 2017, il DI 182 del 2020 con il PEI su base ICF in quattro dimensioni e il D.Lgs. 62 del 2024 sul Progetto di Vita. Il Decreto Scuola d’urgenza entrato in vigore il primo ottobre introduce novità precise: il PEI ora definisce con adeguata motivazione le ore di sostegno anziché proporle soltanto; prevede il PEI provvisorio a giugno e aggiornamenti a inizio ottobre o entro il 15 ottobre per i nuovi ingressi; e consente formalmente al GLO di approvare il PEI anche se una componente regolarmente convocata — come l’ASL — è assente. E smentiamo subito una voce falsa: Flavio Fogarolo conferma che il GLO intermedio di verifica non è stato abolito.` },
+  { sp: `Elena`, tx: `Fogarolo e Francesco Zambotti nel webinar Erickson però ci lanciano un appello molto lucido: non trasformiamo questi articoli in una scusa per fare GLO lampo di quindici minuti senza leggere i documenti o senza coinvolgere davvero famiglie e docenti curricolari, e non accettiamo l’abbandono delle ASL rispetto al «necessario supporto» delle UVM. Usiamo gli appigli della norma per tenere il PEI un progetto vivo.` },
+  { sp: `Marco`, tx: `Anche nella piattaforma digitale SIDI, come abbiamo visto nel tutorial operativo di Scuola Oltre, dobbiamo scrivere prima di tutto i punti di forza nelle quattro dimensioni, distinguere rigorosamente strategie metodologiche da strumenti concreti e mappare bene barriere fisiche e organizzative e facilitatori nella voce F4, senza dimenticare ausili tecnici e criteri di valutazione.` },
+  { sp: `Elena`, tx: `E in classe, il raccoglitore Erickson «Attività didattiche per un PEI inclusivo alla secondaria di secondo grado» presentato da Salvatore Virdis, Angela Maria Marteddu e Silvia Claudia Profili ci mostra la via maestra: non si manda l’alunno con disabilità a fare un’altra materia! Si parte dallo stesso argomento di classe: la bilancia algebrica, la caccia al tesoro in buste e i modelli cellulari in matematica e scienze; il triedro di cartoncino e il cartello museale in disegno e arte; il caso reale di mercato e la distinzione tra norma giuridica e morale in diritto ed economia, sempre con peer tutoring e scheda di autovalutazione.` },
+  { sp: `Marco`, tx: `Aggiungo due note preziose emerse nel corso: primo, il webinar «Se non fosse dislessia? Il ruolo della visione nelle difficoltà scolastiche» ci ricorda di osservare segnali visivi e posturali — salto di riga, mal di testa, luci sbagliate sui banchi di Moda o Liuteria — lavorando in rete come nel «Cerchio del benessere» prima di attribuire tutto a un DSA. Secondo, i nostri webinar non trattano specificamente la plusdotazione come tema dedicato, quindi per rigore lo dichiariamo, ma l’«ulteriore sviluppo potenziale» previsto in tutte le schede Erickson — escape room, solidi complessi, analisi di casi reali — risponde proprio al bisogno di sfidare gli studenti più rapidi.` },
+  { sp: `Elena`, tx: `Veniamo al sesto modulo: intercultura, disuguaglianze e ambiente. In classi numerose con studenti di recente immigrazione, il progetto REVERSE-ED di Scuola Oltre ci offre azioni educative di successo validate longitudinalmente: Gruppi Interattivi eterogenei guidati da adulti o volontari in cui ci si spiega reciprocamente l’attività, dialogo critico, partecipazione della comunità e Family Education per sostenere anche i genitori con percorsi linguistici e digitali.` },
+  { sp: `Marco`, tx: `E per l’ambiente e la cittadinanza attiva, il DM 33 del 2026 finanzia moduli da trenta o sessanta ore fino a fine ottobre 2027, da intrecciare al PTOF e all’Educazione Civica. Ma Debora Niutta nel webinar dedicato ci mette in guardia sulla gestione: niente impegni di spesa prima della lettera di autorizzazione, controllo immediato di importo, moduli e CUP, coinvolgimento di DSGA, segreteria e ATA, bandi a priorità tra interno, plurima ed esterni, e firme giornaliere su piattaforma fin dal primo giorno.` },
+  { sp: `Elena`, tx: `Chiudiamo il cerchio con il settimo modulo: didattica attiva, gioco e intelligenza artificiale. Sulle metodologie attive — raccordate alle Indicazioni nazionali per i licei e alle Linee guida dei tecnici e professionali — Biancato ci ricorda l’esempio del contratto tra Fedez e Mara Maionchi letto in classe di diritto: nessuna tecnologia costosa, solo microlearning segmentato, retrieval practice, aule tematiche e problemi autentici.` },
+  { sp: `Marco`, tx: `E sul gaming in classe? Francesco Bocci nel webinar «Dal gioco al benessere scolastico» ci propone la quarta via della Videogame Therapy: né divieto né gamification a punti, ma tre tempi — preparazione, immersione, rientro — per leggere il Group Flow di una classe che funziona come un’orchestra.` },
+  { sp: `Elena`, tx: `Dati alla mano dalle ricerche con Marcello Sarini: a Sovere e Siena, venti minuti di gioco condiviso con Sonic Dash e Life is Strange hanno reso gli studenti più rapidi nell’esercizio successivo senza perdere accuratezza — diciassette secondi e mezzo in meno a Siena — mostrando come ogni classe abbia una propria firma metabolica ed emotiva e come il gioco narrativo azzeri persino le gerarchie tra bullo e bullizzato.` },
+  { sp: `Marco`, tx: `E sull’intelligenza artificiale? Qui torniamo alla norma pura del webinar «AI Ready»: GDPR Articolo 28 per responsabilizzare contrattualmente i fornitori, scadenza del 31 dicembre 2026 per la certificazione obbligatoria delle app nella Pubblica Amministrazione, AI Act europeo, Legge 132 del 2025 Articolo 4 che impone informative dettagliate e consenso esplicito dei genitori per i minorenni, e valutazione preventiva dei rischi come richiamano quarantatré volte le Linee guida del MIM.` },
+  { sp: `Elena`, tx: `Insomma, innovazione sì, creatività di bottega, di atelier e di spartito tantissima, ma con la schiena dritta sulle regole e sugli strumenti didattici.` },
+  { sp: `Marco`, tx: `E per non restare soli, il consiglio trasversale che emerge da tutti i relatori è la sinergia di consiglio di classe e di collegio docenti: condividere poche regole chiare d’istituto così gli studenti non si disorientino cambiando ora.` },
+  { sp: `Elena`, tx: `Ora tocca a ciascuno di voi: scegliete una delle quindici schede operative del Modulo 8 calibrate su Moda, Arredo, Artistico, Musicale e Liuteria, mettete alla prova i vostri riflessi sui dieci casi di studio, ripassate con le cinquanta flashcard e completate i quiz prima della decima ora di confronto in istituto.` },
+  { sp: `Marco`, tx: `Buon lavoro nelle classi e nei laboratori dell’IIS Stradivari di Cremona. Alla prossima puntata!` }
+];
+
+const GLOSSARY = [
+  { t: `AI Act (Reg. UE 2024)`, d: `Norma europea sull’intelligenza artificiale che si affianca a GDPR e L. 132/2025 nella valutazione dei rischi scolastici (AI Ready).` },
+  { t: `Amicalità`, d: `Dimensione della personalità legata a cooperazione e relazioni positive tra pari: +1 punto correla con +0,57 nei test standardizzati (Gentile).` },
+  { t: `Art. 28 GDPR`, d: `Norma che obbliga la scuola a responsabilizzare contrattualmente il fornitore di servizi/app IA come Responsabile del trattamento (AI Ready).` },
+  { t: `Ascolto attivo / empatico`, d: `Atteggiamento non giudicante che accoglie punti di vista e bisogni degli studenti prima di proporre regole o soluzioni (Cinel).` },
+  { t: `Assorbimento`, d: `Primo stato di coscienza descritto da Bocci e Sarini nel gaming: l’attenzione converge sull’esperienza mettendo sullo sfondo rumori e orologio.` },
+  { t: `Aule tematiche`, d: `Ambienti disciplinari attrezzati (matematica, diritto, storia, laboratori) che favoriscono l’immersione attiva degli studenti (Biancato).` },
+  { t: `Autoefficacia`, d: `Percezione specifica di quanto lo studente si sente capace di affrontare un determinato compito scolastico (Laimo).` },
+  { t: `Autonomia e Orientamento`, d: `Una delle 4 dimensioni del PEI ICF; prevalente nelle schede di equazioni (Virdis) e proiezioni ortogonali (Marteddu).` },
+  { t: `Autorevolezza empatica`, d: `Equilibrio tra chiara distinzione dei ruoli docente–studente e clima accogliente, distinto dall’autoritarismo punitivo (Cinel, Biancato).` },
+  { t: `Autostima`, d: `Valore globale che la persona attribuisce a sé stessa; si alimenta con sfide significative e raggiungibili, non con facilitazioni vuote (Biancato, Laimo).` },
+  { t: `Autovalutazione metacognitiva`, d: `Riflessione finale guidata in cui lo studente valuta impegno, comprensione e collaborazione per promuovere autodeterminazione (Erickson, Rucci).` },
+  { t: `Barriere e Facilitatori (F4)`, d: `Sezione del PEI digitale SIDI che rileva ostacoli o supporti fisici (scale) e organizzativi (tempi di consegna) nel contesto.` },
+  { t: `Bilancia algebrica`, d: `Modello concreto a due piatti usato da Virdis per visualizzare i due membri dell’equazione e i principi di equivalenza.` },
+  { t: `Body scan`, d: `Pratica di mindfulness che sposta l’attenzione dalle sensazioni del capo ai piedi per sciogliere tensioni fisiche e stress (Monti).` },
+  { t: `Box Breathing (4-4-4-4)`, d: `Tecnica respiratoria guidata (4s inspiro, 4s pausa, 4s espiro, 4s pausa) utile prima di verifiche o prove performative (Prandi).` },
+  { t: `Burnout docente`, d: `Esaurimento fisico ed emotivo prevenibile tramite meta-momento, confini sostenibili e comunità di pratica di dipartimento (Prandi).` },
+  { t: `Bussola degli obiettivi`, d: `Pratica didattica che rende espliciti e comprensibili agli studenti fin dall’inizio i traguardi e i criteri di lavoro (Rucci).` },
+  { t: `Capitale psicologico`, d: `Una delle 4 dimensioni del modello Gentile/Pisanu: comprende speranza, autoefficacia, resilienza e ottimismo.` },
+  { t: `CASEL`, d: `Collaborative for Academic, Social, and Emotional Learning (fondato nel 1994), modello di riferimento globale per le competenze socio-emotive (Prandi).` },
+  { t: `Cerchio del benessere`, d: `Modello interdisciplinare (optometrista visivo, psicologo del digitale, nutrizionista, psicologa familiare) citato nel webinar sulla visione.` },
+  { t: `Competenze non cognitive`, d: `Espressione normativa (L. 22/2025) usata per indicare risorse socio-emotive, motivazionali e autoregolative intrecciate al cognitivo.` },
+  { t: `Compito di realtà`, d: `Prova autentica e collaborativa (es. progettare un oggetto d’aula o analizzare uno shock di mercato) al cuore delle schede inclusive Erickson.` },
+  { t: `Comunicazione Non Violenta`, d: `Approccio comunicativo basato su osservazione senza giudizio, espressione di bisogni e richieste chiare (Cinel).` },
+  { t: `Comunità di pratica`, d: `Gruppo di docenti (es. di dipartimento) che condivide materiali, lezioni e strategie riducendo il carico individuale (Prandi).` },
+  { t: `Concetto di sé scolastico`, d: `Immagine che lo studente costruisce di sé nel contesto scolastico attraverso voti ripetuti, feedback e confronti (Laimo).` },
+  { t: `Coscienziosità`, d: `Tratto di personalità legato a puntualità e accuratezza; educabile tramite routine di correzione tra pari (Rucci).` },
+  { t: `CUP (Codice Unico di Progetto)`, d: `Identificativo obbligatorio di ogni progetto finanziato (es. DM 33/2026) da riportare in tutti gli atti e rendicontazioni (Niutta).` },
+  { t: `D.Lgs. 66/2017 e DI 182/2020`, d: `Normativa cardine sull’inclusione scolastica che istituisce GLO e modello nazionale di PEI su base bio-psico-sociale ICF.` },
+  { t: `Decreto Scuola (in vigore 1° ott.)`, d: `Provvedimento d’urgenza che modifica tempi di approvazione del PEI, attribuisce al PEI la definizione motivata delle ore e consente GLO validi anche senza ASL.` },
+  { t: `Diario della tenacia`, d: `Diario metacognitivo in cui lo studente annota i momenti di difficoltà superati senza mollare (Prandi).` },
+  { t: `DM 33/2026`, d: `Decreto che finanzia progetti di Cittadinanza Ambientale (moduli da 30 o 60 ore fino a fine ottobre 2027) integrati nel PTOF (Niutta).` },
+  { t: `DM 620/2026`, d: `Decreto attuativo collegato alla Legge 22/2025 per la sperimentazione nazionale sulle competenze socio-emotive nelle scuole (Prandi).` },
+  { t: `Effetto fionda`, d: `Metafora di Gentile e Pisanu: agire su una delle quattro dimensioni socio-emotive genera slancio e crescita anche sulle altre.` },
+  { t: `Exit ticket`, d: `Breve scheda di uscita a fine lezione (cosa ho imparato, dubbi, cosa migliorare) per attivare metacognizione e feedback (Rucci).` },
+  { t: `Family Education`, d: `Azione REVERSE-ED in cui la scuola offre percorsi linguistici, digitali e di base alle famiglie per sostenere gli studenti.` },
+  { t: `Feedback formativo`, d: `Restituzione tempestiva che trasforma l’errore in informazione utile per migliorare il processo, non in punizione (Biancato, Rucci, Laimo).` },
+  { t: `Garbo`, d: `Qualità relazionale del docente fatta di accoglienza, postura aperta, sorriso e attenzione a ogni studente della classe (Biancato).` },
+  { t: `GLO (Gruppo di Lavoro Operativo)`, d: `Organismo collegiale (docenti, genitori, ASL, studenti alle superiori) che elabora e approva il PEI; il GLO intermedio resta attivo.` },
+  { t: `Group Flow`, d: `Stato di sincronia e funzionamento ottimale collettivo in cui la classe opera come un’orchestra (Sawyer, Walker, Bocci).` },
+  { t: `Gruppi Interattivi`, d: `Pratica validata da REVERSE-ED con piccoli gruppi eterogenei guidati da adulti/volontari basati sulla spiegazione reciproca.` },
+  { t: `ICF (Classificazione)`, d: `Modello bio-psico-sociale OMS alla base del PEI italiano: considera persona, punti di forza, barriere e facilitatori ambientali.` },
+  { t: `Legge 22/2025`, d: `Norma nazionale che introduce la sperimentazione sulle competenze non cognitive/socio-emotive nel sistema scolastico.` },
+  { t: `Legge 132/2025 (Art. 4)`, d: `Norma italiana sull’IA che richiede informative puntuali e consenso dei genitori per l’uso con studenti minorenni (AI Ready).` },
+  { t: `Meta-momento`, d: `Micro-pausa respiratoria intenzionale che separa l’evento stressante in aula dalla scelta professionale del docente (Prandi).` },
+  { t: `Microlearning (lezione segmentata)`, d: `Articolazione dell’ora di lezione in brevi segmenti dedicati ad attivazione, input breve, esercizio e riflessione finale (Biancato).` },
+  { t: `Mindfulness`, d: `Attenzione intenzionale al momento presente senza giudizio; collega mente, corpo ed emozioni (Kabat-Zinn, Monti).` },
+  { t: `Obiettivi personalizzati equipollenti`, d: `Traguardi essenzializzati ma riconducibili al percorso della classe per consentire il conseguimento del titolo di studio legale (Marteddu, Virdis).` },
+  { t: `Peer tutoring / Peer review`, d: `Affiancamento e revisione tra compagni che parla la lingua dei pari e rafforza comprensione e coscienziosità (Profili, Rucci).` },
+  { t: `PEI digitale (SIDI)`, d: `Piattaforma ministeriale per redazione, condivisione, approvazione e firma digitale del PEI con campi strutturati per punti di forza e F4.` },
+  { t: `Retrieval Practice`, d: `Strategia di recupero attivo delle conoscenze pregresse a inizio lezione per consolidare la memoria a lungo termine (Biancato).` },
+  { t: `SMART (Obiettivi)`, d: `Criteri di progettazione didattica: Specific, Measurable, Achievable, Relevant, Time-bound (Biancato).` },
+  { t: `Thinking Routines`, d: `Protocolli cognitivi di Project Zero (Harvard) per sviluppare pensiero riflessivo, empatia e mappatura dei punti di forza (Prandi).` }
+];
+
+const SOURCES_DATA = [
+  { n: 1, title: `Attività didattiche per un PEI inclusivo alla secondaria di secondo grado (Edizioni Centro Studi Erickson)`, speakers: `Salvatore Virdis, Angela Maria Marteddu, Silvia Claudia Profili`, dist: `NORMA: D.Lgs. 66/17, DI 182/20, Indicazioni nazionali/Linee guida. PROPOSTA: schede su stesso tema della classe, bilancia algebrica, triedro, caso mercato, autovalutazione.` },
+  { n: 2, title: `Gestire la classe oggi (scuola superiore) (laZ Formazione - Zanichelli / Erickson)`, speakers: `Laura Biancato, Mara Cinel, Valentina Gabusi`, dist: `NORMA: autonomia didattica di istituto (esperienza Einaudi su media registro). PROPOSTA: garbo, CNV, SMART, microlearning, SEL, separazione voto/persona.` },
+  { n: 3, title: `Le competenze socio emotive nel quadro della sperimentazione nazionale (Deascuola)`, speakers: `Damiano Previtali, Maurizio Gentile, Alessandra Rucci`, dist: `NORMA: L. 22/2025, sperimentazione nazionale. PROPOSTA: modello «Insegnare educando» (4 dimensioni, effetto fionda), dati su amicalità (+0,57) e clima scuola.` },
+  { n: 4, title: `PEI e Decreto Scuola: cosa fare e cosa cambia per l’inclusione (Edizioni Centro Studi Erickson)`, speakers: `Flavio Fogarolo, Francesco Zambotti`, dist: `NORMA: Decreto Scuola (1° ott.), L. 104/92, D.Lgs. 66/17, D.Lgs. 62/24. OPINIONE CRITICA: rischi di burocratizzazione, assenza ASL, GLO lampo e contenziosi.` },
+  { n: 5, title: `Prima il docente: competenze per educare (Rizzoli Education)`, speakers: `Cristina Prandi`, dist: `NORMA: DM 620/2026 (sperimentazione socio-emotive). PROPOSTA: modello CASEL per il docente, meta-momento, Box Breathing, Diario della tenacia, Thinking Routines.` },
+  { n: 6, title: `Valutare le competenze socio emotive e le ricadute nella scuola (Deascuola)`, speakers: `Barbara Laimo, Alessandra Rucci, Ilaria Stragapede`, dist: `NORMA: quadro sperimentazione nazionale. PROPOSTA: valutazione formativa (non voti alle emozioni), peer review, exit ticket, roadmap in 4 verbi.` },
+  { n: 7, title: `WEBINAR: AI Ready: per un uso etico e consapevole dell’intelligenza artificiale a scuola (Scuola Oltre)`, speakers: `Francesco Lavarca et al.`, dist: `NORMA: GDPR Art. 28, AI Act 2024, L. 132/2025 Art. 4, Linee guida MIM, scadenza 31/12/2026. PROPOSTA: governance d’istituto e valutazione d’impatto.` },
+  { n: 8, title: `WEBINAR: Calmare la mente, gestire le emozioni con la mindfulness (Scuola Oltre)`, speakers: `Monia Monti, Francesca`, dist: `PROPOSTA: protocollo MBSR (Kabat-Zinn 1979), attenzione intenzionale non giudicante, triade mente–corpo–emozioni, respiro nasale e addominale.` },
+  { n: 9, title: `WEBINAR: DM 33/2026 – Dopo la candidatura: gestione del progetto Cittadinanza Ambientale (Scuola Oltre)`, speakers: `Debora Carmella Niutta`, dist: `NORMA: DM 33/2026, CUP, Albo online, tracciabilità fino a ott. 2027. PROPOSTA: cronoprogramma, bandi a priorità, archivio unico, coinvolgimento DSGA/ATA.` },
+  { n: 10, title: `WEBINAR: Dal gioco al benessere scolastico: cosa dice la ricerca sul gaming in classe (Scuola Oltre)`, speakers: `Francesco Bocci (con dati di Marcello Sarini)`, dist: `PROPOSTA/RICERCA: Videogame Therapy in 3 tempi (Preparazione–Immersione–Rientro), Group Flow, studi esplorativi a Sovere e Siena (−17,5 s).` },
+  { n: 11, title: `WEBINAR: Diseguaglianze educative e buone pratiche per contrastarle: il progetto REVERSE-ED (Scuola Oltre)`, speakers: `Équipe di ricerca REVERSE-ED`, dist: `PROPOSTA/RICERCA: studio longitudinale avviato a giugno 2024; Gruppi Interattivi eterogenei, dialogo critico, partecipazione educativa della comunità, Family Education e formazione dialogica docenti.` },
+  { n: 12, title: `WEBINAR: Il PEI digitale: una guida operativa alla compilazione sulla piattaforma SIDI (Scuola Oltre)`, speakers: `Formatore operativo su piattaforma SIDI`, dist: `NORMA: D.Lgs. 62/2024 (Profilo di Funzionamento), campi ufficiali SIDI, approvazione DS e firma digitale. PROPOSTA OPERATIVA: inserire punti di forza, distinguere strategie da strumenti, compilare F4 (barriere/facilitatori).` },
+  { n: 13, title: `WEBINAR: Oltre il benessere - La cura di chi cura (Scuola Oltre)`, speakers: `Monia Monti, Luca`, dist: `PROPOSTA: mindfulness per la prevenzione dello stress docente; termometro fisico-emotivo, attenzione ai punti di appoggio e al respiro, pratica guidata di body scan breve.` },
+  { n: 14, title: `WEBINAR: Se non fosse dislessia? Il ruolo della visione nelle difficoltà scolastiche (Scuola Oltre)`, speakers: `Specialista della visione e moderazione Scuola Oltre`, dist: `PROPOSTA: distinguere difficoltà di funzionalità visiva da DSA; modello interdisciplinare «Cerchio del benessere» (visione, psicologia digitale e familiare, nutrizione) e protocolli posturali/vocali per docenti.` }
+];
+
+let appState = {
+  completedModules: [],
+  quizAnswers: {}
+};
+
+let filteredCards = FLASHCARDS.slice();
+let fcIndex = 0;
+let fcFlipped = false;
+let podSpeaking = false;
+let podPaused = false;
+let podIndex = 0;
+let podRate = 1;
+
+function renderActivities() {
+  const container = document.getElementById(`activities-container`);
+  const indEl = document.getElementById(`act-filter-indirizzo`);
+  const qEl = document.getElementById(`act-search`);
+  if (!container || !indEl || !qEl) return;
+
+  const ind = indEl.value;
+  const q = qEl.value.trim().toLowerCase();
+  const list = ACTIVITIES.filter(function(a) {
+    const matchInd = ind === `all` || a.indirizzo === ind || a.adaptation.toLowerCase().indexOf(ind.toLowerCase()) !== -1;
+    const blob = (a.title + ` ` + a.objective + ` ` + a.adaptation + ` ` + a.source + ` ` + a.materials).toLowerCase();
+    const matchQ = !q || blob.indexOf(q) !== -1;
+    return matchInd && matchQ;
+  });
+
+  if (list.length === 0) {
+    container.innerHTML = `<div class="callout"><p>Nessuna scheda trovata con i filtri selezionati. Azzera la ricerca per vedere tutte le 15 attività.</p></div>`;
+    return;
+  }
+
+  container.innerHTML = list.map(function(a) {
+    const stepsHtml = a.steps.map(function(s) { return `<li>` + s + `</li>`; }).join(``);
+    return `<article class="activity-card">
+      <div class="activity-header">
+        <div>
+          <h3 style="margin:0;color:var(--primary);">` + a.title + `</h3>
+          <div class="pill-row">
+            <span class="pill">` + a.indirizzo + `</span>
+            <span class="pill">Durata: ` + a.duration + `</span>
+            <span class="pill">Fonte: ` + a.source + `</span>
+          </div>
+        </div>
+      </div>
+      <p><strong>Obiettivo:</strong> ` + a.objective + `</p>
+      <p><strong>Materiali:</strong> ` + a.materials + `</p>
+      <p><strong>Fasi numerate:</strong></p>
+      <ol style="margin-top:0;">` + stepsHtml + `</ol>
+      <details class="sub-panel">
+        <summary>Adattamenti Stradivari, varianti inclusive, evidenze, rubrica a 4 livelli ed errori da evitare</summary>
+        <p><strong>Adattamento indirizzi artistici/musicali/artigianali:</strong> ` + a.adaptation + `</p>
+        <p><strong>Varianti inclusive:</strong> ` + a.inclusive + `</p>
+        <p><strong>Evidenze da raccogliere:</strong> ` + a.evidence + `</p>
+        <p><strong>Rubrica a 4 livelli:</strong> ` + a.rubric + `</p>
+        <p><strong>Errori da evitare:</strong> ` + a.errors + `</p>
+      </details>
+    </article>`;
+  }).join(``);
+}
+
+function filterActivities() {
+  renderActivities();
+}
+
+function renderCases() {
+  const container = document.getElementById(`cases-container`);
+  if (!container) return;
+  container.innerHTML = CASES.map(function(c) {
+    return `<article class="case-card">
+      <h3 style="margin-top:0;color:var(--primary);">` + c.title + `</h3>
+      <p><strong>Scenario d’aula:</strong> ` + c.scenario + `</p>
+      <p><strong>Domande guida:</strong> ` + c.questions + `</p>
+      <details class="sub-panel">
+        <summary>Mostra possibile risposta commentata (secondo i webinar)</summary>
+        <p style="margin-bottom:0;">` + c.comment + `</p>
+      </details>
+    </article>`;
+  }).join(``);
+}
+
+function renderFlashcard() {
+  const badge = document.getElementById(`fc-badge`);
+  const counter = document.getElementById(`fc-counter`);
+  const front = document.getElementById(`fc-front`);
+  const back = document.getElementById(`fc-back`);
+  const ans = document.getElementById(`fc-answer`);
+  const src = document.getElementById(`fc-source`);
+  if (!badge || !counter || !front || !back || !ans || !src) return;
+
+  if (filteredCards.length === 0) {
+    front.textContent = `Nessuna flashcard disponibile per questo filtro.`;
+    back.hidden = true;
+    return;
+  }
+  if (fcIndex >= filteredCards.length) fcIndex = 0;
+  if (fcIndex < 0) fcIndex = filteredCards.length - 1;
+  const card = filteredCards[fcIndex];
+  badge.textContent = card.m;
+  counter.textContent = `Carta ` + (fcIndex + 1) + ` di ` + filteredCards.length;
+  front.textContent = card.q;
+  ans.textContent = card.a;
+  src.textContent = `Fonte: ` + card.s;
+  back.hidden = !fcFlipped;
+}
+
+function filterFlashcards() {
+  const sel = document.getElementById(`fc-module-select`);
+  if (!sel) return;
+  const val = sel.value;
+  filteredCards = val === `all` ? FLASHCARDS.slice() : FLASHCARDS.filter(function(c) { return c.m === val; });
+  fcIndex = 0;
+  fcFlipped = false;
+  renderFlashcard();
+}
+
+function flipFlashcard() {
+  fcFlipped = !fcFlipped;
+  renderFlashcard();
+}
+
+function nextFlashcard() {
+  if (filteredCards.length === 0) return;
+  fcIndex = (fcIndex + 1) % filteredCards.length;
+  fcFlipped = false;
+  renderFlashcard();
+}
+
+function prevFlashcard() {
+  if (filteredCards.length === 0) return;
+  fcIndex = (fcIndex - 1 + filteredCards.length) % filteredCards.length;
+  fcFlipped = false;
+  renderFlashcard();
+}
+
+function getTotalQuizScore() {
+  let score = 0;
+  let total = 0;
+  Object.keys(QUIZZES).forEach(function(modKey) {
+    QUIZZES[modKey].forEach(function(item, idx) {
+      total += 1;
+      const key = modKey + `_` + idx;
+      if (appState.quizAnswers[key] === item.ans) score += 1;
+    });
+  });
+  return { score: score, total: total };
+}
+
+function renderQuiz() {
+  const sel = document.getElementById(`quiz-module-select`);
+  const container = document.getElementById(`quiz-container`);
+  const pill = document.getElementById(`quiz-score-pill`);
+  if (!sel || !container || !pill) return;
+
+  const modKey = sel.value;
+  const items = QUIZZES[modKey] || [];
+  const totals = getTotalQuizScore();
+  pill.textContent = `Punteggio salvato: ` + totals.score + ` / ` + totals.total;
+
+  container.innerHTML = items.map(function(item, idx) {
+    const key = modKey + `_` + idx;
+    const chosen = appState.quizAnswers[key];
+    const hasChosen = typeof chosen === `number`;
+
+    const optsHtml = item.opts.map(function(opt, oIdx) {
+      let cls = `btn quiz-opt-btn`;
+      if (hasChosen) {
+        if (oIdx === item.ans) cls += ` is-correct`;
+        else if (oIdx === chosen) cls += ` is-wrong`;
+      }
+      return `<button type="button" class="` + cls + `" onclick="answerQuiz('` + modKey + `', ` + idx + `, ` + oIdx + `)">` + String.fromCharCode(65 + oIdx) + `) ` + opt + `</button>`;
+    }).join(``);
+
+    const fbHtml = hasChosen
+      ? `<div class="quiz-feedback"><strong>` + (chosen === item.ans ? `Risposta esatta.` : `Risposta da rivedere.`) + `</strong> ` + item.exp + `</div>`
+      : ``;
+
+    return `<div class="quiz-box">
+      <p style="margin-top:0;"><strong>Domanda ` + (idx + 1) + `:</strong> ` + item.q + `</p>
+      <div class="quiz-opts">` + optsHtml + `</div>
+      ` + fbHtml + `
+    </div>`;
+  }).join(``);
+}
+
+async function answerQuiz(modKey, qIdx, optIdx) {
+  appState.quizAnswers[modKey + `_` + qIdx] = optIdx;
+  renderQuiz();
+  await saveAppStateSafe();
+}
+
+function renderPodcastScript() {
+  const container = document.getElementById(`podcast-script`);
+  if (!container) return;
+  container.innerHTML = PODCAST_LINES.map(function(line, i) {
+    return `<div class="podcast-line" id="pod-line-` + i + `">
+      <div class="speaker-tag">` + line.sp + `</div>
+      <div>` + line.tx + `</div>
+    </div>`;
+  }).join(``);
+}
+
+function highlightPodcastLine(idx) {
+  PODCAST_LINES.forEach(function(_, i) {
+    const el = document.getElementById(`pod-line-` + i);
+    if (el) {
+      if (i === idx) el.classList.add(`is-speaking`);
+      else el.classList.remove(`is-speaking`);
+    }
+  });
+}
+
+function speakNextLine() {
+  if (!podSpeaking || podPaused) return;
+  if (!window.speechSynthesis) {
+    const st = document.getElementById(`pod-status`);
+    if (st) st.textContent = `Sintesi vocale non supportata da questo browser: leggi il copione integrale qui sotto.`;
+    return;
+  }
+  if (podIndex >= PODCAST_LINES.length) {
+    stopPodcast();
+    return;
+  }
+  highlightPodcastLine(podIndex);
+  const st = document.getElementById(`pod-status`);
+  if (st) st.textContent = `In riproduzione: battuta ` + (podIndex + 1) + ` di ` + PODCAST_LINES.length;
+
+  const line = PODCAST_LINES[podIndex];
+  const utt = new SpeechSynthesisUtterance(line.tx);
+  utt.lang = `it-IT`;
+  utt.rate = podRate;
+  utt.pitch = line.sp.indexOf(`Marco`) !== -1 ? 0.92 : 1.06;
+  utt.onend = function() {
+    if (podSpeaking && !podPaused) {
+      podIndex += 1;
+      speakNextLine();
+    }
+  };
+  window.speechSynthesis.speak(utt);
+}
+
+function playPodcast() {
+  if (!window.speechSynthesis) {
+    const st = document.getElementById(`pod-status`);
+    if (st) st.textContent = `Sintesi vocale non disponibile: puoi leggere il copione completo qui sotto.`;
+    return;
+  }
+  window.speechSynthesis.cancel();
+  podSpeaking = true;
+  podPaused = false;
+  podIndex = 0;
+  speakNextLine();
+}
+
+function pauseResumePodcast() {
+  if (!window.speechSynthesis || !podSpeaking) return;
+  const btn = document.getElementById(`pod-pause-btn`);
+  if (!podPaused) {
+    window.speechSynthesis.pause();
+    podPaused = true;
+    if (btn) btn.textContent = `Riprendi`;
+  } else {
+    window.speechSynthesis.resume();
+    podPaused = false;
+    if (btn) btn.textContent = `Pausa / Riprendi`;
+  }
+}
+
+function stopPodcast() {
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  podSpeaking = false;
+  podPaused = false;
+  podIndex = 0;
+  highlightPodcastLine(-1);
+  const st = document.getElementById(`pod-status`);
+  if (st) st.textContent = `Riproduzione fermata (30 battute · ~15 min)`;
+}
+
+function updatePodcastRate(val) {
+  podRate = parseFloat(val) || 1;
+}
+
+function renderGlossary() {
+  const grid = document.getElementById(`glossary-grid`);
+  const inp = document.getElementById(`glossary-search`);
+  const count = document.getElementById(`glossary-count`);
+  if (!grid || !inp || !count) return;
+
+  const q = inp.value.trim().toLowerCase();
+  const list = GLOSSARY.filter(function(g) {
+    return !q || g.t.toLowerCase().indexOf(q) !== -1 || g.d.toLowerCase().indexOf(q) !== -1;
+  });
+  count.textContent = list.length + ` termini visualizzati`;
+  grid.innerHTML = list.map(function(g) {
+    return `<div class="glossary-item">
+      <div class="glossary-term">` + g.t + `</div>
+      <div style="font-size:0.93rem;">` + g.d + `</div>
+    </div>`;
+  }).join(``);
+}
+
+function filterGlossary() {
+  renderGlossary();
+}
+
+function renderSources() {
+  const tbody = document.getElementById(`sources-tbody`);
+  if (!tbody) return;
+  tbody.innerHTML = SOURCES_DATA.map(function(s) {
+    return `<tr>
+      <td>` + s.n + `</td>
+      <td><strong>` + s.title + `</strong></td>
+      <td>` + s.speakers + `</td>
+      <td>` + s.dist + `</td>
+    </tr>`;
+  }).join(``);
+}
+
+function updateProgressUI() {
+  const doneSet = new Set(appState.completedModules || []);
+  let doneCount = 0;
+  let doneMinutes = 0;
+
+  MODULES.forEach(function(id) {
+    const isDone = doneSet.has(id);
+    if (isDone) {
+      doneCount += 1;
+      doneMinutes += MODULE_MINUTES[id] || 0;
+    }
+    const btn = document.querySelector(`[data-complete-btn="` + id + `"]`);
+    if (btn) {
+      if (isDone) {
+        btn.classList.remove(`btn-primary`);
+        btn.classList.add(`btn-done`);
+        btn.textContent = `Completato (clicca per annullare)`;
+        btn.setAttribute(`aria-pressed`, `true`);
+      } else {
+        btn.classList.remove(`btn-done`);
+        btn.classList.add(`btn-primary`);
+        btn.textContent = `Segna come completato`;
+        btn.setAttribute(`aria-pressed`, `false`);
+      }
+    }
+    const toc = document.querySelector(`[data-toc="` + id + `"]`);
+    if (toc) {
+      if (isDone) toc.classList.add(`is-done`);
+      else toc.classList.remove(`is-done`);
+    }
+  });
+
+  const hrs = Math.floor(doneMinutes / 60);
+  const mins = doneMinutes % 60;
+  const lbl = document.getElementById(`progress-label`);
+  const bar = document.getElementById(`progress-bar`);
+  if (lbl) lbl.textContent = doneCount + ` / ` + MODULES.length + ` moduli (` + hrs + `h ` + (mins < 10 ? `0` + mins : mins) + `m / 9h)`;
+  if (bar) bar.style.width = Math.round((doneCount / MODULES.length) * 100) + `%`;
+}
+
+async function saveAppStateSafe() {
+  if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+    try {
+      await window.notebookAppApi.setAppState(appState);
+    } catch (e) {
+      /* ignore transient shim error */
+    }
+  }
+}
+
+async function toggleModuleComplete(id) {
+  const idx = appState.completedModules.indexOf(id);
+  if (idx === -1) appState.completedModules.push(id);
+  else appState.completedModules.splice(idx, 1);
+  updateProgressUI();
+  await saveAppStateSafe();
+}
+
+async function resetCourseProgress(btn) {
+  if (!btn) return;
+  if (btn.dataset.armed !== `true`) {
+    btn.dataset.armed = `true`;
+    btn.textContent = `Conferma azzeramento`;
+    return;
+  }
+  btn.dataset.armed = `false`;
+  btn.textContent = `Azzera progressi`;
+  appState = { completedModules: [], quizAnswers: {} };
+  updateProgressUI();
+  renderQuiz();
+  await saveAppStateSafe();
+}
+
+async function initApp() {
+  renderActivities();
+  renderCases();
+  renderFlashcard();
+  renderQuiz();
+  renderPodcastScript();
+  renderGlossary();
+  renderSources();
+
+  if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+    try {
+      const saved = await window.notebookAppApi.getAppState();
+      if (saved && typeof saved === `object`) {
+        appState.completedModules = Array.isArray(saved.completedModules) ? saved.completedModules : [];
+        appState.quizAnswers = saved.quizAnswers && typeof saved.quizAnswers === `object` ? saved.quizAnswers : {};
+      }
+    } catch (e) {
+      /* fallback to fresh state */
+    }
+  }
+
+  updateProgressUI();
+  renderQuiz();
+
+  if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+    window.notebookAppApi.notifyAppReady();
+  }
+}
+
+document.addEventListener(`DOMContentLoaded`, initApp);
+</script>
+</body>
+</html>

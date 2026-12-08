@@ -23,7 +23,7 @@ const types = {'.js':'text/javascript','.css':'text/css','.html':'text/html','.j
   const origin = 'http://127.0.0.1:' + server.address().port;
   const browser = await launchBrowser();
   try {
-    for (const slug of ['digcomp', 'ia-scuola']) {
+    for (const slug of ['digcomp', 'ia-scuola', 'pratiche']) {
       const page = await browser.newPage({viewport: {width: 1280, height: 900}, acceptDownloads: true});
       const errors = [];
       page.on('pageerror', error => errors.push(error.message));
@@ -39,7 +39,7 @@ const types = {'.js':'text/javascript','.css':'text/css','.html':'text/html','.j
       }
       assert.equal(await page.locator('#moduleList button.done').count(), count);
       // Verifica: risposte corrette lette dal file della prova.
-      const test = JSON.parse(fs.readFileSync(path.join(root, 'corsi', slug === 'digcomp' ? 'digcomp-3-0-verifica.json' : 'ia-scuola-verifica.json'), 'utf8'));
+      const test = JSON.parse(fs.readFileSync(path.join(root, 'corsi', ({digcomp:'digcomp-3-0-verifica.json','ia-scuola':'ia-scuola-verifica.json',pratiche:'pratiche-didattiche-verifica.json'})[slug]), 'utf8'));
       assert.equal(test.length, 30);
       await page.locator('[data-view="verifica"]').click();
       await page.waitForSelector('.test-item');

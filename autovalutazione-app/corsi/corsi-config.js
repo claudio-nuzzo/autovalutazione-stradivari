@@ -25,7 +25,6 @@
       },
       {
         slug: 'pratiche',
-        ready: false,
         title: 'Pratiche didattiche alle superiori',
         subtitle: 'Gestione della classe, inclusione, competenze socio-emotive',
         content: 'corsi/pratiche-didattiche.html',
