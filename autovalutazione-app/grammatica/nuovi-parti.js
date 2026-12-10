@@ -14,7 +14,7 @@ const rows = [
 ['Pronomi',2,'In «Ho visto Sara e le ho parlato», «le» significa…','a Sara',['Sara come oggetto diretto','di Sara'],'Parlare a qualcuno richiede qui un complemento di termine.'],
 ['Pronomi',2,'In «I ragazzi che suonano sono pronti», «che» è…','pronome relativo e soggetto di suonano',['congiunzione causale','pronome interrogativo'],'Che riprende i ragazzi e svolge funzione di soggetto nella relativa.'],
 ['Pronomi',3,'In «Il materiale che uso è riciclato», «che» svolge la funzione di…','complemento oggetto di uso',['soggetto di uso','complemento di termine'],'Il soggetto di uso è sottinteso: io uso il materiale.'],
-['Pronomi',2,'Quale frase contiene un pronome indefinito?','Qualcuno ha aperto la porta.',['Qualche allievo apre la porta.','La porta è aperta.'],'Qualcuno indica una persona senza nominarla e sostituisce un nome.'],
+['Pronomi',2,'Quale frase contiene un pronome indefinito?','Qualcuno ha aperto la porta.',['Qualche allievo apre la porta.','La porta è aperta.'],'Qualcuno indica una persona senza precisare chi sia e non accompagna un nome.'],
 ['Pronomi',3,'In «A Sara consegnerò i disegni», quale pronome atono può sostituire «a Sara»?','le consegnerò i disegni',['la consegnerò i disegni','ne consegnerò i disegni'],'Le significa a lei e indica la destinataria della consegna.'],
 ['Pronomi',2,'Quale frase usa «ci» per indicare un luogo?','Ci andremo domani.',['Ci hanno salutato.','Ci siamo incontrati.'],'Nel contesto di un luogo già menzionato, ci significa lì; nelle altre frasi indica persone.'],
 ['Avverbi',1,'In «Lina lavora attentamente», quale parola modifica il verbo?','attentamente',['Lina','lavora'],'Attentamente precisa il modo in cui Lina lavora.'],

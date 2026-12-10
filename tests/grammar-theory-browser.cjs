@@ -253,6 +253,13 @@ async function main() {
       const topic = choices[index], lesson = lessonFor(topic);
       await openTheory(topic);
       assert.equal(await page.locator('.theory-anchor .example-sentence').innerText(), lesson.anchor.sentence);
+      if (topic === 'parole|Pronomi') {
+        const sentence=page.locator('.theory-anchor .example-sentence');
+        assert.deepEqual(await sentence.locator('strong').allTextContents(), ['La']);
+        assert.equal(await sentence.evaluate(node=>getComputedStyle(node).fontWeight), '400');
+        assert.equal(await sentence.locator('strong').evaluate(node=>getComputedStyle(node).fontWeight), '700');
+        assert.match(lesson.sections[0].text, /si chiama referente/);
+      }
       assert.equal(await page.locator('.theory-memory').innerText(), lesson.anchor.memory);
       assert.equal(await page.locator('.theory-infographic').count(), 1);
       assert.equal(await page.locator('.theory-infographic ol > li').count(), lesson.diagram.steps.length);

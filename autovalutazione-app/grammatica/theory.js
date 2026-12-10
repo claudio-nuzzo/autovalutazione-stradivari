@@ -103,7 +103,15 @@
   for (const settings of $('#home').querySelectorAll('.settings')) if (!settings.querySelector('label')) settings.remove();
 
   function example(item, className = '') {
-    return '<div class="theory-example ' + className + '"><p class="example-sentence">' + esc(item.sentence) + '</p><p>' + esc(item.explanation) + '</p></div>';
+    const sentence=String(item.sentence ?? '');
+    let rendered='', end=0;
+    for (const mark of item.highlights || []) {
+      if (!Number.isInteger(mark.start) || mark.start<end || typeof mark.text!=='string' || !mark.text || sentence.slice(mark.start,mark.start+mark.text.length)!==mark.text) return '<div class="theory-example ' + className + '"><p class="example-sentence">' + esc(sentence) + '</p><p>' + esc(item.explanation) + '</p></div>';
+      rendered+=esc(sentence.slice(end,mark.start))+'<strong>'+esc(mark.text)+'</strong>';
+      end=mark.start+mark.text.length;
+    }
+    rendered+=esc(sentence.slice(end));
+    return '<div class="theory-example ' + className + '"><p class="example-sentence">' + rendered + '</p><p>' + esc(item.explanation) + '</p></div>';
   }
   function diagram(lesson) {
     return '<figure class="theory-infographic" aria-label="Infografica: ' + esc(lesson.topic) + '"><figcaption>' + esc(lesson.diagram.title) + '</figcaption><ol>' + lesson.diagram.steps.map(step => '<li><strong>' + esc(step.label) + '</strong><p>' + esc(step.detail) + '</p></li>').join('') + '</ol></figure>';

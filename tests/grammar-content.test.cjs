@@ -6,6 +6,16 @@ test('balanced choice positions preserve correct answers and accept valid verb v
 
 test('reasoned responses remain guided and outside automatic scoring',()=>{const item=c.window.ATELIER_CONTENT.exercises.find(x=>x.id==='parole-banca-28');assert.equal(item.kind,'open');assert.match(item.prompt,/B\. Un arco/);assert.equal(item.originalOptions[1],item.solution);assert.equal(c.window.ATELIER_ENGINE.grade(item,'Un arco, perché il nome è maschile.').status,'guided')});
 
+test('pronoun examples highlight the intended words within their sentences',()=>{
+ const lessons=JSON.parse(fs.readFileSync(path.join(base,'theory-parole.json'),'utf8'));
+ const lesson=lessons.find(x=>x.topic==='Pronomi');
+ const examples=[lesson.anchor,lesson.simplified.example,lesson.pei.example,...Object.values(lesson.levels).map(x=>x.example),...Object.values(lesson.trackExamples),...lesson.sections.flatMap(x=>x.examples)];
+ for(const ex of examples){
+  assert.ok(ex.highlights?.length,ex.sentence);let end=0;
+  for(const mark of ex.highlights){assert.ok(mark.start>=end,ex.sentence);assert.equal(ex.sentence.slice(mark.start,mark.start+mark.text.length),mark.text,ex.sentence);end=mark.start+mark.text.length}
+ }
+});
+
 test('optional final period does not invalidate a grammatical identification',()=>{
  const grade=c.window.ATELIER_ENGINE.grade;
  assert.equal(grade({kind:'exact',topicGroup:'Oggetto',answers:['la collega']},'la collega.').status,'correct');
@@ -33,7 +43,7 @@ test('all 82 theory topics are complete and generated data matches editorial sou
  assert.deepEqual(sources.map(x=>x.area+'|'+x.topic).sort(),expected);
  const prose=sentence=>assert.ok(typeof sentence==='string'&&sentence.trim().length>0);
  for(const lesson of sources){
-  for(const p of Object.values(lesson.anchor))prose(p);
+  for(const key of ['sentence','explanation','memory'])prose(lesson.anchor[key]);
   assert.ok(lesson.sections.length>=4,lesson.topic);assert.ok(lesson.sections.every(s=>s.title&&s.text));
   assert.ok(lesson.sections.flatMap(s=>s.examples||[]).length>=5,lesson.topic+' explained examples');
   assert.ok(lesson.diagram.steps.length>=3);assert.ok(lesson.review.length>=3);assert.ok(lesson.pitfalls.length>=2);assert.ok(lesson.recap.length>=4);

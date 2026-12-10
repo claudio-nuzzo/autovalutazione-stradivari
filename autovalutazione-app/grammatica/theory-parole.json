@@ -658,90 +658,184 @@
   {
     "topic": "Pronomi",
     "area": "parole",
-    "lead": "Il pronome permette di richiamare persone, cose o idee senza ripetere sempre un nome.",
+    "lead": "Il pronome indica una persona, un animale, una cosa o un’idea. Spesso riprende una parola già usata e aiuta a evitare ripetizioni.",
     "objectives": [
-      "Trovare il referente",
-      "Riconoscere la funzione",
-      "Collegare le proposizioni"
+      "Capire a chi o a che cosa si riferisce un pronome",
+      "Distinguere pronomi e aggettivi",
+      "Riconoscere i principali tipi di pronome"
     ],
     "sections": [
       {
-        "title": "Sostituire e richiamare",
-        "text": "Il pronome può sostituire un nome già espresso oppure indicare direttamente i partecipanti alla comunicazione. In Sara arriva: lei porta il progetto, lei riprende Sara; io e tu identificano chi parla e chi ascolta senza un nome precedente. Per capire un testo occorre trovare il referente, cioè la persona o cosa richiamata. Un pronome ambiguo può creare confusione se due nomi sono ugualmente possibili. Molte forme possono essere anche aggettivi: questo quaderno, scelgo questo. La presenza del nome e il ruolo svolto nella frase aiutano a distinguerle.",
+        "title": "Che cosa fa un pronome",
+        "text": "Un pronome può riprendere una persona, un animale, una cosa o un’idea di cui si parla. In «Marta prepara la giacca. La prova», la riprende la giacca: così non dobbiamo ripetere il nome. La persona o la cosa a cui il pronome si riferisce si chiama referente. Non sempre il referente è nominato prima: io indica chi parla e tu chi ascolta. Alcune parole cambiano funzione: in «questo cartamodello» questo accompagna il nome ed è un aggettivo; in «scelgo questo» sta al suo posto ed è un pronome.",
         "examples": [
           {
-            "sentence": "Sara presenta il progetto. Lei è pronta.",
-            "explanation": "Lei riprende Sara ed è soggetto."
+            "sentence": "Marta prepara la giacca. La prova.",
+            "explanation": "La riprende la giacca: la giacca è il referente del pronome.",
+            "highlights": [
+              {
+                "start": 25,
+                "text": "La"
+              }
+            ]
           },
           {
-            "sentence": "Questo disegno è mio; prendo quello.",
-            "explanation": "Quello sostituisce disegno ed è pronome dimostrativo."
+            "sentence": "Questo cartamodello è pronto; scelgo quello.",
+            "explanation": "Questo accompagna il nome cartamodello; quello lo sostituisce ed è un pronome.",
+            "highlights": [
+              {
+                "start": 37,
+                "text": "quello"
+              }
+            ]
           }
         ]
       },
       {
-        "title": "Personali: soggetto e complementi",
-        "text": "I personali soggetto sono io, tu, egli, ella, esso, essa, noi, voi, essi, esse; lui, lei e loro sono normali soggetti nell’italiano corrente. I complementi possono avere forme toniche, come me, te, lui, noi, oppure atone, come mi, ti, lo, la, gli, le, ci, vi, li, si, ne. Le forme toniche ricevono rilievo e seguono le preposizioni: per me. Le atone si appoggiano al verbo: mi ascolta, ascoltami. Lo, la, li, le possono essere oggetti; gli e le significano rispettivamente a lui e a lei.",
+        "title": "Pronomi personali: soggetto e complemento",
+        "text": "I pronomi personali possono indicare chi parla (io, noi), chi ascolta (tu, voi) o la persona, l’animale o la cosa di cui si parla (lui, lei, loro). Quando sono soggetto, indicano di chi o di che cosa si parla nella frase: «Lei disegna». Forme come me, te e loro possono seguire una preposizione: «per me». Forme come mi, ti, lo, la, gli, le, ci, vi, li, si e ne si appoggiano al verbo: «mi ascolta», «ascoltami». Per capire la loro funzione, osserva il verbo: in «la ascolto», la indica chi ascolto; in «le rispondo», le significa «a lei».",
         "examples": [
           {
-            "sentence": "La ascolto e le rispondo.",
-            "explanation": "La è oggetto; le significa a lei ed è complemento di termine."
+            "sentence": "Marta mi parla e io le rispondo.",
+            "explanation": "Mi significa «a me»; io è il soggetto; le significa «a Marta».",
+            "highlights": [
+              {
+                "start": 6,
+                "text": "mi"
+              },
+              {
+                "start": 17,
+                "text": "io"
+              },
+              {
+                "start": 20,
+                "text": "le"
+              }
+            ]
           },
           {
-            "sentence": "Quel libro è per me.",
-            "explanation": "Dopo per si usa la forma tonica me."
+            "sentence": "Quel quaderno è per me.",
+            "explanation": "Me è un pronome personale introdotto dalla preposizione per.",
+            "highlights": [
+              {
+                "start": 20,
+                "text": "me"
+              }
+            ]
           }
         ]
       },
       {
-        "title": "Combinazioni e funzioni",
-        "text": "Non riconoscere un pronome soltanto dalle lettere. In le sedie, le è articolo; in le sposto è pronome oggetto; in le telefono significa a lei. Mi, ti, ci, vi cambiano funzione secondo il verbo: mi guarda, mi parla. Ci può indicare anche un luogo: ci andiamo; ne può significare di questo oppure una quantità: ne parliamo, ne prendo due. Combinando due atoni si hanno forme come me lo, te la, glielo. Glielo può significare lo a lui o a lei: il contesto rende chiaro il destinatario.",
+        "title": "La stessa forma può avere usi diversi",
+        "text": "Per riconoscere una parola, guarda come è usata nella frase. In «le forbici» le accompagna il nome ed è un articolo; in «le ripongo» riprende le forbici ed è un pronome. In «le parlo» significa invece «a lei». Anche mi cambia funzione: in «mi guarda» indica chi riceve direttamente l’azione; in «mi parla» significa «a me». Ci e ne possono anche richiamare un luogo o una quantità. Due forme possono unirsi: in «glielo porto», glielo significa «lo porto a lui» oppure «lo porto a lei»; il contesto chiarisce a chi.",
         "examples": [
           {
-            "sentence": "Abbiamo tre campioni: ne scelgo due.",
-            "explanation": "Ne riprende i campioni e si accompagna alla quantità due."
-          }
-        ]
-      },
-      {
-        "title": "Altre famiglie di pronomi",
-        "text": "Possessivi, dimostrativi, indefiniti, numerali, interrogativi ed esclamativi possono sostituire un nome: il mio, quello, qualcuno, due, chi?, quanto! I relativi collegano una subordinata a un antecedente: il libro che leggo. Che è invariabile e svolge funzione di soggetto o oggetto; cui segue normalmente una preposizione: la persona a cui scrivo. Il quale varia e può chiarire il riferimento. Chi può unire il significato di colui che: chi studia impara. Quando analizzi un relativo, cerca sia l’antecedente sia la funzione nella proposizione che esso introduce.",
-        "examples": [
-          {
-            "sentence": "Il progetto a cui lavoro è complesso.",
-            "explanation": "Cui riprende progetto; a appartiene alla costruzione lavorare a qualcosa."
-          }
-        ]
-      },
-      {
-        "title": "Relativi misti o doppi",
-        "text": "Alcune parole riuniscono il riferimento a una persona o cosa e il collegamento con una relativa. Chi può significare «colui o colei che»: in Chi ascolta capisce, chi vale come la persona che ascolta. Chiunque può indicare qualunque persona che compia l’azione. Sono detti pronomi relativi misti o doppi perché concentrano due funzioni. Non ogni chi ha questo valore: in Chi arriva? introduce una domanda ed è un pronome interrogativo.",
-        "examples": [
-          {
-            "sentence": "Chi costruisce il modello controlla le misure.",
-            "explanation": "Chi equivale qui a la persona che e introduce la relativa."
+            "sentence": "Ho tre campioni: ne scelgo due.",
+            "explanation": "Ne richiama i campioni: scelgo due dei tre campioni.",
+            "highlights": [
+              {
+                "start": 17,
+                "text": "ne"
+              }
+            ]
           },
           {
-            "sentence": "Chi arriva alla porta?",
-            "explanation": "Chi introduce una domanda: qui è interrogativo, non relativo misto."
+            "sentence": "Hai visto il laboratorio? Ci lavoriamo domani.",
+            "explanation": "Ci significa «nel laboratorio»: richiama il luogo nominato prima.",
+            "highlights": [
+              {
+                "start": 26,
+                "text": "Ci"
+              }
+            ]
           }
         ]
       },
       {
-        "title": "Identificativi e riflessivo tonico",
-        "text": "Stesso e medesimo possono essere pronomi identificativi quando sostituiscono un nome già noto: scelgo la stessa sottintende, per esempio, la stessa stoffa. Se accompagnano il nome sono aggettivi: scelgo la stessa stoffa. Il pronome tonico sé si riferisce al soggetto di terza persona: Marta porta con sé il quaderno. Davanti a stesso o medesimo si incontrano sia sé stesso sia se stesso: entrambe le grafie sono accettate. Senza questi rafforzativi, non confondere sé pronome con se congiunzione.",
+        "title": "Altri tipi di pronome e pronomi relativi",
+        "text": "Esistono, tra gli altri, pronomi possessivi (il mio), dimostrativi (quello), indefiniti (qualcuno), numerali (due) e interrogativi (chi?). Alcune forme possono anche essere esclamative: «Quanti sono arrivati!». I pronomi relativi, come che e cui, collegano due proposizioni e riprendono un elemento già espresso, detto antecedente. In «la stoffa che ho scelto», l’antecedente è la stoffa e che è l’oggetto di ho scelto. In «la persona a cui scrivo», cui riprende la persona ed è preceduto dalla preposizione a. Per analizzare un relativo, cerca l’antecedente e chiediti quale funzione svolge nella proposizione che introduce.",
+        "examples": [
+          {
+            "sentence": "La stoffa che ho scelto è leggera.",
+            "explanation": "Che riprende la stoffa ed è oggetto di «ho scelto»: ho scelto la stoffa.",
+            "highlights": [
+              {
+                "start": 10,
+                "text": "che"
+              }
+            ]
+          },
+          {
+            "sentence": "La compagna a cui scrivo è Marta.",
+            "explanation": "Cui riprende la compagna; «a cui» significa «alla quale».",
+            "highlights": [
+              {
+                "start": 14,
+                "text": "cui"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Il relativo doppio chi",
+        "text": "In alcune frasi chi contiene due informazioni: indica una persona e collega la proposizione che la descrive. Per esempio, «Chi ascolta capisce» significa «La persona che ascolta capisce». In questo uso chi è chiamato pronome relativo doppio o misto. Anche chiunque può avere valore di relativo doppio, con il significato di «qualunque persona che». In una domanda, invece, chi è interrogativo: «Chi arriva?».",
+        "examples": [
+          {
+            "sentence": "Chi prepara il modello controlla le misure.",
+            "explanation": "Chi equivale a «la persona che»: introduce la proposizione «che prepara il modello».",
+            "highlights": [
+              {
+                "start": 0,
+                "text": "Chi"
+              }
+            ]
+          },
+          {
+            "sentence": "Chi arriva in laboratorio?",
+            "explanation": "Chi introduce una domanda: è un pronome interrogativo.",
+            "highlights": [
+              {
+                "start": 0,
+                "text": "Chi"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Stesso e il pronome riflessivo sé",
+        "text": "Stesso e medesimo possono accompagnare un nome: «la stessa stoffa». In questo caso sono aggettivi. Possono anche sostituire un nome già noto: «Ho scelto la stessa», se sappiamo che si parla della stoffa. Il pronome sé si riferisce al soggetto di terza persona: «Marta porta con sé il quaderno». Davanti a stesso o medesimo sono accettate sia la grafia con l’accento sia quella senza: sé stesso e se stesso. Senza queste parole, distingui sé pronome da se congiunzione: «Porta con sé il quaderno»; «Se arriva, iniziamo».",
         "examples": [
           {
             "sentence": "Ho scelto la stessa.",
-            "explanation": "Stessa sostituisce un nome femminile già noto ed è pronome identificativo."
+            "explanation": "Stessa sostituisce un nome femminile noto dal contesto, per esempio stoffa.",
+            "highlights": [
+              {
+                "start": 13,
+                "text": "stessa"
+              }
+            ]
           },
           {
-            "sentence": "Luca porta il quaderno con sé.",
-            "explanation": "Sé è pronome tonico riferito al soggetto Luca."
+            "sentence": "Marta porta il quaderno con sé.",
+            "explanation": "Sé si riferisce a Marta, il soggetto della frase.",
+            "highlights": [
+              {
+                "start": 28,
+                "text": "sé"
+              }
+            ]
           },
           {
-            "sentence": "Nora pensa a sé stessa; si trova anche «se stessa».",
-            "explanation": "Con stessa sono ammesse entrambe le grafie del pronome rafforzato."
+            "sentence": "Nora pensa a sé stessa.",
+            "explanation": "Si può scrivere anche «se stessa», senza accento, quando segue stessa.",
+            "highlights": [
+              {
+                "start": 13,
+                "text": "sé"
+              }
+            ]
           }
         ]
       }
@@ -751,19 +845,19 @@
       "steps": [
         {
           "label": "Personali",
-          "detail": "Io, tu, lui; mi, lo, le: partecipanti e referenti."
+          "detail": "Io e tu indicano chi parla e chi ascolta; lo e la possono riprendere un nome."
         },
         {
-          "label": "Altre famiglie",
-          "detail": "Questo, mio, qualcuno, chi: sostituiscono o indicano referenti."
+          "label": "Altri pronomi",
+          "detail": "Questo, il mio e qualcuno possono indicare persone o cose senza accompagnare un nome."
         },
         {
           "label": "Relativi",
-          "detail": "Che e cui collegano una subordinata a un antecedente."
+          "detail": "Che e cui riprendono un elemento precedente e collegano due proposizioni."
         },
         {
           "label": "Funzione",
-          "detail": "Il pronome può essere soggetto, oggetto o altro complemento."
+          "detail": "Un pronome può essere soggetto, complemento oggetto o un altro complemento."
         }
       ]
     },
@@ -780,10 +874,10 @@
       }
     ],
     "recap": [
-      "Il referente deve essere chiaro.",
-      "Un pronome può svolgere funzioni diverse.",
-      "La stessa forma può essere articolo o pronome.",
-      "Il relativo ha un ruolo nella propria proposizione."
+      "Il referente è la persona, l’animale, la cosa o l’idea a cui si riferisce un pronome.",
+      "Per riconoscere un pronome, osserva la sua funzione nella frase.",
+      "Un aggettivo accompagna un nome; un pronome può stare al suo posto.",
+      "Un pronome relativo riprende un antecedente e collega due proposizioni."
     ],
     "review": [
       {
@@ -801,64 +895,126 @@
     ],
     "levels": {
       "base": {
-        "focus": "Trovare il referente",
+        "focus": "Capire a chi o a che cosa si riferisce il pronome",
         "example": {
-          "sentence": "Sara presenta il progetto. Lei è pronta.",
-          "explanation": "Lei riprende Sara ed è soggetto."
+          "sentence": "Marta prepara la giacca. La prova.",
+          "explanation": "La riprende la giacca: la giacca è il referente del pronome.",
+          "highlights": [
+            {
+              "start": 25,
+              "text": "La"
+            }
+          ]
         }
       },
       "consolidamento": {
-        "focus": "Riconoscere la funzione",
+        "focus": "Riconoscere la funzione del pronome",
         "example": {
-          "sentence": "La ascolto e le rispondo.",
-          "explanation": "La è oggetto; le significa a lei ed è complemento di termine."
+          "sentence": "Marta mi parla e io le rispondo.",
+          "explanation": "Mi significa «a me»; io è il soggetto; le significa «a Marta».",
+          "highlights": [
+            {
+              "start": 6,
+              "text": "mi"
+            },
+            {
+              "start": 17,
+              "text": "io"
+            },
+            {
+              "start": 20,
+              "text": "le"
+            }
+          ]
         }
       },
       "avanzato": {
-        "focus": "Collegare le proposizioni",
+        "focus": "Riconoscere il pronome relativo e il suo antecedente",
         "example": {
-          "sentence": "Il progetto a cui lavoro è complesso.",
-          "explanation": "Cui riprende progetto; a appartiene alla costruzione lavorare a qualcosa."
+          "sentence": "La stoffa che ho scelto è leggera.",
+          "explanation": "Che riprende la stoffa ed è oggetto di «ho scelto».",
+          "highlights": [
+            {
+              "start": 10,
+              "text": "che"
+            }
+          ]
         }
       }
     },
     "simplified": {
-      "lead": "Il pronome richiama qualcuno o qualcosa senza ripetere il nome.",
+      "lead": "Il pronome indica qualcuno o qualcosa. A volte riprende un nome già scritto.",
       "steps": [
-        "Trova il nome già scritto.",
-        "Cerca la parola che lo richiama.",
-        "Verifica che si capisca di chi o di che cosa si parla."
+        "Leggi tutta la frase.",
+        "Individua il pronome.",
+        "Chiediti: di chi o di che cosa si parla?"
       ],
       "example": {
-        "sentence": "Vedo il banco. Lo pulisco.",
-        "explanation": "Lo richiama il banco."
+        "sentence": "Marta prepara la giacca. La prova.",
+        "explanation": "La indica la giacca.",
+        "highlights": [
+          {
+            "start": 25,
+            "text": "La"
+          }
+        ]
       }
     },
     "pei": {
-      "rule": "Lo può sostituire un nome maschile singolare.",
+      "rule": "Un pronome può riprendere una persona o una cosa già nominata.",
       "example": {
         "sentence": "Vedo il banco. Lo pulisco.",
-        "explanation": "Lo richiama il banco."
+        "explanation": "Lo indica il banco.",
+        "highlights": [
+          {
+            "start": 15,
+            "text": "Lo"
+          }
+        ]
       }
     },
     "trackExamples": {
       "moda": {
         "sentence": "La sarta misura la manica e la accorcia.",
-        "explanation": "Il pronome la riprende la manica."
+        "explanation": "Il pronome la riprende la manica.",
+        "highlights": [
+          {
+            "start": 28,
+            "text": "la"
+          }
+        ]
       },
       "arredo": {
-        "sentence": "Consegno il disegno a Luca: glielo consegno oggi.",
-        "explanation": "Glielo combina lo, il disegno, e gli, a Luca."
+        "sentence": "Ho preparato il disegno per Luca. Glielo consegno.",
+        "explanation": "Glielo significa «consegno il disegno a Luca».",
+        "highlights": [
+          {
+            "start": 34,
+            "text": "Glielo"
+          }
+        ]
       },
       "liuteria": {
         "sentence": "Le corde che monto sono nuove.",
-        "explanation": "Che riprende corde ed è oggetto di monto."
+        "explanation": "Che riprende corde ed è oggetto di monto.",
+        "highlights": [
+          {
+            "start": 9,
+            "text": "che"
+          }
+        ]
       }
     },
     "anchor": {
-      "sentence": "Il biscotto era qui. Qualcuno lo ha visto?",
-      "explanation": "Lo richiama il biscotto senza ripeterne il nome; qualcuno indica una persona non precisata.",
-      "memory": "Lo rimanda al biscotto scomparso."
+      "sentence": "Marta prepara la giacca. La prova.",
+      "explanation": "La riprende la giacca: è un pronome. La cosa a cui si riferisce, la giacca, si chiama referente.",
+      "memory": "Per capire un pronome, chiediti a chi o a che cosa si riferisce.",
+      "highlights": [
+        {
+          "start": 25,
+          "text": "La"
+        }
+      ]
     }
   },
   {

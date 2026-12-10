@@ -27,7 +27,7 @@ const topics = [
 ],e:[['Completa con il femminile plurale di «preciso»: le misure sono ___.',['precise'],'Precise concorda con misure.'],['Completa con il comparativo irregolare di buono: Questo risultato è ___ del precedente.',['migliore'],'Migliore è il comparativo di buono.']],t:[['Seleziona gli aggettivi che accompagnano il nome.',['Queste','due','lunghe','tavole','sono','pronte','.'],[0,1,2],'Queste, due e lunghe accompagnano tavole.'],['Seleziona l’aggettivo possessivo.',['Il','nostro','gruppo','ascolta','.'],[1],'Nostro accompagna il nome gruppo.']]},
 {g:'Pronomi',c:[
 ['In «Vedo Marta e la saluto», la riprende…','Marta',['saluto','vedo'],'La sostituisce Marta come oggetto.'],
-['In «Scrivo a Paolo e gli rispondo», gli significa…','a Paolo',['Paolo come oggetto diretto','di Paolo'],'Gli indica il destinatario della risposta.'],
+['In «Paolo mi scrive e gli rispondo», gli significa…','a Paolo',['Paolo come oggetto diretto','di Paolo'],'Gli indica il destinatario della risposta.'],
 ['In «Le sedie che arrivano», che è…','pronome relativo soggetto di arrivano',['articolo','congiunzione causale'],'Che riprende sedie e svolge funzione di soggetto.'],
 ['In «Il foglio che leggo», che è…','pronome relativo oggetto di leggo',['soggetto di leggo','preposizione'],'Che riprende foglio ed è oggetto del verbo leggo.'],
 ['Quale frase indica una persona indefinita senza accompagnare un nome?','Qualcuno telefona.',['Qualche allievo telefona.','Ogni allievo telefona.'],'Qualcuno indica una persona senza accompagnare un nome.'],
