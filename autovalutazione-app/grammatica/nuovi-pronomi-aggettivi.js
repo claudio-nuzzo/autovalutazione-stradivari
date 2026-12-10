@@ -34,7 +34,7 @@ choice('Pronomi',2,'In «Ho telefonato a Sara e le ho scritto», «le» signific
 choice('Pronomi',3,'Quale frase usa «gli» per riprendere «a Marco»?','Ho visto Marco e gli ho parlato.',['Ho visto Marco e li ho parlato.','Ho visto Marco e lo ho parlato.'],'Gli significa a lui ed è retto da parlare a qualcuno.');
 choice('Pronomi',2,'In «I campioni sono pronti: li porto in aula», «li» sostituisce…','i campioni',['in aula','porto'],'Li è un pronome personale che riprende i campioni.');
 choice('Pronomi',3,'In «La sarta prepara i modelli e ne controlla due», «ne» significa…','dei modelli',['alla sarta','in laboratorio'],'Ne riprende dei modelli: controlla due di essi.');
-choice('Pronomi',3,'In «Conosci il laboratorio? Ci lavoro ogni lunedì», «ci» significa…','in quel laboratorio',['con il laboratorio','a quei laboratori come persone'],'Ci riprende il luogo nominato nella frase precedente.');
+choice('Pronomi',3,'In «Conosci il laboratorio? Ci lavoro ogni lunedì», «ci» significa…','in quel laboratorio',['con il laboratorio','per quei laboratori'],'Ci riprende il luogo nominato nella frase precedente.');
 choice('Pronomi',2,'In quale frase «questo» è pronome dimostrativo?','Questo è pronto.',['Questo modello è pronto.','Questo tavolo è pronto.'],'Questo sostituisce un nome sottinteso; nelle altre frasi accompagna un nome.');
 choice('Pronomi',3,'Quale frase contiene un pronome possessivo?','Il mio è nel cassetto.',['Il mio quaderno è nel cassetto.','Ho un quaderno nel cassetto.'],'Il mio sostituisce un nome sottinteso; mio accompagna invece il nome quaderno.');
 choice('Pronomi',2,'In «Alcuni sono già arrivati», «alcuni» è…','pronome indefinito',['aggettivo indefinito','articolo partitivo'],'Alcuni sostituisce un nome di persone già noto dal contesto.');

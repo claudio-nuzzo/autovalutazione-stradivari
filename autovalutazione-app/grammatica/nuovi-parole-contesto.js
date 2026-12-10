@@ -35,7 +35,7 @@ const data=[
 ],e:[['Completa con «uguali»: Le misure sono ___.',['uguali'],'Uguali concorda con misure al plurale.'],['Completa con «nostre»: Le ___ squadre sono pronte.',['nostre'],'Nostre concorda con squadre femminile plurale.']],t:[['Seleziona gli aggettivi riferiti a «cartelle».',['Queste','due','cartelle','rosse','sono','pronte','.'],[0,1,3],'Queste, due e rosse accompagnano cartelle.'],['Seleziona il possessivo che accompagna disegno.',['Il','vostro','disegno','è','chiaro','.'],[1],'Vostro accompagna disegno.']]},
 {g:'Pronomi',c:[
 ['In «Nora osserva il bozzetto e lo corregge», lo riprende…','il bozzetto',['Nora','corregge'],'Lo sostituisce il bozzetto come oggetto diretto.'],
-['In «Parlo a Marta e le rispondo», le significa…','a Marta',['Marta come oggetto diretto','di Marta'],'Le è pronome di termine riferito a Marta.'],
+['In «Marta mi parla e le rispondo», le significa…','a Marta',['Marta come oggetto diretto','di Marta'],'Le è pronome di termine riferito a Marta.'],
 ['In «La stoffa che scegli è leggera», che è…','pronome relativo oggetto',['congiunzione causale','soggetto di scegli'],'Scegli tu la stoffa: che riprende l’oggetto.'],
 ['Quale frase contiene un pronome dimostrativo?','Questo è adatto.',['Questo tessuto è adatto.','Il tessuto è adatto.'],'Questo sostituisce un nome ricavabile dal contesto.'],
 ['In «Ne preparo due», ne può indicare…','di quelli già menzionati',['necessariamente un luogo di arrivo','un articolo'],'Ne può riprendere l’insieme da cui si considerano due elementi.'],

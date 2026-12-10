@@ -42,6 +42,8 @@ body[data-view="teoria"] #teoria{display:block}
 .theory-example{padding:16px 0;max-width:72ch}
 .theory-example p{margin:0 0 8px}
 .example-sentence{font-size:1.2rem;line-height:1.45;font-weight:700}
+.theory-lesson[data-theory-topic="parole|Pronomi"] .example-sentence{font-weight:400}
+.theory-lesson[data-theory-topic="parole|Pronomi"] .example-sentence strong{font-weight:700}
 .theory-anchor .example-sentence{font-size:1.55rem;line-height:1.4}
 .theory-memory{font-weight:600;margin:16px 0 0;max-width:70ch}
 .theory-anchor .theory-example{padding:0}
