@@ -783,7 +783,7 @@
         "examples": [
           {
             "sentence": "Chi prepara il modello controlla le misure.",
-            "explanation": "Chi equivale a «la persona che»: introduce la proposizione «che prepara il modello».",
+            "explanation": "Chi significa «la persona che»: chi prepara il modello è anche chi controlla le misure.",
             "highlights": [
               {
                 "start": 0,
@@ -868,9 +868,9 @@
         "why": "Nello standard le significa a lei; gli significa a lui."
       },
       {
-        "mistake": "La persona che ho scritto",
-        "correction": "La persona a cui ho scritto",
-        "why": "Scrivere a qualcuno richiede il complemento introdotto da a."
+        "mistake": "La collega che ho scritto ieri mi ha risposto.",
+        "correction": "La collega a cui ho scritto ieri mi ha risposto.",
+        "why": "Si scrive a qualcuno: perciò davanti a cui serve la preposizione a."
       }
     ],
     "recap": [
