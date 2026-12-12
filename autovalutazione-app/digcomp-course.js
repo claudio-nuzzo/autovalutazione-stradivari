@@ -28,7 +28,7 @@
         ['Chi ha pubblicato queste informazioni?', 'Controlla chi ha scritto il contenuto, quando e su quali prove si basa. Una pagina bella da vedere non è per forza affidabile. Confrontala con almeno un’altra fonte.', ['Cerca il nome dell’autore.', 'Controlla la data.', 'Confronta le informazioni con un’altra fonte.']],
         ['Controlla prima di condividere', 'I motori di ricerca e l’IA scelgono quali contenuti mostrarti. Potrebbero tralasciare informazioni o contenere errori. Cerca conferme su altri siti, soprattutto per immagini e video.', ['Non fermarti al primo risultato.', 'Cerca una conferma.', 'Controlla quando e dove è stata pubblicata una foto o un video.']]
       ],
-      steps: [['Domanda', 'Delimita ciò che vuoi sapere.'], ['Ricerca', 'Scegli termini e strumenti adatti.'], ['Confronta', 'Verifica origine, prove e scopo.'], ['Decidi', 'Usa e cita ciò che regge al controllo.']],
+      steps: [['Domanda', 'Chiarisci che cosa stai cercando.'], ['Ricerca', 'Scegli termini e strumenti adatti.'], ['Confronta', 'Verifica origine, prove e scopo.'], ['Decidi', 'Usa e cita ciò che regge al controllo.']],
       studentExample: 'Per una presentazione sulla liuteria cremonese confronta il sito di un museo, una voce enciclopedica e un post social. Individua autore, data, prove e scopo; scegli la fonte migliore e spiega perché.',
       teacherExample: 'Mostra due fonti sulla stessa notizia. Chiedi alla classe quale è più affidabile e perché.',
       studentActivity: 'Scegli un’affermazione che hai visto online. Trova la fonte originale e controllala con altre due fonti indipendenti. Annota la data, lo scopo e la tua conclusione in cinque righe.',
@@ -130,7 +130,7 @@
         ['Scegli uno strumento adatto', 'Non scegliere uno strumento solo perché è nuovo. Pensa a che cosa ti serve, a chi lo userà, alla privacy e a quanto costa. A volte carta e penna sono la soluzione migliore.', ['Pensa prima a che cosa ti serve.', 'Controlla chi può accedere ai dati.', 'Valuta anche una soluzione senza tecnologia.']],
         ['Prova e correggi', 'Fai una prova piccola. Guarda che cosa funziona e che cosa no. Correggi il problema e riprova. Annota i passaggi così potrai rifarli o spiegarli a un collega.', ['Prova con un esempio reale.', 'Segna che cosa non funziona.', 'Aggiorna i passaggi dopo la prova.']]
       ],
-      steps: [['Definisci', 'Atteso, osservato e vincoli.'], ['Ipotizza', 'Formula una causa verificabile.'], ['Prova', 'Cambia una cosa e misura.'], ['Documenta', 'Conserva esito, limiti e passo seguente.']],
+      steps: [['Definisci', 'Che cosa ti aspettavi? Che cosa è successo?'], ['Ipotizza', 'Chiediti quale potrebbe essere la causa.'], ['Prova', 'Cambia una cosa e misura.'], ['Documenta', 'Scrivi che cosa ha funzionato e che cosa proverai dopo.']],
       studentExample: 'Un file non si apre durante un lavoro di gruppo. Descrivi formato, dispositivo ed errore, prova una modifica alla volta e prepara una soluzione ripetibile.',
       teacherExample: 'Parti da un bisogno didattico. Confronta due opzioni e una soluzione analogica con criteri di efficacia, accessibilità, privacy e sostenibilità.',
       studentActivity: 'Scegli un problema. Scrivi che cosa ti aspettavi, che cosa è successo, che cosa pensi sia la causa e che cosa hai provato. Chiedi a un compagno di ripetere i passaggi.',
@@ -229,7 +229,7 @@
         ['Database vettoriale', 'Archivio ottimizzato per cercare contenuti simili attraverso gli embedding, spesso impiegato nei sistemi RAG.'],
         ['Agente IA', 'Sistema che riceve un obiettivo, pianifica passaggi, usa strumenti e controlla i risultati con un certo grado di autonomia.'],
         ['Tool calling', 'Capacità di un modello di richiamare uno strumento esterno, per esempio una ricerca, un calendario o un database.'],
-        ['Workflow', 'Sequenza definita di attività, decisioni e controlli che porta da un input a un risultato.'],
+        ['Workflow', 'Serie di passaggi necessari per svolgere un lavoro.'],
         ['Loop engineering / ciclo agentico', 'Progettazione del ciclo osserva, pianifica, agisci e verifica, ripetuto finché il risultato soddisfa i criteri o richiede intervento umano.'],
         ['Orchestrazione', 'Coordinamento di più modelli, agenti, strumenti o fasi affinché collaborino senza perdere obiettivo e controlli.']
       ]
@@ -272,7 +272,7 @@
         ['Accessibilità', 'Progettazione che rende contenuti e funzioni utilizzabili anche con disabilità, tecnologie assistive e condizioni diverse.'],
         ['Usabilità', 'Misura di quanto uno strumento permetta di raggiungere uno scopo in modo efficace, efficiente e comprensibile.'],
         ['Prototipo', 'Versione iniziale e ridotta di una soluzione, costruita per provarla e migliorarla prima della realizzazione definitiva.'],
-        ['Design responsivo', 'Interfaccia che adatta struttura e controlli a telefono, tablet, computer e diverse dimensioni del testo.'],
+        ['Design responsivo', 'Pagina che si adatta a telefono, tablet e computer, anche quando il testo viene ingrandito.'],
         ['Interoperabilità', 'Capacità di strumenti e formati differenti di scambiare dati e continuare a utilizzarli correttamente.']
       ]
     }
