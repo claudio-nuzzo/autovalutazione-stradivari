@@ -153,7 +153,7 @@ assert.equal(teacherQuestions.length,30);
     assert.equal(await page.evaluate(()=>StradivariCourse.getResults().modules[0].completed),false);
     for(let i=0;i<8;i++){
       await page.locator(`[data-module="${i}"]`).click();
-      await page.locator(`[data-course-lab="${i}"]`).fill(`Ho realizzato il laboratorio ${i+1}: selezionato materiali pubblici, prodotto una bozza e controllato la qualità con i criteri indicati.`);
+      await page.locator(`[data-course-lab="${i}"]`).fill(i === 0 ? 'Ho preparato una scheda.' : `Ho realizzato il laboratorio ${i+1}: selezionato materiali pubblici, prodotto una bozza e controllato la qualità con i criteri indicati.`);
       for(let j=0;j<4;j++)await page.locator(`input[name="course-${i}-${j}"][value="${lessons[i].q[j][2]}"]`).check();
       await page.locator(`[data-complete-module="${i}"]`).click();
     }
