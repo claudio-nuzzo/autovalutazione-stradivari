@@ -23,7 +23,7 @@ const data=[
 ['Quale nome indica un insieme di foglie?','fogliame',['foglia','ramo'],'Fogliame indica un insieme di foglie.'],
 ['Quale coppia contiene nomi di genere comune?','il testimone; la testimone',['il fratello; la sorella','il sarto; la sarta'],'Testimone conserva la forma e cambia l’articolo.'],
 ['Quale plurale indica le fortificazioni cittadine?','le mura',['i muri della stanza','le mure'],'Le mura indica qui una cinta difensiva.'],
-['Quale parola è un nome derivato?','giornalaio',['giornale','giorno'],'Giornalaio deriva dalla base di giornale.']
+['Quale parola deriva da «giornale»?','giornalaio',['giornale','giorno'],'Giornalaio deriva dalla base di giornale.']
 ],e:[['Scrivi il plurale di «provincia»: due ___.',['province'],'Provincia forma il plurale province.'],['Scrivi il plurale di «farmacia»: due ___.',['farmacie'],'La i tonica si conserva nel plurale farmacie.']],t:[['Seleziona il nome che indica un insieme di navi.',['La','flotta','entra','nel','porto','.'],[1],'Flotta indica un insieme di navi.'],['Seleziona i nomi comuni della persona e dell’oggetto.',['Il','falegname','misura','la','tavola','.'],[1,4],'Falegname e tavola sono nomi comuni.']]},
 {g:'Aggettivo',c:[
 ['In «Questa stoffa è morbida», quale parola accompagna direttamente il nome stoffa?','questa',['è','morbida come attributo diretto'],'Questa è un dimostrativo che accompagna stoffa; morbida è parte del predicato.'],
@@ -32,7 +32,7 @@ const data=[
 ['In «Luca è meno rapido di Lia», meno rapido è…','comparativo di minoranza',['superlativo relativo','comparativo di maggioranza'],'Meno introduce un confronto di minoranza.'],
 ['Quale parola accompagna il nome in «quali progetti scegli»?','quali',['scegli','tu'],'Quali è aggettivo interrogativo riferito a progetti.'],
 ['Quale frase contiene un aggettivo indefinito?','Alcune allieve disegnano.',['Alcune disegnano.','Disegnano bene.'],'Alcune accompagna il nome allieve.']
-],e:[['Completa con «uguali»: Le misure sono ___.',['uguali'],'Uguali concorda con misure al plurale.'],['Completa con «nostre»: Le ___ squadre sono pronte.',['nostre'],'Nostre concorda con squadre femminile plurale.']],t:[['Seleziona gli aggettivi riferiti a «cartelle».',['Queste','due','cartelle','rosse','sono','pronte','.'],[0,1,3],'Queste, due e rosse accompagnano cartelle.'],['Seleziona il possessivo che accompagna disegno.',['Il','vostro','disegno','è','chiaro','.'],[1],'Vostro accompagna disegno.']]},
+],e:[['Completa con «uguali»: Le misure sono ___.',['uguali'],'Uguali concorda con misure al plurale.'],['Completa con «nostre»: Le ___ squadre sono pronte.',['nostre'],'Nostre concorda con squadre femminile plurale.']],t:[['Seleziona gli aggettivi che accompagnano direttamente il nome «cartelle».',['Queste','due','cartelle','rosse','sono','pronte','.'],[0,1,3],'Queste, due e rosse accompagnano cartelle.'],['Seleziona il possessivo che accompagna disegno.',['Il','vostro','disegno','è','chiaro','.'],[1],'Vostro accompagna disegno.']]},
 {g:'Pronomi',c:[
 ['In «Nora osserva il bozzetto e lo corregge», lo riprende…','il bozzetto',['Nora','corregge'],'Lo sostituisce il bozzetto come oggetto diretto.'],
 ['In «Marta mi parla e le rispondo», le significa…','a Marta',['Marta come oggetto diretto','di Marta'],'Le è pronome di termine riferito a Marta.'],

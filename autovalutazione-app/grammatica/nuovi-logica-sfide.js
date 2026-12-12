@@ -44,7 +44,7 @@ const data=[
 ['In «Al mattino il laboratorio apre per tre ore», per tre ore indica…','durata',['momento preciso','luogo'],'Il gruppo indica quanto dura l’apertura.'],
 ['In «Al mattino il laboratorio apre per tre ore», al mattino indica…','tempo determinato',['moto a luogo','fine'],'Il gruppo colloca l’apertura nel tempo.'],
 ['In «La classe arriva dal museo alle cinque», dal museo indica…','luogo di provenienza',['destinazione','durata'],'Dal museo indica il luogo da cui arriva la classe.']
-],[['Scrivi il gruppo di durata in «La visita dura due ore».',['due ore'],'Due ore misura la durata.'],['Scrivi il luogo di destinazione in «Marta va in biblioteca con Lia».',['in biblioteca'],'In biblioteca è la destinazione.']],['Seleziona il gruppo che indica il momento.',['Domani','mattina','il','gruppo','parte','per','Cremona.'],[0,1],'Domani mattina colloca la partenza nel tempo.']],
+],[['Scrivi il gruppo di durata in «La visita dura due ore».',['due ore'],'Due ore misura la durata.'],['Scrivi il luogo di destinazione in «Marta va in biblioteca con Lia».',['in biblioteca','biblioteca'],'In biblioteca è la destinazione.']],['Seleziona il gruppo che indica il momento.',['Domani','mattina','il','gruppo','parte','per','Cremona.'],[0,1],'Domani mattina colloca la partenza nel tempo.']],
 ['Causa, fine, mezzo e modo',[
 ['In «Per il ritardo Lia viaggia in treno con calma», per il ritardo indica…','causa',['mezzo','modo'],'Il ritardo è la ragione indicata.'],
 ['Nella frase «Per il ritardo Lia viaggia in treno con calma», in treno indica…','mezzo',['causa','fine'],'Il treno è il mezzo di trasporto.'],
@@ -52,7 +52,7 @@ const data=[
 ['In «Prepariamo i campioni per la mostra», per la mostra indica…','fine',['causa','modo'],'La mostra è lo scopo della preparazione.'],
 ['Quale frase usa con per indicare lo strumento?','Fisso il foglio con una clip.',['Esco con la collega.','Parlo con calma.'],'La clip è lo strumento usato.'],
 ['Quale frase usa per per indicare la causa?','Il campo è chiuso per la pioggia.',['Preparo il banco per la prova.','Passo per il cortile.'],'La pioggia è il motivo della chiusura.']
-],[['Scrivi il mezzo in «Con un righello Ada misura il foglio».',['Con un righello'],'Il righello è lo strumento utilizzato.'],['Scrivi il modo in «Luca corregge il progetto con attenzione».',['con attenzione'],'Con attenzione descrive come Luca corregge.']],['Seleziona il complemento di causa.',['La','partita','è','rinviata','per','il','maltempo.'],[4,5,6],'Per il maltempo indica la causa del rinvio.']],
+],[['Scrivi il mezzo in «Con un righello Ada misura il foglio».',['Con un righello','un righello','righello'],'Il righello è lo strumento utilizzato.'],['Scrivi il modo in «Luca corregge il progetto con attenzione».',['con attenzione','attenzione'],'Con attenzione descrive come Luca corregge.']],['Seleziona il complemento di causa.',['La','partita','è','rinviata','per','il','maltempo.'],[4,5,6],'Per il maltempo indica la causa del rinvio.']],
 ['Compagnia e unione',[
 ['In «Lia parte con il collega e con una valigia», con il collega indica…','compagnia',['unione','mezzo'],'Il collega è la persona che accompagna Lia.'],
 ['Nella frase «Lia parte con il collega e con una valigia», con una valigia indica…','unione',['compagnia','causa'],'La valigia è la cosa portata con sé.'],

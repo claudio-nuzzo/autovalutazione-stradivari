@@ -23,7 +23,7 @@ const MEDALS=[
 const AREAS=new Set(['grammaticale','logica','periodo']);
 const RACE_ACTIVITY=/^gara-([0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12})--serie-[a-z0-9]+$/i;
 let latestEvents=[];
-function validEvents(events){return (Array.isArray(events)?events:[]).filter(e=>e&&typeof e==='object'&&e.localOnly!==true&&typeof e.activityId==='string'&&e.activityId.trim()!==''&&Number.isFinite(e.total)&&e.total>0&&Number.isFinite(e.correct)&&e.correct>=0&&e.correct<=e.total)}
+function validEvents(events){return (Array.isArray(events)?events:[]).filter(e=>e&&typeof e==='object'&&e.localOnly!==true&&e.area!=='generale'&&typeof e.activityId==='string'&&!e.activityId.startsWith('simulazione-')&&e.activityId.trim()!==''&&Number.isFinite(e.total)&&e.total>0&&Number.isFinite(e.correct)&&e.correct>=0&&e.correct<=e.total)}
 function improvementKey(event){const race=event.raceCounted===true&&event.activityId.match(RACE_ACTIVITY);return race?'race-'+race[1].toLowerCase():event.activityId}
 function hasImprovement(events){
   const chronological=events.map((event,index)=>({event,index,time:Date.parse(event.savedAt)})).filter(row=>row.event.mode==='closed'&&Number.isFinite(row.time)).sort((a,b)=>a.time-b.time||a.index-b.index);

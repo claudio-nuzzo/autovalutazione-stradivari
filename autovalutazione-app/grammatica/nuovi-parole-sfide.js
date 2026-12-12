@@ -19,7 +19,7 @@ const data=[
 ],e:[['Completa con il determinativo maschile singolare: ___ xilofono è accordato.',['lo'],'Davanti a x iniziale si usa lo.'],['Completa con l’indeterminativo maschile singolare: ___ amico ci aspetta.',['un'],'Amico è maschile: un non richiede apostrofo.']],t:[['Seleziona soltanto l’articolo partitivo.',['Delle','allieve','sistemano','le','sedie','.'],[0],'Delle equivale ad alcune; le è determinativo.'],['Seleziona solo l’articolo, non il pronome.',['La','tavola','è','pronta','e','Lia','la','sposta','.'],[0],'La introduce tavola; il secondo la la sostituisce.']]},
 {g:'Nome',c:[
 ['In quale frase «costruzione» indica un’attività?','La costruzione del mobile richiede tempo.',['La costruzione ha tre piani.','La costruzione è un edificio antico.'],'Qui costruzione indica il processo del costruire.'],
-['Quale coppia contiene un nome individuale e uno collettivo?','albero; foresta',['foresta; albero','albero; ramo'],'Foresta indica un insieme di alberi.'],
+['Quale coppia contiene, nell’ordine, un nome individuale e uno collettivo?','albero; foresta',['foresta; albero','albero; ramo'],'Foresta indica un insieme di alberi.'],
 ['Quale frase contiene un nome proprio?','Cremona ospita la mostra.',['La città ospita la mostra.','La scuola ospita la mostra.'],'Cremona identifica una città specifica.'],
 ['Quale nome non cambia forma al plurale?','crisi',['porta','lezione'],'Si dice la crisi e le crisi.'],
 ['Quale coppia distingue i significati dei due plurali di «muro»?','i muri della stanza; le mura della città',['i muri della città; le mure della città','le mura della stanza; i murii della casa'],'Muri indica qui pareti; mura indica la cinta cittadina.'],
@@ -54,7 +54,7 @@ const data=[
 ['In «La sedia è sotto», sotto è…','avverbio di luogo',['preposizione con complemento espresso','articolo'],'Sotto non introduce qui un gruppo espresso e indica luogo.'],
 ['Quale preposizione articolata corrisponde a «da + le»?','dalle',['della','alle'],'Da più le dà dalle.'],
 ['In «Un quaderno per Lia», per introduce…','un gruppo collegato al nome quaderno',['un verbo','un articolo'],'Per introduce il gruppo per Lia.'],
-['Quale gruppo contiene una locuzione prepositiva?','a causa della pioggia',['la pioggia','pioggia intensa'],'A causa di introduce il gruppo della pioggia.'],
+['Quale gruppo contiene una locuzione prepositiva?','a causa della pioggia',['la pioggia','pioggia intensa'],'A causa di è una locuzione prepositiva; qui introduce la pioggia.'],
 ['Quale preposizione completa «pensare ___ un progetto»?','a',['da','tra'],'Pensare a qualcosa significa qui rivolgere il pensiero al progetto.']
 ],e:[['Completa «su + le»: I fogli sono ___ mensole.',['sulle'],'Su più le dà sulle.'],['Completa «in + gli»: I pennelli sono ___ astucci.',['negli'],'In più gli dà negli.']],t:[['Seleziona le preposizioni semplici.',['La','classe','va','da','Lia','con','il','metro','.'],[3,5],'Da e con sono preposizioni semplici.'],['Seleziona la preposizione articolata.',['Il','foglio','è','sotto','al','banco','.'],[4],'Al unisce a e il; sotto introduce il gruppo.']]},
 {g:'Congiunzioni',c:[
@@ -70,7 +70,7 @@ const data=[
 ['Quale parola è composta?','portachiavi',['chiave','chiavetta'],'Portachiavi unisce porta e chiavi.'],
 ['In «rileggere», ri- esprime…','ripetizione',['negazione','un plurale'],'Ri- aggiunge qui il significato di leggere di nuovo.'],
 ['Quale parola è un alterato diminutivo?','casetta',['casa','casato'],'Casetta modifica con un suffisso il nome casa.'],
-['Quale parola è un falso alterato?','burrone',['burretto','burro'],'Burrone non significa piccolo burro.'],
+['Quale parola è un falso alterato?','burrone',['burretto','burro'],'Burrone non indica un grande burro: è un falso alterato.'],
 ['Quale coppia contiene una base e un derivato?','sale; saliera',['sale; pepe','sale; sabbia'],'Saliera deriva dalla base di sale.']
 ],e:[['Aggiungi «ri-» a «scrivere».',['riscrivere'],'Riscrivere indica qui scrivere di nuovo.'],['Scrivi il diminutivo di tavolo con suffisso -ino: Il ___ occupa poco spazio.',['tavolino'],'Tavolino è un diminutivo di tavolo.']],t:[['Seleziona la parola composta.',['Il','portapacchi','è','nuovo','.'],[1],'Portapacchi unisce porta e pacchi.'],['Seleziona il nome derivato da «fiore».',['La','fioraia','apre','il','negozio','.'],[1],'Fioraia deriva dalla base di fiore.']]}
 ];

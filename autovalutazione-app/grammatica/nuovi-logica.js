@@ -77,5 +77,29 @@ choice('Predicativi del soggetto e dell’oggetto',3,'In «La commissione giudic
 choice('Predicativi del soggetto e dell’oggetto',3,'In «Il progetto è giudicato interessante», «interessante» si riferisce…','al soggetto il progetto',['al complemento oggetto','al complemento di termine'],'Con il verbo passivo è giudicato, interessante è predicativo del soggetto.');
 choice('Agente e passivo',3,'Quale frase contiene un complemento di causa efficiente?','Il telo è stato spostato dal vento.',['Il telo è stato spostato dalla sarta.','La sarta ha spostato il telo.'],'Il vento è la causa non animata dell’azione passiva.');
 
+choice('Soggetto, predicato e oggetto',1,'In «La sarta taglia la stoffa», quale gruppo è complemento oggetto?','la stoffa',['la sarta','taglia','in laboratorio'],'La stoffa completa direttamente il verbo transitivo taglia.');
+choice('Altri complementi',2,'In «La scatola è piena di bottoni», quale relazione esprime «di bottoni»?','abbondanza',['privazione','termine','agente'],'Di bottoni indica ciò che riempie la scatola.');
+choice('Predicativi del soggetto e dell’oggetto',2,'In «La classe considera riuscito il progetto», a quale elemento si riferisce «riuscito»?','al complemento oggetto il progetto',['al soggetto la classe','al verbo considera','a un soggetto sottinteso'],'Riuscito attribuisce una qualità al progetto attraverso il verbo considera.');
+choice('Soggetto e predicato',2,'In «Alla sfilata ha parlato la responsabile», qual è il soggetto?','la responsabile',['alla sfilata','ha parlato','sottinteso: noi'],'La responsabile concorda con ha parlato, anche se segue il verbo.');
+choice('Complemento partitivo',2,'In «Molti dei capi erano in seta», quale gruppo indica l’insieme da cui è scelta una parte?','dei capi',['molti','in seta','erano'],'Dei capi indica il gruppo rispetto al quale molti seleziona una parte.');
+choice('Predicativi del soggetto e dell’oggetto',2,'In «La classe considera il modello un successo», quale gruppo si riferisce all’oggetto come predicativo?','un successo',['la classe','il modello','considera'],'Un successo attribuisce una valutazione all’oggetto il modello attraverso considera.');
+// Soggetto, predicato e oggetto: esercizi originali.
+choice('Soggetto, predicato e oggetto',1,'In «Ada legge un libro», chi legge?','Ada',['un libro','legge'],'Ada è il soggetto.');
+choice('Soggetto, predicato e oggetto',2,'In «È arrivata Lia», qual è il soggetto?','Lia',['è arrivata','nessuno'],'Lia è il soggetto anche dopo il verbo.');
+choice('Soggetto, predicato e oggetto',2,'In «La mostra è interessante», il predicato è…','nominale',['verbale','assente'],'È interessante unisce copula e parte nominale.');
+choice('Soggetto, predicato e oggetto',2,'In «Lia disegna spesso», l’oggetto è…','non espresso',['spesso','Lia'],'La frase non indica ciò che Lia disegna.');
+choice('Soggetto, predicato e oggetto',2,'In «Il libro è letto da Ada», il soggetto è…','il libro',['Ada','letto'],'Il libro concorda con il predicato passivo.');
+choice('Soggetto, predicato e oggetto',3,'In «Ada ha letto il racconto», il predicato verbale completo è…','ha letto',['ha','il racconto'],'Ha letto è una forma composta.');
+exact('Soggetto, predicato e oggetto',2,'Scrivi il solo nome soggetto: «Ieri è arrivata Marta».',['Marta'],'Marta è il soggetto posposto.');
+exact('Soggetto, predicato e oggetto',3,'Scrivi il solo oggetto con l’articolo: «Lia osserva la mostra».',['la mostra'],'La mostra riceve l’azione di osservare.');
+// Soggetto e predicato: pratica originale.
+choice('Soggetto e predicato',1,'In «Ada sorride», chi è il soggetto?','Ada',['sorride','nessuno'],'Ada concorda con sorride.');
+choice('Soggetto e predicato',2,'In «Sono arrivate le amiche», il soggetto è…','le amiche',['sono arrivate','nessuno'],'Le amiche concorda con sono arrivate.');
+choice('Soggetto e predicato',2,'In «La guida è chiara», il predicato è…','nominale',['verbale','assente'],'È chiara unisce copula e parte nominale.');
+choice('Soggetto e predicato',2,'In «Camminiamo insieme», il soggetto ricavabile dalla forma verbale è…','noi',['io','tu'],'Camminiamo è prima persona plurale.');
+choice('Soggetto e predicato',2,'In «Piove», il verbo atmosferico indica un soggetto personale espresso?','no',['sì','Ada'],'Piove è qui impersonale.');
+choice('Soggetto e predicato',3,'In «Il racconto è stato scritto da Lia», il soggetto è…','il racconto',['Lia','è stato scritto'],'Il racconto concorda con il predicato passivo.');
+exact('Soggetto e predicato',2,'Scrivi il solo nome soggetto: «Ieri è partita Marta».',['Marta'],'Marta è soggetto posposto.');
+exact('Soggetto e predicato',3,'Scrivi il predicato nominale completo: «Il film è interessante».',['è interessante'],'È interessante è formato da copula e parte nominale.');
 window.ATELIER_NEW_LOGICA=items;
 })();

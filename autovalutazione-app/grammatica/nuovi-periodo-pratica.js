@@ -111,5 +111,59 @@ group('Altre subordinate',[
 [3,'In «Oltre a cucire, progetto», la subordinata aggiunge…','un’azione',['una condizione','una domanda'],'Oltre a cucire aggiunge l’azione di cucire a progettare.'],
 [3,'In «Anziché stampare, disegno a mano», quale rapporto è espresso?','contrasto fra azioni',['conseguenza necessaria','interrogazione'],'Anziché contrappone l’azione non scelta a quella svolta.']
 ],['Completa con «dove»: «Posa il metro ___ trovi spazio».',['dove'],'Dove introduce una locativa.'],['Seleziona l’aggiuntiva.',['Oltre','a','misurare,','Nora','fotografa','il','mobile.'],[0,1,2],'Oltre a misurare aggiunge un’azione.']);
+// Nuove attività in coda: gli ID precedenti restano invariati.
+choice('Strumentali',2,'In «Abbiamo scoperto la differenza confrontando i risultati», quale azione permette la scoperta?','confrontare i risultati',['nascondere i risultati','interrompere il confronto'],'Il confronto è il procedimento impiegato per scoprire la differenza.');
+choice('Strumentali',2,'Quale gruppo contiene un verbo e può formare una subordinata?','confrontando i dati',['con il righello','con attenzione'],'Confrontando è una forma verbale; gli altri gruppi non hanno un predicato.');
+choice('Strumentali',3,'In «Ada spiega parlando lentamente», il gerundio indica soprattutto…','il modo di spiegare',['il motivo della spiegazione','il luogo della spiegazione'],'Parlando lentamente descrive la maniera di spiegare.');
+choice('Strumentali',3,'In «Avendo perso il foglio, Lia ripete il calcolo», la subordinata esprime soprattutto…','la causa',['il mezzo','il luogo'],'La perdita del foglio motiva la ripetizione del calcolo.');
+exact('Strumentali','Completa con il gerundio di dividere: «Troviamo la media ___ la somma per il numero dei valori».',['dividendo'],'Dividendo indica il procedimento usato per calcolare la media.');
+exact('Strumentali','Completa con il gerundio di confrontare: «Troviamo la differenza ___ i risultati».',['confrontando'],'Il confronto è il procedimento che permette di trovare la differenza.');
+tokens('Strumentali','Seleziona la subordinata che indica il procedimento.',['Lia','trova','l’errore','rileggendo','il','calcolo.'],[3,4,5],'Rileggendo il calcolo indica il procedimento della scoperta.');
+tokens('Strumentali','Seleziona la subordinata che indica il procedimento.',['Calcoliamo','la','media','dividendo','la','somma','per','tre.'],[3,4,5,6,7],'Dividendo la somma per tre indica il procedimento.');
+// Nuove limitative in coda, senza rinumerare le attività precedenti.
+choice('Limitative',2,'In «Per quanto ne so, la mostra apre venerdì», la subordinata delimita…','le conoscenze del parlante',['una causa della mostra','il luogo della mostra'],'La frase vale nei limiti di ciò che il parlante sa.');
+choice('Limitative',2,'In «Per quanto sia tardi, continuo a leggere», il rapporto è soprattutto…','concessione',['limitazione della conoscenza','scopo'],'L’ora tarda è un ostacolo che non impedisce la lettura.');
+choice('Limitative',3,'In «A giudicare dai dati, il risultato è positivo», la subordinata è…','implicita',['esplicita','priva di verbo'],'Giudicare è un infinito.');
+choice('Limitative',3,'Quale gruppo contiene un predicato?','per quanto ne so',['nel disegno','con attenzione'],'So è una forma verbale; nel disegno non contiene un predicato.');
+exact('Limitative','Completa con il congiuntivo di sapere: «Che io ___, la biblioteca è aperta».',['sappia'],'Che io sappia delimita l’affermazione alle conoscenze del parlante.');
+exact('Limitative','Completa con la prima persona singolare dell’indicativo presente di sapere: «Per quanto ne ___, il corso è confermato».',['so'],'Per quanto ne so esplicita il limite della conoscenza.');
+tokens('Limitative','Seleziona la subordinata limitativa.',['Per','quanto','ne','so,','la','mostra','è','aperta.'],[0,1,2,3],'Per quanto ne so limita l’affermazione alle conoscenze del parlante.');
+tokens('Limitative','Seleziona la subordinata limitativa.',['A','giudicare','dai','dati,','il','risultato','è','positivo.'],[0,1,2,3],'A giudicare dai dati indica la base della valutazione.');
+// Nuove eccettuative in coda, senza rinumerare le attività precedenti.
+choice('Eccettuative',2,'In «La visita si farà, a meno che piova», quale caso costituisce un’eccezione?','la pioggia',['il bel tempo','la visita'],'La pioggia è il caso che può impedire la visita.');
+choice('Eccettuative',2,'In «La visita si farà, a meno che non piova», che cosa indica normalmente non?','non espletivo',['negazione necessaria della pioggia','divieto di uscita'],'Nell’uso comune il non è espletivo: l’eccezione è la pioggia.');
+choice('Eccettuative',3,'Quale gruppo contiene un predicato?','tranne che rinunciare',['tranne Ada','con Ada'],'Rinunciare è un infinito; tranne Ada è un gruppo nominale.');
+choice('Eccettuative',3,'In «Uscì senza salutare», la subordinata esprime soprattutto…','un’azione non compiuta',['una riserva alla regola','la causa dell’uscita'],'Senza salutare indica un’azione che non accompagna l’uscita.');
+exact('Eccettuative','Completa con il congiuntivo presente, terza persona singolare, di piovere: «Usciremo, a meno che ___».',['piova'],'La pioggia è l’eccezione prevista.');
+exact('Eccettuative','Completa con il congiuntivo presente, terza persona singolare, di mancare: «La prova si terrà, salvo che ___ la corrente».',['manchi'],'La mancanza di corrente è il caso eccettuato.');
+tokens('Eccettuative','Seleziona la subordinata che esprime l’eccezione.',['La','visita','si','terrà,','a','meno','che','piova.'],[4,5,6,7],'A meno che piova indica il caso eccettuato.');
+tokens('Eccettuative','Seleziona la subordinata che esprime l’eccezione.',['Farò','tutto','tranne','che','rinunciare.'],[2,3,4],'Tranne che rinunciare esprime l’eventualità esclusa dalla disponibilità generale.');
+// Nuove esclusive in coda, senza rinumerare le attività precedenti.
+choice('Esclusive',2,'In «Ada uscì senza salutare», quale azione non accompagna l’uscita?','salutare',['uscire','arrivare'],'Ada esce ma non saluta.');
+choice('Esclusive',2,'In «Omar uscì senza che Lia lo vedesse», chi non vede Omar?','Lia',['Omar','un soggetto non indicato'],'Lia è il soggetto della subordinata esplicita.');
+choice('Esclusive',3,'Quale gruppo contiene un predicato?','senza firmare',['senza firma','con attenzione'],'Firmare è un infinito; senza firma è un gruppo nominale.');
+choice('Esclusive',3,'In «Farò tutto tranne che rinunciare», la subordinata esprime soprattutto…','un’eccezione',['un’azione che non accompagna un’uscita','una causa'],'La rinuncia è il caso escluso dalla disponibilità generale.');
+exact('Esclusive','Trasforma salutiamo all’infinito: «Lia esce senza ___».',['salutare'],'Senza salutare indica l’azione non compiuta.');
+exact('Esclusive','Trasforma leggiamo all’infinito: «Lia consegna il foglio senza ___ le istruzioni».',['leggere'],'Lia consegna il foglio e non legge le istruzioni.');
+tokens('Esclusive','Seleziona la subordinata esclusiva.',['Lia','è','uscita','senza','salutare.'],[3,4],'Senza salutare indica il saluto che non accompagna l’uscita.');
+tokens('Esclusive','Seleziona la subordinata esclusiva.',['Ada','parte','senza','che','Lia','la','veda.'],[2,3,4,5,6],'Senza che Lia la veda esprime un fatto che non accompagna la partenza.');
+// Nuove modali in coda, senza rinumerare le attività precedenti.
+choice('Modali',2,'In «Ada spiega parlando lentamente», la subordinata indica soprattutto…','la maniera di spiegare',['la causa della spiegazione','il luogo della spiegazione'],'Parlando lentamente descrive il modo della spiegazione.');
+choice('Modali',2,'In «Lia esegue il lavoro come le hanno mostrato», la dipendente indica…','il modo di eseguire il lavoro',['lo scopo','la condizione'],'Il modello mostrato precisa la maniera di svolgere il lavoro.');
+choice('Modali',3,'In «Abbiamo trovato la differenza confrontando i dati», il gerundio indica soprattutto…','il mezzo della scoperta',['la maniera di parlare','una concessione'],'Il confronto è il procedimento usato per trovare la differenza.');
+choice('Modali',3,'Quale forma verbale compare in «come le hanno mostrato»?','indicativo passato prossimo',['infinito','gerundio'],'Hanno mostrato è un tempo composto dell’indicativo.');
+exact('Modali','Trasforma scandiamo al gerundio: «Ada spiega ___ lentamente le parole».',['scandendo'],'Scandendo introduce la maniera della spiegazione.');
+exact('Modali','Completa con il congiuntivo imperfetto di essere, terza persona singolare: «Cammina come se ___ su un palco».',['fosse'],'Fosse introduce un confronto con una situazione immaginata: la subordinata è detta anche comparativa ipotetica.');
+tokens('Modali','Seleziona la subordinata che descrive la maniera.',['Ada','spiega','scandendo','lentamente','le','parole.'],[2,3,4,5],'Scandendo lentamente le parole descrive la maniera di spiegare.');
+tokens('Modali','Seleziona la subordinata che indica il modello da seguire.',['Lia','lavora','come','le','hanno','mostrato.'],[2,3,4,5],'Come le hanno mostrato indica il modo indicato dal modello.');
+// Nuove comparative in coda, senza rinumerare gli ID precedenti.
+choice('Comparative',2,'In «La prova è più lunga di quanto pensassi», il confronto indica…','maggioranza',['minoranza','uguaglianza'],'La durata effettiva supera quella prevista.');
+choice('Comparative',2,'In «La prova è meno lunga di quanto pensassi», il confronto indica…','minoranza',['maggioranza','uguaglianza'],'La durata effettiva è inferiore a quella prevista.');
+choice('Comparative',3,'Quale gruppo contiene un predicato?','di quanto pensassi',['del precedente','di Ada'],'Pensassi è un verbo; gli altri gruppi sono nominali.');
+choice('Comparative',3,'In «Cammina come se fosse su un palco», il palco è presentato come…','una situazione immaginata',['un fatto necessariamente reale','un luogo di partenza'],'Come se fosse introduce una comparazione ipotetica.');
+exact('Comparative','Completa con il congiuntivo imperfetto di pensare, prima persona singolare: «La prova è più lunga di quanto ___».',['pensassi'],'Pensassi esprime il termine di confronto previsto.');
+exact('Comparative','Completa con il congiuntivo imperfetto di essere, terza persona singolare: «Cammina come se ___ su un palco».',['fosse'],'Fosse introduce un confronto con una situazione immaginata.');
+tokens('Comparative','Seleziona la subordinata comparativa.',['La','prova','è','più','lunga','di','quanto','pensassi.'],[5,6,7],'Di quanto pensassi esprime il secondo termine del confronto e contiene un verbo.');
+tokens('Comparative','Seleziona la subordinata comparativa.',['Il','lavoro','richiede','meno','tempo','di','quanto','credessi.'],[5,6,7],'Di quanto credessi esprime il secondo termine del confronto.');
 window.ATELIER_NEW_PERIODO_PRATICA=bank;
 })();

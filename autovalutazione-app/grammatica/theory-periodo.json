@@ -11,45 +11,57 @@
     "sections": [
       {
         "title": "Dal predicato alla proposizione",
-        "text": "Una proposizione è un gruppo di parole organizzato intorno a un predicato. Un periodo contiene una o più proposizioni e termina normalmente con un punto fermo, interrogativo o esclamativo. Cerca prima i nuclei verbali, senza contare semplicemente tutte le forme del verbo: un tempo composto, una forma passiva e un verbo servile con il suo infinito costituiscono normalmente un unico predicato.\n\nAnche il soggetto sottinteso appartiene alla proposizione. Gli infiniti delle subordinate, invece, possono formare un nuovo nucleo. Una freccia di dipendenza parte dalla reggente e raggiunge la proposizione che ne precisa o completa il contenuto.",
+        "text": "Il periodo può essere formato da una o più proposizioni. Per analizzarlo, cerca prima i predicati e dividi le proposizioni, poi osserva i rapporti che le collegano.\n\nUn tempo composto costituisce un solo predicato: «ha cucito». Anche una forma passiva come «è stata cucita» e un gruppo con un servile come «deve cucire» si considerano normalmente un unico predicato nell’analisi scolastica. Le forme verbali non vanno contate meccanicamente, parola per parola.",
         "examples": [
           {
-            "sentence": "La classe ha preparato il modello.",
-            "explanation": "Ha preparato è un solo predicato: il periodo contiene una proposizione."
+            "sentence": "La sarta ha tagliato la stoffa e ha preparato le asole.",
+            "explanation": "Ha tagliato e ha preparato sono due predicati: il periodo contiene due proposizioni."
           },
           {
-            "sentence": "Possiamo iniziare a cucire.",
-            "explanation": "Possiamo iniziare a cucire forma qui una catena verbale servile e fraseologica: non si contano tre proposizioni."
+            "sentence": "La sarta deve cucire la gonna.",
+            "explanation": "Deve cucire forma un unico gruppo verbale con il servile deve."
           }
         ]
       },
       {
-        "title": "Un rapporto sullo stesso piano",
-        "text": "La coordinazione collega proposizioni dello stesso livello sintattico. Può unire una principale a una coordinata, oppure due subordinate che dipendono dalla stessa reggente.\n\nSi realizza con congiunzioni come e, ma, oppure; può anche affidarsi alla sola punteggiatura. Il rapporto sullo stesso piano non significa che le informazioni abbiano identica importanza comunicativa. Per riconoscerlo, osserva se il secondo segmento aggiunge, contrappone o collega un contenuto senza svolgere una funzione dipendente dal primo.",
+        "title": "La principale e le coordinate",
+        "text": "La principale è una proposizione sintatticamente indipendente. Può reggere altre proposizioni: «La sarta cuce perché il modello sia pronto». Per capire la struttura, individua prima la principale, poi chiediti come si collegano le altre parti.\n\nLa coordinazione collega proposizioni sullo stesso piano. Una coordinata può affiancare la principale oppure una subordinata; la relazione si può esprimere con congiunzioni come e, ma, oppure, o attraverso la punteggiatura.",
         "examples": [
           {
-            "sentence": "La sarta taglia e l’allieva imbastisce.",
-            "explanation": "La seconda proposizione è coordinata copulativa alla principale: i due predicati hanno soggetti diversi."
+            "sentence": "La sarta disegna il modello e sceglie la stoffa.",
+            "explanation": "La prima proposizione è principale; e sceglie la stoffa è coordinata alla principale."
+          },
+          {
+            "sentence": "Vado in laboratorio perché devo cucire e devo stirare.",
+            "explanation": "Le due proposizioni introdotte da perché e da e sono coordinate fra loro e dipendono dalla principale."
           }
         ]
       },
       {
-        "title": "Un rapporto di dipendenza",
-        "text": "La subordinazione collega una proposizione a un’altra dalla quale dipende. La subordinata può indicare tempo, causa, scopo oppure completare un verbo o un nome.\n\nLa principale non dipende sintatticamente da altre proposizioni; la reggente è invece qualunque proposizione da cui ne dipende una seconda. Una subordinata può quindi essere anche reggente. Non cercare la principale soltanto all’inizio: una dipendente può precederla, seguirla o inserirsi al suo interno, secondo l’organizzazione del messaggio.",
+        "title": "La subordinata e i gradi",
+        "text": "Una subordinata dipende da un’altra proposizione, chiamata reggente. Se dipende direttamente dalla principale, è di primo grado; se dipende da una subordinata di primo grado, è di secondo grado. Segui i legami effettivi: la posizione nella frase da sola non determina il grado.\n\nUna subordinata esplicita ha un verbo di modo finito, come indicativo o congiuntivo; una implicita usa un modo indefinito, come infinito, gerundio o participio.",
         "examples": [
           {
-            "sentence": "Quando la colla asciuga, togliamo i morsetti.",
-            "explanation": "Togliamo i morsetti è la principale; la temporale la precede e ne precisa il momento."
+            "sentence": "Studio perché voglio capire.",
+            "explanation": "Perché voglio capire dipende dalla principale studio: è una causale esplicita di primo grado."
+          },
+          {
+            "sentence": "Studio per capire la regola che hai spiegato.",
+            "explanation": "Per capire la regola dipende da studio; che hai spiegato precisa regola e dipende dalla subordinata precedente."
           }
         ]
       },
       {
-        "title": "Costruire uno schema leggibile",
-        "text": "Dopo la divisione, riscrivi ogni proposizione con le parole che le appartengono, compresi i collegamenti. Segna la principale come punto di partenza e usa una linea orizzontale per la coordinazione, una linea di dipendenza per la subordinazione.\n\nChiediti sempre da quale proposizione dipenda ciascun segmento. Le domande quando, perché, a quale scopo aiutano, ma vanno controllate sul significato. Uno stesso periodo può contenere insieme entrambi i rapporti e più livelli di dipendenza.",
+        "title": "Costruire uno schema",
+        "text": "Dopo aver individuato i predicati, separa le proposizioni e cerca la principale. Collega ogni coordinata alla proposizione sullo stesso piano; collega ogni subordinata alla sua reggente. Infine indica il grado e, quando richiesto, il tipo e la forma.\n\nNon ogni parola che introduce una proposizione basta da sola a classificarla: «mentre» può indicare tempo oppure contrasto. Leggi il rapporto di significato nel periodo completo.",
         "examples": [
           {
-            "sentence": "Penso che Luca sappia dove abita Marta.",
-            "explanation": "Penso è principale; che Luca sappia è dipendente di primo grado e regge dove abita Marta, di secondo grado."
+            "sentence": "Quando arriva il tessuto, la sarta controlla la qualità.",
+            "explanation": "La principale è la sarta controlla la qualità; quando arriva il tessuto è una temporale che dipende da essa."
+          },
+          {
+            "sentence": "La sarta taglia la stoffa e prepara le asole perché la consegna è vicina.",
+            "explanation": "La causale può riferirsi all’azione espressa dalla coordinata o all’intera situazione: il contesto aiuta a precisare il legame."
           }
         ]
       },
@@ -69,27 +81,27 @@
       }
     ],
     "diagram": {
-      "title": "I legami del periodo",
+      "title": "La mappa del periodo",
       "steps": [
         {
-          "label": "Un nucleo",
-          "detail": "Ha cucito: ausiliare e participio formano un solo predicato."
+          "label": "Predicati",
+          "detail": "Individua i gruppi verbali e separa le proposizioni."
         },
         {
           "label": "Principale",
-          "detail": "Non dipende da un’altra proposizione."
+          "detail": "È sintatticamente indipendente e può reggere altre proposizioni."
         },
         {
-          "label": "Coordinata",
-          "detail": "Sta sullo stesso piano della proposizione a cui si collega: e, ma, oppure."
+          "label": "Coordinazione",
+          "detail": "Collega proposizioni sullo stesso piano, anche subordinate fra loro."
         },
         {
-          "label": "Subordinata",
-          "detail": "Dipende da una reggente: quando arrivi, perché piove, per capire."
+          "label": "Subordinazione",
+          "detail": "Una proposizione dipende da una reggente; segui il legame per stabilire il grado."
         },
         {
-          "label": "Più gradi",
-          "detail": "Una subordinata può reggerne un’altra: penso → che sappia → dove andare."
+          "label": "Forma",
+          "detail": "Una subordinata può essere esplicita o implicita, secondo il modo del verbo."
         }
       ]
     },
@@ -199,7 +211,7 @@
     "sections": [
       {
         "title": "Una proposizione e il suo nucleo",
-        "text": "La proposizione contiene un predicato e gli elementi che si organizzano intorno a esso. Può avere un soggetto espresso oppure sottinteso; può anche essere impersonale. Per dividerla dalle altre proposizioni individua i nuclei verbali e i loro argomenti.\n\nNon separare un ausiliare dal participio, né il verbo essere dal nome del predicato. Una parola con forma verbale può inoltre essere usata come nome o aggettivo: in quel caso non introduce automaticamente una nuova proposizione. Negli esercizi sottolinea prima il predicato completo e ricomponi poi le parole della principale eventualmente separate.",
+        "text": "La proposizione contiene un predicato e gli elementi che si organizzano intorno a esso. Può avere un soggetto espresso oppure sottinteso; può anche essere impersonale. Per dividerla dalle altre proposizioni individua i nuclei verbali e i loro argomenti.\n\nNon separare un ausiliare dal participio, né il verbo essere dal nome del predicato. Una parola con forma verbale può inoltre essere usata come nome o aggettivo: in quel caso non introduce automaticamente una nuova proposizione. Negli esercizi sottolinea prima il predicato completo e ricomponi poi le parole della principale eventualmente separate.\n\nIn «Quando il tessuto arriva, la sarta controlla la misura», «la sarta controlla la misura» è la principale; «quando il tessuto arriva» dipende da essa. Una reggente può essere anche una subordinata: principale e reggente indicano ruoli diversi.",
         "examples": [
           {
             "sentence": "Gli allievi hanno finito.",
@@ -265,7 +277,7 @@
       "steps": [
         {
           "label": "Predicato",
-          "detail": "Un tempo composto o una catena servile conta normalmente come un solo nucleo."
+          "detail": "Quando il tessuto arriva → subordinata; la sarta controlla la misura → principale."
         },
         {
           "label": "Autonomia",
@@ -387,45 +399,57 @@
     "sections": [
       {
         "title": "Che cosa collega la coordinazione",
-        "text": "La coordinazione unisce elementi con la stessa funzione o proposizioni dello stesso livello. Prima di parlare di proposizioni coordinate verifica che ci siano due predicati: in ago e filo sono coordinati due nomi, non due proposizioni. Il soggetto della seconda proposizione può essere sottinteso.\n\nLa coordinazione può collegare una proposizione alla principale, ma anche due dipendenti fra loro. In quest’ultimo caso rimangono entrambe subordinate rispetto alla reggente e mantengono il proprio grado di dipendenza. Quando il soggetto non viene ripetuto, lo recuperi dalla prima proposizione senza cancellare il nuovo predicato.",
+        "text": "La coordinazione collega proposizioni sullo stesso piano sintattico. Una coordinata può affiancare una principale: «Lia disegna e Marta taglia». Può anche affiancare una subordinata: «So che Lia disegna e che Marta taglia».\n\nPer riconoscerla, individua i predicati, separa le proposizioni e cerca quella a cui la coordinata si collega. Non basta trovare la parola e: può collegare anche due nomi senza introdurre una nuova proposizione.",
         "examples": [
           {
-            "sentence": "Luca disegna e Sara cuce.",
-            "explanation": "E collega due proposizioni con predicati e soggetti distinti."
+            "sentence": "La sarta disegna e taglia la stoffa.",
+            "explanation": "Disegna è la principale; e taglia la stoffa è coordinata alla principale."
           },
           {
-            "sentence": "Luca usa ago e filo.",
-            "explanation": "E collega due nomi; il predicato è uno e la proposizione è una."
+            "sentence": "So che Lia disegna e che Marta taglia.",
+            "explanation": "Le due proposizioni introdotte da che sono coordinate fra loro e dipendono da so."
           }
         ]
       },
       {
         "title": "Aggiungere, contrapporre, scegliere",
-        "text": "Le copulative aggiungono informazioni: e ha valore affermativo, né collega elementi negativi. Le avversative introducono un contrasto o una correzione, mediante ma, però, tuttavia, invece. Le disgiuntive presentano alternative, con o, oppure, altrimenti.\n\nLa scelta dipende da ciò che vuoi comunicare, non dalla lunghezza delle proposizioni. Alcune parole assumono sfumature diverse nel contesto: e può suggerire una conseguenza, pur restando formalmente una congiunzione copulativa. Nell’analisi distingui il collegamento grammaticale dall’effetto complessivo del messaggio.",
+        "text": "Una coordinata copulativa aggiunge un’informazione: «disegna e taglia». Una avversativa esprime contrasto: «il tessuto è leggero, ma è resistente». Una disgiuntiva presenta un’alternativa: «scegli il lino oppure prova il cotone».\n\nLa classificazione dipende dalla relazione tra proposizioni, non soltanto dalla presenza di una parola isolata.",
         "examples": [
           {
-            "sentence": "Il pannello è leggero, ma resiste al carico.",
-            "explanation": "La coordinata è avversativa: contrasta un’aspettativa legata alla leggerezza."
+            "sentence": "Il tessuto è leggero, ma è resistente.",
+            "explanation": "Ma introduce una coordinata avversativa rispetto alla prima proposizione."
+          },
+          {
+            "sentence": "Scegli il lino oppure prova il cotone.",
+            "explanation": "Oppure introduce una coordinata disgiuntiva: presenta un’alternativa."
           }
         ]
       },
       {
         "title": "Spiegare, concludere, distribuire",
-        "text": "Le esplicative o dichiarative chiariscono una precedente affermazione, con cioè, infatti, ossia. Le conclusive presentano una conclusione, con dunque, quindi, perciò.\n\nLe correlative distribuiscono il collegamento in due parti: sia… sia, né… né, o… o, non solo… ma anche. Le etichette dichiarativa e esplicativa, riferite alle coordinate, non vanno confuse con la subordinata dichiarativa che precisa un nome. Per scegliere il tipo leggi sempre entrambe le proposizioni e riconosci quale operazione logica svolge la seconda.",
+        "text": "Una coordinata può chiarire un’informazione precedente, spesso con cioè o infatti; può esprimere una conclusione con quindi o perciò; può distribuire o mettere in relazione elementi attraverso espressioni correlative come «non solo... ma anche» e «ora... ora».\n\nConfronta la coordinata conclusiva con una subordinata consecutiva: «piove, perciò resto» collega due proposizioni sullo stesso piano; «piove così forte che resto» presenta una consecutiva dipendente.",
         "examples": [
           {
-            "sentence": "La colla è terminata, quindi interrompiamo il lavoro.",
-            "explanation": "Quindi presenta la decisione come conclusione tratta dalla prima informazione."
+            "sentence": "Piove, perciò resto in laboratorio.",
+            "explanation": "Perciò introduce una coordinata conclusiva."
+          },
+          {
+            "sentence": "Piove così forte che resto in laboratorio.",
+            "explanation": "Che resto dipende dalla costruzione così forte: è una consecutiva."
           }
         ]
       },
       {
         "title": "Congiunzioni e punteggiatura",
-        "text": "La coordinazione con una congiunzione si chiama per sindeto; quella realizzata senza congiunzioni, attraverso virgola, punto e virgola o due punti, si chiama per asindeto. La punteggiatura da sola non garantisce però che esista una coordinazione: occorre guardare la costruzione del periodo.\n\nSe due subordinate sono coordinate, la congiunzione subordinante può essere ripetuta oppure rimanere sottintesa nella seconda. Nello schema disponile sullo stesso livello, mantenendo il legame comune con la loro reggente.",
+        "text": "La coordinazione può essere espressa da una congiunzione oppure dalla punteggiatura, senza congiunzione: «prepara il modello, taglia la stoffa, cuce». Quest’ultimo collegamento è detto per asindeto o giustapposizione. La ripetizione di una congiunzione è chiamata polisindeto.\n\nPer analizzare la struttura, controlla il contesto e il rapporto di senso: la sola virgola non permette sempre di attribuire con certezza un tipo alla relazione.",
         "examples": [
           {
-            "sentence": "Credo che il tavolo sia stabile e che il piano sia uniforme.",
-            "explanation": "Le due oggettive sono coordinate fra loro e dipendono entrambe da Credo."
+            "sentence": "Lia prepara il modello, taglia la stoffa, cuce.",
+            "explanation": "Le proposizioni sono accostate senza congiunzioni: coordinazione per asindeto."
+          },
+          {
+            "sentence": "Lia disegna e taglia e cuce.",
+            "explanation": "La ripetizione di e realizza un polisindeto."
           }
         ]
       },
@@ -445,27 +469,27 @@
       }
     ],
     "diagram": {
-      "title": "Proposizioni sullo stesso piano",
+      "title": "La mappa delle coordinate",
       "steps": [
         {
-          "label": "Aggiunta o scelta",
-          "detail": "E, né: copulative. O, oppure: disgiuntive."
+          "label": "Stesso piano",
+          "detail": "Una coordinata si collega a una principale o a un’altra subordinata sullo stesso piano."
         },
         {
-          "label": "Contrasto",
-          "detail": "Ma, però, tuttavia: avversative."
+          "label": "Aggiunta o contrasto",
+          "detail": "E può aggiungere; ma può contrapporre."
         },
         {
-          "label": "Spiegazione o conclusione",
-          "detail": "Infatti, cioè: esplicative. Quindi, dunque: conclusive."
+          "label": "Alternativa o conclusione",
+          "detail": "Oppure presenta un’alternativa; perciò può introdurre una conclusione."
         },
         {
-          "label": "Correlazione",
-          "detail": "Sia… sia, o… o, non solo… ma anche distribuiscono il collegamento."
+          "label": "Senza congiunzione",
+          "detail": "L’asindeto accosta proposizioni tramite la punteggiatura."
         },
         {
-          "label": "Stesso livello",
-          "detail": "Anche due subordinate possono essere coordinate; senza congiunzioni si ha asindeto."
+          "label": "Rapporto",
+          "detail": "Per classificare una coordinata, individua la proposizione a cui si collega e il senso del legame."
         }
       ]
     },
@@ -575,7 +599,7 @@
     "sections": [
       {
         "title": "Dipendere da una proposizione",
-        "text": "Una subordinata svolge una funzione rispetto a una proposizione reggente: ne completa un elemento oppure aggiunge un’informazione di tempo, causa, scopo e così via. La dipendenza può essere segnalata da una congiunzione, da un pronome relativo o da una costruzione con infinito, participio o gerundio.\n\nPer individuarla non basta cercare una parola introduttiva: ricostruisci il significato e il collegamento. Una dipendente può stare prima o dopo la reggente, e può anche interromperne la sequenza. Scrivere accanto a ogni dipendente il nome della sua reggente rende visibili i passaggi della struttura.",
+        "text": "Una subordinata svolge una funzione rispetto a una proposizione reggente: ne completa un elemento oppure aggiunge un’informazione di tempo, causa, scopo e così via. La dipendenza può essere segnalata da una congiunzione, da un pronome relativo o da una costruzione con infinito, participio o gerundio.\n\nPer individuarla non basta cercare una parola introduttiva: ricostruisci il significato e il collegamento. Una dipendente può stare prima o dopo la reggente, e può anche interromperne la sequenza. Scrivere accanto a ogni dipendente il nome della sua reggente rende visibili i passaggi della struttura.\n\nIn «So che Lea ha scelto la stoffa che useremo», «che Lea ha scelto la stoffa» dipende da «so» ed è di primo grado; «che useremo» dipende dal nome stoffa nella subordinata ed è di secondo grado. Disegna le frecce a partire dalla dipendenza, non dall’ordine dei segmenti.",
         "examples": [
           {
             "sentence": "Quando suona la campanella, usciamo.",
@@ -623,7 +647,7 @@
       "steps": [
         {
           "label": "Principale",
-          "detail": "Non dipende da altre proposizioni."
+          "detail": "So → che Lea ha scelto la stoffa → che useremo: primo e secondo grado."
         },
         {
           "label": "Primo grado",
@@ -749,7 +773,7 @@
     "sections": [
       {
         "title": "La forma esplicita",
-        "text": "Una subordinata esplicita ha il verbo in un modo finito: indicativo, congiuntivo o condizionale. Persona e numero aiutano a individuare il soggetto, che può comunque essere sottinteso. La proposizione è introdotta spesso da una congiunzione, da un pronome o da un avverbio.\n\nEsplicita non significa che tutte le parole siano espresse, né che il messaggio sia necessariamente più chiaro: il termine riguarda la forma verbale. La funzione, come causale o finale, richiede un’analisi separata del significato. Nell’analisi indica separatamente forma e funzione: per esempio causale implicita, finale esplicita oppure temporale implicita.",
+        "text": "Una subordinata esplicita ha il verbo in un modo finito: indicativo, congiuntivo o condizionale. Persona e numero aiutano a individuare il soggetto, che può comunque essere sottinteso. La proposizione è introdotta spesso da una congiunzione, da un pronome o da un avverbio.\n\nEsplicita non significa che tutte le parole siano espresse, né che il messaggio sia necessariamente più chiaro: il termine riguarda la forma verbale. La funzione, come causale o finale, richiede un’analisi separata del significato. Nell’analisi indica separatamente forma e funzione: per esempio causale implicita, finale esplicita oppure temporale implicita.\n\nConfronta «Quando la sarta ha controllato le misure, taglia la stoffa» e «Dopo aver controllato le misure, la sarta taglia la stoffa». La prima dipendente usa un modo finito; la seconda usa l’infinito passato e il suo soggetto si ricava dal contesto. Il rapporto di significato e i tempi vanno conservati quando si trasforma una frase.",
         "examples": [
           {
             "sentence": "Credo che Elena abbia finito.",
@@ -797,7 +821,7 @@
       "steps": [
         {
           "label": "Esplicita",
-          "detail": "Indicativo, congiuntivo o condizionale: che lavori, se verrebbe."
+          "detail": "Esplicita: quando ha controllato; implicita: dopo aver controllato."
         },
         {
           "label": "Implicita",
@@ -922,72 +946,84 @@
     ],
     "sections": [
       {
-        "title": "Una funzione necessaria al contenuto",
-        "text": "Le completive, dette anche sostantive, svolgono funzioni simili a quelle di un nome: possono essere soggetto, oggetto o precisazione di un elemento della reggente. Non esprimono semplicemente una circostanza, come il momento o la causa.\n\nPer riconoscerle domanda quale posto occupino nella costruzione: che cosa è necessario, che cosa penso, quale contenuto ha una certezza. La parola che non basta per classificarle, perché introduce anche altre subordinate ed è inoltre un pronome nelle relative. La sostituzione con un nome è una prova di funzione, da verificare nella frase completa.",
+        "title": "Una proposizione che completa",
+        "text": "Le subordinate completive completano il significato di una parola o di una costruzione della reggente. Comprendono, secondo le classificazioni scolastiche, soggettive, oggettive, dichiarative e interrogative indirette.\n\nPer analizzarle individua il verbo della reggente, la subordinata e il rapporto che le lega. In alcuni casi puoi sostituire temporaneamente la subordinata con «questo» o con un nome: la prova è un aiuto, da controllare sul significato.",
         "examples": [
           {
-            "sentence": "È necessario che tutti ascoltino.",
-            "explanation": "Che tutti ascoltino svolge la funzione di soggetto: ciò che è necessario è l’ascolto di tutti."
+            "sentence": "Spero che il tessuto arrivi.",
+            "explanation": "Che il tessuto arrivi completa il significato di spero."
           },
           {
-            "sentence": "Penso che tutti ascoltino.",
-            "explanation": "Che tutti ascoltino esprime ciò che penso: è una completiva oggettiva."
+            "sentence": "È necessario che il tessuto arrivi.",
+            "explanation": "Che il tessuto arrivi completa la costruzione è necessario."
           }
         ]
       },
       {
         "title": "La soggettiva",
-        "text": "La soggettiva fa da soggetto alla reggente. Compare frequentemente con verbi impersonali, espressioni con si impersonale e costruzioni come è utile, è probabile, sembra opportuno. Può essere esplicita, spesso con che e congiuntivo, oppure implicita con l’infinito, talvolta preceduto da di.\n\nLa forma dipende dalla reggente e dal valore comunicativo. Per controllare la funzione sostituisci la subordinata con un nome o con ciò: È utile ciò, cioè questo comportamento. L’ordine delle parole non decide la funzione.",
+        "text": "La subordinata soggettiva svolge la funzione di soggetto rispetto alla reggente: «è necessario che Lia controlli» può essere confrontato con «è necessario questo controllo». Dipende spesso da costruzioni impersonali come è necessario, occorre, sembra.\n\nPuò essere esplicita, con un modo finito («è necessario che controlli»), oppure implicita, spesso con l’infinito («è necessario controllare»). Non basta cercare una sola parola: ricostruisci l’intera costruzione.",
         "examples": [
           {
-            "sentence": "È utile controllare le misure.",
-            "explanation": "Controllare le misure è soggettiva implicita: il controllo è ciò che risulta utile."
+            "sentence": "È necessario che Lia controlli le misure.",
+            "explanation": "Che Lia controlli le misure è soggettiva esplicita."
+          },
+          {
+            "sentence": "È necessario controllare le misure.",
+            "explanation": "Controllare le misure è soggettiva implicita all’infinito."
           }
         ]
       },
       {
         "title": "L’oggettiva",
-        "text": "L’oggettiva esprime l’oggetto del pensiero, dell’affermazione, della percezione o della volontà indicati dal verbo reggente. L’esplicita è spesso introdotta da che; l’implicita usa l’infinito, frequentemente preceduto da di.\n\nLa coincidenza del soggetto favorisce l’infinito, ma la costruzione effettiva dipende dal verbo. L’indicativo presenta generalmente un contenuto come asserito, il congiuntivo può accompagnare opinione, dubbio o volontà: non scegliere il modo con una formula unica, ignorando verbo, registro e intenzione del parlante.",
+        "text": "La subordinata oggettiva completa un verbo della reggente con una funzione paragonabile a quella dell’oggetto: «Lia dice che il modello è pronto». La reggente ha un soggetto proprio, Lia; la subordinata esprime ciò che Lia dice.\n\nPuò essere esplicita con che e un modo finito («spero che arrivi») oppure implicita con l’infinito, spesso introdotto da di («spero di arrivare»). La scelta del modo dipende dalla costruzione e dal significato.",
         "examples": [
           {
-            "sentence": "La docente desidera che il gruppo controlli le misure.",
-            "explanation": "Che il gruppo controlli le misure è oggettiva esplicita; il congiuntivo è coerente con il desiderio."
+            "sentence": "Lia dice che il modello è pronto.",
+            "explanation": "Che il modello è pronto è un’oggettiva esplicita dipendente da dice."
+          },
+          {
+            "sentence": "Lia spera di finire in tempo.",
+            "explanation": "Di finire in tempo è un’oggettiva implicita dipendente da spera."
           }
         ]
       },
       {
         "title": "Dichiarative e interrogative indirette",
-        "text": "La dichiarativa precisa il contenuto di un nome, aggettivo o pronome presente nella reggente: certezza, timore, questo. Non è l’oggetto direttamente richiesto dal verbo.\n\nNell’analisi scolastica si distinguono inoltre le interrogative indirette, che riportano una domanda o un dubbio e possono avere funzione completiva. Confronta Credo che arriverà, Ho la certezza che arriverà e Non so se arriverà. Nel primo caso il contenuto dipende dal verbo, nel secondo precisa certezza, nel terzo conserva una domanda alla quale manca risposta.",
+        "text": "Una dichiarativa chiarisce il contenuto di un nome o di un’espressione: «ho una speranza: che il modello sia pronto». Un’interrogativa indiretta esprime una domanda all’interno di un’altra proposizione: «mi chiedo quando arriverà».\n\nConfronta «so che arriva» e «non so quando arriva»: nella seconda frase quando significa «in quale momento». Le grammatiche possono raggruppare le completive con criteri diversi; indica la relazione che riconosci.",
         "examples": [
           {
-            "sentence": "Ho la certezza che il telaio regga.",
-            "explanation": "La dichiarativa precisa il nome certezza: non va chiamata oggettiva soltanto perché è introdotta da che."
+            "sentence": "Ho una speranza: che il modello sia pronto.",
+            "explanation": "Che il modello sia pronto chiarisce il contenuto della speranza."
+          },
+          {
+            "sentence": "Mi chiedo quando arriverà il tessuto.",
+            "explanation": "Quando arriverà il tessuto è un’interrogativa indiretta."
           }
         ]
       }
     ],
     "diagram": {
-      "title": "Tre funzioni del contenuto",
+      "title": "La mappa delle completive",
       "steps": [
         {
+          "label": "Funzione",
+          "detail": "Completano il significato di una costruzione nella reggente."
+        },
+        {
           "label": "Soggettiva",
-          "detail": "È utile che ascoltiate: il contenuto fa da soggetto."
+          "detail": "Svolge funzione di soggetto: è necessario che arrivi."
         },
         {
           "label": "Oggettiva",
-          "detail": "Penso che ascoltiate: il contenuto completa il verbo come oggetto."
+          "detail": "Completa un verbo con funzione paragonabile all’oggetto: spero che arrivi."
         },
         {
           "label": "Dichiarativa",
-          "detail": "Ho la speranza che ascoltiate: il contenuto precisa speranza."
+          "detail": "Chiarisce il contenuto di un nome o di un’espressione."
         },
         {
-          "label": "Domanda riportata",
-          "detail": "Non so se ascoltiate: interrogativa indiretta."
-        },
-        {
-          "label": "Forma",
-          "detail": "Che con modo finito; infinito nelle costruzioni che lo ammettono."
+          "label": "Interrogativa indiretta",
+          "detail": "Esprime una domanda nella frase: mi chiedo quando arriverà."
         }
       ]
     },
@@ -1096,46 +1132,58 @@
     ],
     "sections": [
       {
-        "title": "Due lavori per un pronome",
-        "text": "La relativa precisa un nome o un pronome della reggente, chiamato antecedente. È introdotta da pronomi come che, cui, il quale oppure da avverbi relativi come dove, quando hanno un antecedente di luogo o di tempo adatto.\n\nIl pronome svolge due lavori: collega le proposizioni e sostituisce l’antecedente dentro la subordinata. Per individuarne la funzione riscrivi mentalmente la dipendente ripetendo quel nome. Che relativo può essere soggetto o complemento oggetto; per altre funzioni servono forme appropriate.",
+        "title": "Una proposizione legata a un antecedente",
+        "text": "La subordinata relativa precisa o aggiunge informazioni a un nome o a un pronome, detto antecedente. In «la sarta che disegna il modello lavora qui», la relativa «che disegna il modello» si riferisce a sarta.\n\nIl relativo collega le proposizioni e svolge una funzione nella relativa. Per riconoscerla, individua l’antecedente e ricostruisci la proposizione con il nome al posto del relativo.",
         "examples": [
           {
-            "sentence": "Il mobile che vedi è nuovo.",
-            "explanation": "Che riprende il mobile ed è oggetto di vedi: tu vedi il mobile."
+            "sentence": "La sarta che disegna lavora qui.",
+            "explanation": "Che riprende sarta ed è soggetto di disegna: la sarta disegna."
           },
           {
-            "sentence": "Il mobile che occupa l’angolo è nuovo.",
-            "explanation": "Che riprende il mobile ed è soggetto di occupa."
+            "sentence": "Il modello che la sarta disegna è pronto.",
+            "explanation": "Che riprende modello ed è oggetto di disegna: la sarta disegna il modello."
           }
         ]
       },
       {
-        "title": "Cui, il quale e l’antecedente",
-        "text": "Cui è invariabile e si combina con le preposizioni richieste dal verbo o dal rapporto espresso: a cui, di cui, con cui. Il quale concorda invece con l’antecedente in genere e numero e aiuta quando il riferimento è poco chiaro.\n\nLa costruzione il cui indica un rapporto di possesso e l’articolo concorda con il nome che segue. Non scegliere una preposizione per abitudine: ricostruisci la frase semplice e conserva la reggenza, per esempio collaborare con qualcuno o affidarsi a qualcuno.",
+        "title": "Che, cui, il quale e dove",
+        "text": "Che è invariabile e, come relativo, può essere soggetto o oggetto nella relativa. Cui è invariabile e introduce complementi indiretti, spesso accompagnato da una preposizione: «la persona a cui scrivo», «il progetto di cui parlo».\n\nIl quale, la quale, i quali, le quali variano in genere e numero e possono comparire con preposizioni: «il progetto del quale parlo». Dove può introdurre una relativa riprendendo un luogo espresso: «il laboratorio dove lavoro».",
         "examples": [
           {
-            "sentence": "La compagna con cui lavoro è precisa.",
-            "explanation": "Con cui riprende la compagna; la preposizione dipende da lavoro con la compagna."
+            "sentence": "La persona a cui scrivo arriva oggi.",
+            "explanation": "Cui riprende persona; a cui dipende dalla costruzione scrivere a qualcuno."
+          },
+          {
+            "sentence": "Il laboratorio dove lavoro è luminoso.",
+            "explanation": "Dove riprende laboratorio e introduce una relativa riferita al luogo."
           }
         ]
       },
       {
         "title": "Restringere o aggiungere informazioni",
-        "text": "Una relativa restrittiva serve a identificare un gruppo o un referente fra più possibili: la sua eliminazione cambia l’estensione del nome. Una relativa esplicativa aggiunge invece un’informazione su un referente già individuato ed è normalmente isolata da virgole.\n\nLa differenza modifica il messaggio e non è soltanto una pausa di lettura. Per interpretarla considera il contesto: Gli allievi che hanno finito escono seleziona alcuni allievi; con le virgole si presenta invece l’intero gruppo come già pronto a uscire.",
+        "text": "Una relativa può individuare un gruppo all’interno di un insieme: «gli abiti che sono pronti partono oggi» seleziona gli abiti pronti. In un altro contesto può aggiungere un’informazione a un referente già individuato: «gli abiti, che sono pronti, partono oggi».\n\nNello scritto la punteggiatura aiuta a distinguere questi valori. Le virgole segnalano spesso una relativa aggiuntiva; nella lettura conta il rapporto con l’antecedente e con il contesto.",
         "examples": [
           {
-            "sentence": "Gli strumenti, che sono stati controllati, sono pronti.",
-            "explanation": "La relativa esplicativa aggiunge che tutti gli strumenti di cui si parla sono stati controllati."
+            "sentence": "I campioni che sono asciutti sono sul tavolo.",
+            "explanation": "La relativa individua i campioni asciutti, distinguendoli dagli altri."
+          },
+          {
+            "sentence": "I campioni, che sono asciutti, sono sul tavolo.",
+            "explanation": "La relativa aggiunge l’informazione che i campioni sono asciutti."
           }
         ]
       },
       {
         "title": "Forme implicite e valori particolari",
-        "text": "La relativa esplicita usa normalmente l’indicativo per presentare un fatto; il congiuntivo può esprimere ricerca, possibilità o qualità desiderata. Esistono relative implicite con da e infinito, o altre costruzioni infinitive e participiali.\n\nNon tutte le grammatiche delimitano allo stesso modo i participi con funzione di attributo: segui il contesto dell’analisi. Relative come Cerco qualcuno che mi aiuti assumono anche una sfumatura finale. Chi, chiunque e quanto possono fondere antecedente e relativo: chi lavora equivale a colui che lavora.",
+        "text": "Una relativa esplicita usa un verbo di modo finito: «l’abito che ho cucito». Alcune relative possono avere una forma implicita: «l’abito da cucire» può equivalere a «l’abito che deve essere cucito»; «gli abiti cuciti in laboratorio» può precisare gli abiti attraverso un participio.\n\nIn certi contesti una relativa può esprimere anche una sfumatura di causa, scopo o altra circostanza. La parafrasi aiuta a interpretarla, senza cancellare il suo legame con l’antecedente.",
         "examples": [
           {
-            "sentence": "Cerco un tessuto che resista al calore.",
-            "explanation": "Che resista è relativa al congiuntivo: descrive una proprietà richiesta, senza affermare che il tessuto sia già stato trovato."
+            "sentence": "Cerco una persona che mi aiuti.",
+            "explanation": "La relativa precisa persona e può esprimere una sfumatura di scopo."
+          },
+          {
+            "sentence": "Gli abiti cuciti in laboratorio sono pronti.",
+            "explanation": "Cuciti in laboratorio precisa abiti e può essere ricondotto a una relativa implicita."
           }
         ]
       },
@@ -1167,27 +1215,27 @@
       }
     ],
     "diagram": {
-      "title": "Un nome ripreso nella dipendente",
+      "title": "La mappa delle relative",
       "steps": [
         {
           "label": "Antecedente",
-          "detail": "Il nome o pronome precisato: il mobile che vedi."
+          "detail": "Cerca il nome o il pronome che la relativa precisa."
         },
         {
-          "label": "Pronome",
-          "detail": "Che può essere soggetto o oggetto; cui e il quale ammettono le preposizioni richieste."
+          "label": "Collegamento",
+          "detail": "Che, cui, il quale e dove possono introdurre una relativa."
         },
         {
-          "label": "Restrittiva",
-          "detail": "Seleziona quali elementi: gli allievi che hanno finito."
+          "label": "Funzione",
+          "detail": "Ricostruisci la relativa: che può essere soggetto o oggetto."
         },
         {
-          "label": "Esplicativa",
-          "detail": "Aggiunge informazioni e si isola con virgole."
+          "label": "Valore",
+          "detail": "La relativa può selezionare un gruppo o aggiungere un’informazione."
         },
         {
-          "label": "Altre forme",
-          "detail": "Un lavoro da finire: implicita. Chi lavora: chi equivale a colui che."
+          "label": "Forma",
+          "detail": "Può essere esplicita o, in alcune costruzioni, implicita."
         }
       ]
     },
@@ -1296,72 +1344,84 @@
     ],
     "sections": [
       {
-        "title": "Il motivo che spiega un fatto",
-        "text": "La subordinata causale esprime il motivo per cui avviene quanto è detto nella reggente. Risponde alla domanda per quale ragione, ma la risposta deve essere coerente con il contesto.\n\nLa causa è presentata come spiegazione del fatto, mentre lo scopo è un risultato cercato. La causale può precedere la reggente, soprattutto quando introduce una situazione già nota, oppure seguirla quando offre una spiegazione nuova. In entrambe le posizioni il legame rimane quello fra un fatto e la sua motivazione.",
+        "title": "Il motivo di un fatto",
+        "text": "La subordinata causale esprime la causa o il motivo di ciò che è detto nella reggente. In «resto perché piove», la pioggia spiega il motivo per cui resto. Per riconoscerla, individua i predicati e chiediti quale parte risponde a «per quale motivo?».\n\nLa causale può precedere o seguire la reggente: «Poiché piove, resto» e «Resto perché piove». La scelta può dare rilievo diverso alle informazioni.",
         "examples": [
           {
-            "sentence": "Poiché mancava una vite, abbiamo fermato il montaggio.",
-            "explanation": "La mancanza della vite motiva l’interruzione: è una causale."
+            "sentence": "La sarta si ferma perché il filo è finito.",
+            "explanation": "Perché il filo è finito è la causale: spiega il motivo della pausa."
           },
           {
-            "sentence": "Abbiamo fermato il montaggio perché mancava una vite.",
-            "explanation": "La causale segue la reggente e fornisce la stessa spiegazione."
+            "sentence": "Poiché manca il filo, la sarta si ferma.",
+            "explanation": "Poiché manca il filo è una causale posta prima della reggente."
           }
         ]
       },
       {
-        "title": "Le forme esplicite",
-        "text": "Le causali esplicite sono introdotte da perché, poiché, siccome, dato che, visto che, dal momento che e altre locuzioni. Usano normalmente l’indicativo quando presentano il motivo come un fatto.\n\nIl congiuntivo può comparire se la causa viene negata, discussa o presentata in particolari costruzioni; il condizionale può segnalare un motivo riferito come eventuale o non confermato. Non basta dunque associare causale e indicativo senza eccezioni. Anche l’ordine delle proposizioni e il registro influenzano la scelta dell’introduttore.",
+        "title": "La causale esplicita",
+        "text": "Una causale esplicita ha un verbo di modo finito ed è introdotta, tra le altre forme, da perché, poiché, siccome, dato che o visto che. Il verbo è spesso all’indicativo, ma la scelta del modo dipende dalla costruzione e dal significato.\n\nNon classificare la proposizione soltanto dalla parola introduttiva: perché può anche introdurre una finale in alcuni contesti.",
         "examples": [
           {
-            "sentence": "Non ho rifatto il disegno perché fosse brutto, ma perché mancava una quota.",
-            "explanation": "La prima causa viene respinta; il congiuntivo non la trasforma in finale."
+            "sentence": "La prova è rinviata poiché il tessuto non è arrivato.",
+            "explanation": "Poiché il tessuto non è arrivato spiega la causa del rinvio."
+          },
+          {
+            "sentence": "Siccome il banco è occupato, lavoriamo qui.",
+            "explanation": "Siccome introduce la causa; lavoriamo qui è la reggente."
           }
         ]
       },
       {
-        "title": "Le forme implicite",
-        "text": "Le causali implicite possono avere il gerundio, il participio oppure l’infinito, spesso introdotto da per. L’infinito passato è frequente quando il motivo è precedente al fatto della reggente.\n\nIl gerundio richiede un soggetto ricostruibile; il participio può avere un soggetto proprio. Prima di assegnare il valore causale, prova a esplicitare con poiché: se la parafrasi modifica il senso, il rapporto potrebbe essere temporale, strumentale o di altro tipo. Forma indefinita e funzione logica devono essere tenute distinte.",
+        "title": "La causale implicita",
+        "text": "Una causale implicita può usare un modo indefinito. Il gerundio o il participio possono esprimere causa quando il contesto lo consente: «avendo finito il filo, la sarta si ferma»; «esaurito il filo, la sarta si ferma». Si incontrano anche costruzioni con per + infinito passato: «è felice per aver finito».\n\nPer verificare il valore, prova a formulare una frase con perché, controllando che la persona e il rapporto temporale restino coerenti.",
         "examples": [
           {
-            "sentence": "Avendo perso il campione, abbiamo ripetuto la prova.",
-            "explanation": "Avendo perso il campione equivale qui a poiché avevamo perso il campione: causale implicita."
+            "sentence": "Avendo finito il filo, la sarta si ferma.",
+            "explanation": "Avendo finito il filo può essere parafrasato: poiché ha finito il filo."
+          },
+          {
+            "sentence": "Lia è felice per aver completato il modello.",
+            "explanation": "Per aver completato il modello indica il motivo della felicità."
           }
         ]
       },
       {
-        "title": "Causa, scopo e spiegazione del dire",
-        "text": "Perché introduce sia causali sia finali. Nella causale il motivo spiega un fatto; nella finale un obiettivo orienta un’azione. Osserva il contenuto e il modo verbale, senza usarlo come unico indizio.\n\nEsistono inoltre causali che motivano l’affermazione del parlante più che l’evento descritto: Deve essere in laboratorio, perché la luce è accesa. La luce non causa la presenza della persona; è l’indizio su cui si basa la conclusione. Questa lettura richiede di considerare l’intero ragionamento comunicativo.",
+        "title": "Causa, scopo e contesto",
+        "text": "La causale spiega il motivo di un fatto; la finale indica un risultato cercato: «resto perché devo finire» esprime una causa, «resto per finire» uno scopo. Leggi il periodo completo prima di scegliere l’etichetta.\n\nUna proposizione può anche motivare ciò che il parlante dice: in «deve essere tardi, perché le luci sono spente», l’osservazione delle luci sostiene la conclusione del parlante.",
         "examples": [
           {
-            "sentence": "Abbassiamo la tenda perché la luce disturba.",
-            "explanation": "La luce che disturba è il motivo già presente; perché non introduce uno scopo."
+            "sentence": "Studio perché voglio capire.",
+            "explanation": "Perché voglio capire presenta il motivo dello studio."
+          },
+          {
+            "sentence": "Studio per capire.",
+            "explanation": "Per capire indica lo scopo dello studio: è una finale implicita."
           }
         ]
       }
     ],
     "diagram": {
-      "title": "Il motivo di un fatto",
+      "title": "La mappa delle causali",
       "steps": [
         {
-          "label": "Rapporto",
-          "detail": "Il motivo spiega perché avviene il fatto: ci fermiamo perché manca il filo."
+          "label": "Significato",
+          "detail": "Esprime la causa o il motivo del fatto nella reggente."
+        },
+        {
+          "label": "Domanda",
+          "detail": "Chiedi per quale motivo? e confronta le proposizioni."
         },
         {
           "label": "Esplicita",
-          "detail": "Perché, poiché, siccome, dato che; di solito indicativo per una causa presentata come reale."
+          "detail": "Ha un modo finito: perché piove, poiché manca il filo."
         },
         {
           "label": "Implicita",
-          "detail": "Gerundio, participio, per e infinito: avendo perso il campione."
+          "detail": "Può usare gerundio, participio o per + infinito passato, secondo il contesto."
         },
         {
           "label": "Confronto",
-          "detail": "Causa = ragione; fine = obiettivo. Perché può introdurre entrambi."
-        },
-        {
-          "label": "Ragionamento",
-          "detail": "Una causale può giustificare una deduzione, senza essere la causa materiale dell’evento."
+          "detail": "La causa spiega un motivo; la finale indica uno scopo."
         }
       ]
     },
@@ -1470,72 +1530,84 @@
     ],
     "sections": [
       {
-        "title": "Un risultato cercato",
-        "text": "La subordinata finale presenta il fine verso cui si dirige l’azione della reggente. Risponde a per quale scopo e non afferma che l’obiettivo sia stato davvero raggiunto.\n\nAnche evitare un evento può essere uno scopo: proteggo il piano perché non si graffi. Il soggetto dell’azione intenzionale non è necessariamente una persona nominata nella frase, ma deve esserci un comportamento orientato a un risultato. Per riconoscere il valore finale immagina di aggiungere con l’obiettivo di, verificando che la parafrasi sia naturale.",
+        "title": "Uno scopo da raggiungere",
+        "text": "La subordinata finale esprime lo scopo a cui tende ciò che è detto nella reggente. In «studio per capire», per capire indica il risultato cercato attraverso lo studio. Per riconoscerla, individua i predicati e chiediti «con quale scopo?».\n\nLa finale può essere esplicita, con un modo finito, oppure implicita, con un modo indefinito.",
         "examples": [
           {
-            "sentence": "Accendiamo la lampada per vedere i dettagli.",
-            "explanation": "Vedere i dettagli è lo scopo dell’accensione, non un risultato già garantito."
+            "sentence": "La sarta lavora per completare l’abito.",
+            "explanation": "Per completare l’abito è una finale: indica lo scopo del lavoro."
           },
           {
-            "sentence": "Copriamo il tavolo perché non si sporchi.",
-            "explanation": "Lo scopo è evitare che il tavolo si sporchi: finale esplicita negativa."
+            "sentence": "Lia spiega il disegno affinché Marta lo comprenda.",
+            "explanation": "Affinché Marta lo comprenda indica lo scopo della spiegazione."
           }
         ]
       },
       {
         "title": "La finale esplicita",
-        "text": "La forma esplicita è introdotta soprattutto da affinché, perché, in modo che o in maniera che, quando queste locuzioni esprimono un’intenzione. Il verbo è al congiuntivo, spesso presente con una reggente al presente e imperfetto con una reggente al passato.\n\nI soggetti possono essere diversi: la docente spiega affinché gli allievi capiscano. Il modo verbale aiuta, ma non basta: un congiuntivo può appartenere anche ad altre subordinate. Occorre verificare che la dipendente presenti il risultato voluto dalla reggente.",
+        "text": "La finale esplicita può essere introdotta da affinché, perché o locuzioni come «in modo che», quando esprimono uno scopo. Il verbo è normalmente al congiuntivo: «spiego perché tu capisca», «spiegavo affinché tu capissi».\n\nPer distinguere perché finale da perché causale osserva il significato e il modo verbale: «te lo spiego perché tu capisca» esprime uno scopo; «te lo spiego perché me lo hai chiesto» esprime una causa.",
         "examples": [
           {
-            "sentence": "La docente spostò il leggio affinché tutti vedessero.",
-            "explanation": "Vedessero è congiuntivo imperfetto: la visibilità di tutti era l’obiettivo dello spostamento."
+            "sentence": "Filo mostra il cartamodello affinché Lia lo controlli.",
+            "explanation": "La finale esplicita esprime lo scopo ed è al congiuntivo controlli."
+          },
+          {
+            "sentence": "Filo mostra il cartamodello perché Lia lo controlli.",
+            "explanation": "Perché introduce qui uno scopo; controlli è congiuntivo."
           }
         ]
       },
       {
         "title": "La finale implicita",
-        "text": "La forma implicita usa di solito per e infinito, ma può essere introdotta anche da a, di, allo scopo di, al fine di, secondo la costruzione. Il soggetto dell’infinito coincide normalmente con chi compie l’azione intenzionale, mentre in altre strutture può essere ricavato da un diverso elemento della reggente.\n\nPer trasformare con sicurezza una finale con soggetti differenti preferisci la forma esplicita. Non tutte le sequenze per più infinito sono finali: per aver dimenticato indica spesso una causa precedente.",
+        "text": "La finale implicita usa spesso per + infinito oppure locuzioni come «allo scopo di» e «al fine di»: «mi esercito per migliorare». Il soggetto dell’infinito si ricava dalla costruzione e dal contesto; spesso coincide con quello della reggente.\n\nNon imporre la coincidenza in ogni frase: in «ti presto le forbici per tagliare la stoffa», il contesto può indicare che sarà la persona a cui parlo a tagliare.",
         "examples": [
           {
-            "sentence": "La classe osserva il prototipo per correggere il progetto.",
-            "explanation": "Il soggetto sottinteso di correggere è la classe, come quello di osserva: finale implicita."
+            "sentence": "La sarta si esercita per migliorare la precisione.",
+            "explanation": "Per migliorare è una finale implicita; il soggetto sottinteso è la sarta."
+          },
+          {
+            "sentence": "Ti presto le forbici per tagliare la stoffa.",
+            "explanation": "Il contesto può attribuire l’azione di tagliare alla persona che riceve le forbici."
           }
         ]
       },
       {
-        "title": "Non confondere i risultati",
-        "text": "La causa è un motivo che spiega l’azione; il fine è un obiettivo cercato; la conseguenza è un effetto presentato come derivante da un fatto o da una sua intensità. Confronta alzo la voce perché c’è rumore, alzo la voce perché mi sentiate e parlo così forte che tutti mi sentono.\n\nAnche in modo che può avere valore finale oppure consecutivo: servono intenzione, tempi e contesto. Una trasformazione deve quindi conservare il rapporto logico, non soltanto sostituire la congiunzione introduttiva.",
+        "title": "Confrontare scopo e causa",
+        "text": "Una finale indica un risultato cercato; una causale spiega il motivo di un fatto. Confronta «resto per finire il lavoro» e «resto perché il lavoro non è finito». La relazione di significato aiuta a scegliere fra le due analisi.\n\nControlla anche che la subordinata contenga un predicato: «lavoro per la sfilata» contiene un gruppo nominale; «lavoro per preparare la sfilata» contiene una proposizione all’infinito.",
         "examples": [
           {
-            "sentence": "La docente ha parlato lentamente perché tutti capissero.",
-            "explanation": "La comprensione è un obiettivo: la frase non assicura che tutti abbiano capito."
+            "sentence": "Resto per finire il lavoro.",
+            "explanation": "Per finire il lavoro esprime lo scopo: è una finale implicita."
+          },
+          {
+            "sentence": "Resto perché il lavoro non è finito.",
+            "explanation": "Perché il lavoro non è finito esprime il motivo: è una causale esplicita."
           }
         ]
       }
     ],
     "diagram": {
-      "title": "L’obiettivo dell’azione",
+      "title": "La mappa delle finali",
       "steps": [
         {
-          "label": "Scopo",
-          "detail": "Ciò che si vuole ottenere o evitare; non è garantito che accada."
+          "label": "Significato",
+          "detail": "Esprime lo scopo dell’azione o del fatto nella reggente."
+        },
+        {
+          "label": "Domanda",
+          "detail": "Chiedi con quale scopo? dopo aver individuato i predicati."
         },
         {
           "label": "Esplicita",
-          "detail": "Affinché o perché con congiuntivo: affinché tutti vedano."
+          "detail": "Può usare affinché o perché con il congiuntivo."
         },
         {
           "label": "Implicita",
-          "detail": "Per e infinito: per vedere; altre forme dipendono dalla costruzione."
-        },
-        {
-          "label": "Soggetti",
-          "detail": "Con soggetti diversi è spesso necessaria la forma esplicita."
+          "detail": "Usa spesso per + infinito; ricava il soggetto dal contesto."
         },
         {
           "label": "Confronto",
-          "detail": "Causa = motivo; fine = obiettivo; conseguenza = effetto."
+          "detail": "La finale indica uno scopo; la causale spiega un motivo."
         }
       ]
     },
@@ -1644,72 +1716,84 @@
     ],
     "sections": [
       {
-        "title": "Due eventi da mettere in ordine",
-        "text": "La subordinata temporale indica quando avviene il fatto della reggente. Il rapporto si legge confrontando i due eventi, non guardando soltanto il tempo grammaticale dei verbi.\n\nLa subordinata può presentare un evento precedente, contemporaneo o successivo rispetto a quello della reggente. Per evitare confusioni, disponi prima gli eventi su una linea del tempo e poi descrivi il rapporto. Quando diciamo che la temporale è anteriore, intendiamo che il suo evento viene prima dell’evento principale, non che compare prima nel testo.",
+        "title": "Due eventi da collocare nel tempo",
+        "text": "La subordinata temporale indica quando si svolge il fatto della reggente, quanto dura o con quale frequenza si ripete. In «quando arriva la stoffa, iniziamo», la subordinata «quando arriva la stoffa» colloca nel tempo l’inizio del lavoro.\n\nPer analizzare il rapporto, individua i due eventi e stabilisci quale avviene prima, dopo o nello stesso periodo dell’altro. Esplicita sempre a quale evento ti riferisci quando parli di anteriorità o posteriorità.",
         "examples": [
           {
-            "sentence": "Dopo che la colla asciuga, togliamo i morsetti.",
-            "explanation": "L’asciugatura precede la rimozione: l’evento della temporale è anteriore."
+            "sentence": "Quando arriva la stoffa, iniziamo.",
+            "explanation": "Quando arriva la stoffa è una temporale che colloca l’inizio del lavoro."
           },
           {
-            "sentence": "Prima che la colla asciughi, allineiamo i pezzi.",
-            "explanation": "L’asciugatura è successiva all’allineamento: l’evento della temporale è posteriore."
+            "sentence": "Mentre Lia disegna, Marta prende le misure.",
+            "explanation": "I due eventi sono presentati come contemporanei."
           }
         ]
       },
       {
         "title": "Le temporali esplicite",
-        "text": "Le forme esplicite sono introdotte da quando, mentre, appena, come nel senso di appena, dopo che, prima che, finché, da quando e altre locuzioni. L’indicativo è comune per eventi presentati come reali o abituali; prima che richiede il congiuntivo.\n\nAltri congiuntivi dipendono da eventualità e contesto. Mentre segnala spesso contemporaneità, ma può introdurre anche un contrasto avversativo. Finché può indicare la durata di una situazione oppure il limite finale, da interpretare nell’intero periodo.",
+        "text": "Una temporale esplicita ha un verbo di modo finito. Può essere introdotta da quando, mentre, prima che, dopo che, appena, finché e altre espressioni. Il rapporto temporale dipende dalla costruzione: «prima che Marta arrivi, preparo il banco» colloca la preparazione prima dell’arrivo.\n\nPrima che si costruisce normalmente con il congiuntivo: «prima che arrivi». Con dopo che si incontrano modi e tempi diversi secondo il contesto.",
         "examples": [
           {
-            "sentence": "Mentre Sara cuce, Amir prepara la fodera.",
-            "explanation": "Le azioni si svolgono nello stesso intervallo: contemporaneità."
+            "sentence": "Preparo il banco prima che Marta arrivi.",
+            "explanation": "La preparazione precede l’arrivo; arrivi è congiuntivo."
+          },
+          {
+            "sentence": "Dopo che Marta è arrivata, iniziamo.",
+            "explanation": "L’arrivo precede l’inizio del lavoro."
           }
         ]
       },
       {
         "title": "Le temporali implicite",
-        "text": "La temporale implicita può usare prima di o dopo con l’infinito, nel o al con l’infinito, il gerundio oppure un participio. Il soggetto va ricostruito con attenzione: Finito il lavoro ha un soggetto proprio diverso da quello che può seguire nella reggente.\n\nIl gerundio presente esprime spesso contemporaneità e quello passato anteriorità, ma il valore temporale non è automatico. Esplicitare la frase aiuta a controllare l’ordine degli eventi e a evitare un soggetto implicito attribuito alla persona sbagliata.",
+        "text": "Una temporale implicita usa un modo indefinito: «prima di tagliare», «dopo aver misurato», «entrando», «finita la prova». Il soggetto della forma implicita si ricava dalla costruzione e dal contesto.\n\nLa parafrasi con una temporale esplicita aiuta a controllare il rapporto: «dopo aver misurato, Lia taglia» equivale a «dopo che ha misurato, Lia taglia».",
         "examples": [
           {
-            "sentence": "Dopo aver controllato il piano, montiamo le gambe.",
-            "explanation": "La verifica precede il montaggio; entrambi i verbi hanno come soggetto noi."
+            "sentence": "Dopo aver misurato la stoffa, Lia la taglia.",
+            "explanation": "La misurazione di Lia precede il taglio."
+          },
+          {
+            "sentence": "Finita la prova, le modelle escono.",
+            "explanation": "La prova si conclude prima dell’uscita delle modelle."
           }
         ]
       },
       {
-        "title": "Limiti, ripetizioni e altri valori",
-        "text": "Una temporale può presentare un fatto singolo, un’abitudine o il punto iniziale e finale di una durata. In Aspetta finché non arriva il tecnico, non non nega necessariamente l’arrivo: nella costruzione indica l’attesa fino al suo verificarsi.\n\nLe parole temporali possono inoltre avere altri usi: Quando avrai tempo può introdurre una condizione vicina a se, e mentre può opporre due situazioni. Per una classificazione motivata osserva se la dipendente colloca davvero l’evento nel tempo o svolge soprattutto un’altra funzione.",
+        "title": "Quando e mentre nel contesto",
+        "text": "La stessa parola può introdurre relazioni diverse. In «dimmi quando arriva», quando introduce una domanda indiretta: significa «in quale momento». In «ti avviso quando arriva», introduce una temporale.\n\nMentre può esprimere contemporaneità oppure contrasto: «mentre Lia disegna, Marta cuce» può collocare due azioni nello stesso periodo; in un contesto diverso mentre può opporre due informazioni.",
         "examples": [
           {
-            "sentence": "Lavoreremo finché la luce sarà sufficiente.",
-            "explanation": "La temporale indica il limite di durata del lavoro; non esprime uno scopo."
+            "sentence": "Non so quando arriva il tessuto.",
+            "explanation": "Quando introduce una domanda indiretta sul momento dell’arrivo."
+          },
+          {
+            "sentence": "Ti avviso quando arriva il tessuto.",
+            "explanation": "Quando arriva il tessuto è una temporale riferita al momento dell’avviso."
           }
         ]
       }
     ],
     "diagram": {
-      "title": "L’ordine dei due eventi",
+      "title": "La mappa delle temporali",
       "steps": [
         {
-          "label": "Prima",
-          "detail": "Dopo che asciuga, togliamo i morsetti: l’asciugatura precede la rimozione."
+          "label": "Significato",
+          "detail": "Colloca nel tempo il fatto della reggente o ne indica durata e frequenza."
         },
         {
-          "label": "Durante",
-          "detail": "Mentre cuce, ascolta: contemporaneità."
+          "label": "Rapporto",
+          "detail": "Confronta i due eventi: uno può precedere, seguire o accompagnare l’altro."
         },
         {
-          "label": "Dopo",
-          "detail": "Prima che asciughi, allineiamo: l’asciugatura segue l’allineamento."
+          "label": "Esplicita",
+          "detail": "Ha un modo finito: quando arriva, prima che arrivi."
         },
         {
-          "label": "Forme",
-          "detail": "Quando, mentre, dopo che con modo finito; prima di, dopo con infinito; gerundio o participio."
+          "label": "Implicita",
+          "detail": "Può usare infinito, gerundio o participio: dopo aver misurato."
         },
         {
-          "label": "Limiti",
-          "detail": "Da quando indica un inizio; finché può indicare durata o termine."
+          "label": "Contesto",
+          "detail": "Quando può introdurre anche una domanda indiretta; mentre può esprimere contrasto."
         }
       ]
     },
@@ -1818,46 +1902,58 @@
     ],
     "sections": [
       {
-        "title": "Una domanda dentro una frase",
-        "text": "L’interrogativa indiretta esprime una domanda o un dubbio dipendente da un verbo, da un nome o da un’espressione della reggente: chiedere, domandarsi, sapere, ignorare, dubbio, essere incerto. Nella domanda diretta il parlante interroga autonomamente; nell’indiretta il contenuto interrogativo entra in una costruzione più ampia.\n\nIl punto interrogativo dipende dall’intero enunciato: Non so dove sia termina normalmente con il punto fermo, mentre Sai dove sia? è una domanda diretta che contiene una interrogativa indiretta. Per controllare il valore interrogativo, ricostruisci la domanda diretta a cui il contenuto della dipendente corrisponde.",
+        "title": "Una domanda dentro un’altra frase",
+        "text": "L’interrogativa indiretta esprime una domanda all’interno di una frase più ampia: «Mi chiedo quando arriverà la stoffa». Non è una domanda diretta autonoma, come «Quando arriverà la stoffa?».\n\nPer riconoscerla individua la reggente e prova a formulare la domanda diretta corrispondente. Mantieni però chiara la differenza tra la domanda effettiva e la frase che la riferisce.",
         "examples": [
           {
-            "sentence": "Dove sono le forbici?",
-            "explanation": "È una domanda diretta autonoma."
+            "sentence": "Quando arriverà la stoffa?",
+            "explanation": "È una domanda diretta, segnalata dal punto interrogativo."
           },
           {
-            "sentence": "Non so dove siano le forbici.",
-            "explanation": "Dove siano le forbici conserva il contenuto della domanda e dipende da Non so."
+            "sentence": "Mi chiedo quando arriverà la stoffa.",
+            "explanation": "Quando arriverà la stoffa è un’interrogativa indiretta dipendente da mi chiedo."
           }
         ]
       },
       {
         "title": "Le parole che introducono la domanda",
-        "text": "Le interrogative totali ammettono in genere una risposta sì o no e sono introdotte da se. Le parziali chiedono una singola informazione e usano chi, che cosa, quale, quanto, dove, come, quando, perché.\n\nLe alternative propongono possibilità fra cui scegliere, spesso con se… o, oppure. Queste parole non garantiscono da sole il valore interrogativo: quando può introdurre una temporale, e se una condizionale. Chiediti se la reggente presenti una domanda alla quale manca o viene richiesta una risposta.",
+        "text": "Un’interrogativa indiretta può essere introdotta da se o da parole interrogative come chi, che cosa, quale, quanto, quando, dove, come e perché: «non so se arriva», «dimmi quale scegli», «chiedo dove lavori».\n\nNon ogni se introduce una domanda: in «se piove, resto» esprime una condizione. In «non so se piove» introduce il dubbio espresso dalla domanda indiretta.",
         "examples": [
           {
-            "sentence": "La docente chiede se abbiamo misurato il tavolo.",
-            "explanation": "Se introduce una domanda totale: abbiamo misurato il tavolo, sì oppure no?"
+            "sentence": "Non so se la sarta arriva.",
+            "explanation": "Se introduce un’interrogativa indiretta: «la sarta arriva?»."
+          },
+          {
+            "sentence": "Se la sarta arriva, iniziamo.",
+            "explanation": "Se introduce una condizione: non è interrogativo."
           }
         ]
       },
       {
-        "title": "Indicativo, congiuntivo e condizionale",
-        "text": "La forma esplicita usa un modo finito. Indicativo e congiuntivo possono alternarsi secondo il verbo reggente, il registro e il modo in cui si presenta il contenuto; il congiuntivo è frequente in contesti di dubbio e nella scrittura sorvegliata.\n\nIl condizionale esprime eventualità o una prospettiva condizionata: Non so se accetterebbe. Non applicare alle interrogative il divieto scolastico del condizionale dopo se riferito alla protasi: qui se introduce una domanda, non l’ipotesi da cui dipende una conseguenza.",
+        "title": "I modi verbali",
+        "text": "L’interrogativa indiretta esplicita usa un verbo di modo finito. Può trovarsi all’indicativo, al congiuntivo o al condizionale secondo la costruzione, il registro e il significato: «non so dove lavora», «non so dove lavori», «mi chiedo dove lavorerebbe».\n\nIl modo non basta da solo a identificare la subordinata. Verifica che la frase esprima una domanda riferita e che il tempo sia coerente con il contesto.",
         "examples": [
           {
-            "sentence": "Mi chiedo se il cliente sceglierebbe il rovere.",
-            "explanation": "Sceglierebbe è ammesso: la subordinata riporta una domanda su una scelta eventuale."
+            "sentence": "Non so dove lavora Marta.",
+            "explanation": "Dove lavora Marta è una domanda indiretta all’indicativo."
+          },
+          {
+            "sentence": "Mi chiedo dove lavorerebbe Marta.",
+            "explanation": "Dove lavorerebbe Marta è una domanda indiretta al condizionale."
           }
         ]
       },
       {
-        "title": "Forme implicite e confronti",
-        "text": "La forma implicita ha l’infinito ed è comune quando il soggetto della domanda coincide con quello della reggente o è ricavabile dal contesto: Non so come procedere. Esplicitando, rendi chiaro chi dovrebbe agire e conserva l’eventuale valore di possibilità o dovere.\n\nPer distinguere una interrogativa da una relativa osserva la funzione del contenuto: Mi chiedo dove abiti è una domanda sul luogo; Visito la città dove abiti precisa città. La stessa parola può dunque partecipare a costruzioni diverse.",
+        "title": "Forme implicite e confronto",
+        "text": "Un’interrogativa indiretta può avere anche una forma implicita con l’infinito: «non so quale tessuto scegliere», «non so come procedere». Il soggetto dell’infinito si ricava dalla costruzione e dal contesto.\n\nConfronta «ti avviso quando arriva» e «non so quando arriva»: nel primo caso quando introduce una temporale; nel secondo una domanda indiretta.",
         "examples": [
           {
-            "sentence": "Non sappiamo quale finitura scegliere.",
-            "explanation": "Quale finitura scegliere è interrogativa indiretta implicita: la scelta è l’informazione ancora da decidere."
+            "sentence": "Non so quale tessuto scegliere.",
+            "explanation": "Quale tessuto scegliere è un’interrogativa indiretta implicita."
+          },
+          {
+            "sentence": "Ti avviso quando arriva il tessuto.",
+            "explanation": "Quando arriva il tessuto indica il momento dell’avviso: è temporale."
           }
         ]
       },
@@ -1877,27 +1973,27 @@
       }
     ],
     "diagram": {
-      "title": "Una domanda dipendente",
+      "title": "La mappa delle interrogative indirette",
       "steps": [
         {
-          "label": "Totale",
-          "detail": "Non so se arriva: risposta possibile sì o no."
+          "label": "Funzione",
+          "detail": "Esprimono una domanda all’interno di un’altra frase."
         },
         {
-          "label": "Parziale",
-          "detail": "Chiedo dove arriva: si cerca una singola informazione."
+          "label": "Introduzione",
+          "detail": "Possono iniziare con se, chi, quale, quando, dove, come, perché."
         },
         {
-          "label": "Alternativa",
-          "detail": "Chiedo se arriva oggi o domani: si confrontano possibilità."
+          "label": "Forma esplicita",
+          "detail": "Il verbo è a un modo finito: non so dove lavora."
         },
         {
-          "label": "Forma",
-          "detail": "Modo finito nell’esplicita; infinito in non so come procedere."
+          "label": "Forma implicita",
+          "detail": "L’infinito può esprimere la domanda: non so quale scegliere."
         },
         {
-          "label": "Se interrogativo",
-          "detail": "Può ammettere il condizionale: non so se verrebbe."
+          "label": "Confronto",
+          "detail": "Se può indicare una condizione; quando può introdurre una temporale."
         }
       ]
     },
@@ -2007,71 +2103,83 @@
     "sections": [
       {
         "title": "Quale contenuto viene precisato",
-        "text": "La subordinata dichiarativa chiarisce il contenuto di un nome, di un pronome o, secondo la costruzione, di un aggettivo della reggente. È frequente dopo nomi come certezza, timore, speranza, idea, desiderio oppure dopo espressioni che anticipano un contenuto, come questo.\n\nNon si limita ad aggiungere una caratteristica al nome: ne esprime il contenuto. Per riconoscerla domanda quale sia la certezza, quale il timore o che cosa significhi questo. Nello schema indica anche l’elemento che la subordinata precisa.",
+        "text": "La subordinata dichiarativa chiarisce il contenuto di un nome, di un pronome o di un’espressione presente nella reggente. In «ho la speranza che il tessuto arrivi», la subordinata esplicita il contenuto della speranza.\n\nPer riconoscerla individua l’elemento che anticipa il contenuto e chiediti quale informazione viene chiarita. Due punti o virgole possono aiutare, ma la punteggiatura non basta da sola a classificarla.",
         "examples": [
           {
-            "sentence": "Ho la certezza che il mobile sia stabile.",
-            "explanation": "Che il mobile sia stabile precisa il contenuto del nome certezza."
+            "sentence": "Lia ha la speranza che il tessuto arrivi.",
+            "explanation": "Che il tessuto arrivi chiarisce il contenuto del nome speranza."
           },
           {
-            "sentence": "Di questo sono sicura: che il disegno è completo.",
-            "explanation": "La subordinata sviluppa il contenuto anticipato da questo."
+            "sentence": "Questo desidero: che la prova riesca.",
+            "explanation": "Che la prova riesca chiarisce il contenuto anticipato da questo."
           }
         ]
       },
       {
-        "title": "Il confronto con l’oggettiva",
-        "text": "Nell’oggettiva il contenuto completa direttamente il verbo reggente; nella dichiarativa precisa un elemento nominale già espresso. Confronta Credo che il legno sia asciutto e Ho la convinzione che il legno sia asciutto.\n\nIl contenuto è simile, ma la costruzione cambia: nella seconda frase che il legno sia asciutto spiega convinzione. Non usare soltanto la domanda che cosa?, perché può risultare generica e portare fuori strada. Osserva quale parola richiede o anticipa il contenuto e ricostruisci il rapporto sintattico.",
+        "title": "Confronto con l’oggettiva",
+        "text": "Un’oggettiva completa direttamente un verbo: «Lia spera che il tessuto arrivi». Una dichiarativa può chiarire un nome collegato allo stesso contenuto: «Lia ha la speranza che il tessuto arrivi».\n\nCerca la parola o la costruzione da cui dipende la subordinata. Le etichette possono variare nei casi discussi dalle grammatiche; descrivere il legame aiuta a motivare l’analisi.",
         "examples": [
           {
-            "sentence": "Temo che la vernice si rovini → Ho il timore che la vernice si rovini.",
-            "explanation": "Nel primo periodo la dipendente è oggettiva; nel secondo è dichiarativa e precisa timore."
+            "sentence": "Lia spera che il tessuto arrivi.",
+            "explanation": "Che il tessuto arrivi completa il verbo spera: è oggettiva."
+          },
+          {
+            "sentence": "Lia ha la speranza che il tessuto arrivi.",
+            "explanation": "La subordinata chiarisce il nome speranza: è dichiarativa."
           }
         ]
       },
       {
         "title": "Forma e modo verbale",
-        "text": "La dichiarativa esplicita è introdotta spesso da che. Il verbo può essere all’indicativo quando il contenuto è presentato come un fatto, al congiuntivo quando è legato a timore, desiderio, valutazione o dubbio, oppure al condizionale se il contenuto lo richiede.\n\nLa forma implicita usa frequentemente di e infinito, quando i rapporti di soggetto permettono questa costruzione. La scelta non deriva dalla sola etichetta dichiarativa: dipende dall’elemento precisato e da come il parlante considera quanto viene detto.",
+        "text": "Una dichiarativa esplicita può essere introdotta da che e usare un modo finito: «la notizia che il tessuto è arrivato». Una dichiarativa implicita può usare di + infinito: «il desiderio di finire».\n\nLa scelta fra indicativo, congiuntivo e condizionale dipende dalla costruzione e dal significato; non si determina soltanto dalla presenza di che.",
         "examples": [
           {
-            "sentence": "Conservo la speranza di finire oggi.",
-            "explanation": "Di finire oggi è dichiarativa implicita e precisa il contenuto della speranza."
+            "sentence": "La notizia che il tessuto è arrivato è confermata.",
+            "explanation": "Che il tessuto è arrivato chiarisce il contenuto della notizia ed è esplicita."
+          },
+          {
+            "sentence": "Lia ha il desiderio di finire in tempo.",
+            "explanation": "Di finire in tempo chiarisce desiderio ed è implicita."
           }
         ]
       },
       {
         "title": "Distinguere i casi vicini",
-        "text": "La relativa riprende un antecedente attraverso un pronome che ha una funzione nella dipendente; la dichiarativa è introdotta da una congiunzione che non sostituisce il nome. In La certezza che mi rassicura, che è soggetto di rassicura e riprende certezza: è relativa.\n\nIn La certezza che tutto funzioni, la dipendente spiega quale sia la certezza. Anche la coordinata dichiarativa con cioè o infatti ha una struttura diversa: collega proposizioni sullo stesso piano, senza precisare in questo modo un elemento nominale.",
+        "text": "In «è necessario che Lia controlli», la subordinata può svolgere funzione soggettiva rispetto a è necessario. In «Lia spera che il lavoro finisca», completa il verbo spera. In «Lia ha la speranza che il lavoro finisca», chiarisce il nome speranza.\n\nIndividua prima la struttura della reggente, poi spiega la funzione della subordinata: una sola domanda meccanica non risolve tutti i casi.",
         "examples": [
           {
-            "sentence": "La notizia che hai letto è vera.",
-            "explanation": "Che è oggetto di hai letto e riprende notizia: qui la subordinata è relativa, non dichiarativa."
+            "sentence": "È necessario che Lia controlli.",
+            "explanation": "La subordinata svolge funzione soggettiva rispetto a è necessario."
+          },
+          {
+            "sentence": "Lia ha la speranza che il lavoro finisca.",
+            "explanation": "La subordinata chiarisce il contenuto del nome speranza."
           }
         ]
       }
     ],
     "diagram": {
-      "title": "Il contenuto di una parola",
+      "title": "La mappa delle dichiarative",
       "steps": [
         {
-          "label": "Elemento precisato",
-          "detail": "Un nome o un pronome anticipa un contenuto: certezza, timore, questo."
+          "label": "Funzione",
+          "detail": "Chiarisce il contenuto di un nome, pronome o espressione della reggente."
         },
         {
-          "label": "Dichiarativa",
-          "detail": "Ho il timore che piova: che piova precisa timore."
+          "label": "Esplicita",
+          "detail": "Può usare che e un modo finito: la notizia che è arrivato."
         },
         {
-          "label": "Oggettiva",
-          "detail": "Temo che piova: il contenuto completa direttamente il verbo."
+          "label": "Implicita",
+          "detail": "Può usare di + infinito: il desiderio di finire."
         },
         {
-          "label": "Forma",
-          "detail": "Che con modo finito; di con infinito nelle costruzioni ammesse."
+          "label": "Confronto",
+          "detail": "L’oggettiva completa un verbo; la dichiarativa chiarisce un elemento espresso."
         },
         {
-          "label": "Relativa diversa",
-          "detail": "La notizia che leggo: che sostituisce notizia ed è oggetto di leggo."
+          "label": "Metodo",
+          "detail": "Individua la parola di riferimento e spiega il rapporto nel contesto."
         }
       ]
     },
@@ -2181,71 +2289,83 @@
     "sections": [
       {
         "title": "Dalla situazione al suo effetto",
-        "text": "La subordinata consecutiva esprime una conseguenza di ciò che si afferma nella reggente. Spesso la reggente contiene un elemento che annuncia un’intensità, come così, tanto, talmente, tale, troppo o abbastanza.\n\nLa dipendente completa il rapporto: la luce è così forte che abbaglia. L’effetto può essere presentato come realmente verificato oppure come possibile, necessario o da evitare. Per riconoscerlo domanda quale risultato derivi dalla situazione descritta, senza attribuire automaticamente un’intenzione a chi agisce nella proposizione reggente.",
+        "text": "La subordinata consecutiva esprime una conseguenza o un risultato di quanto è detto nella reggente. In «il tessuto era così sottile che si è strappato», la relativa intensità della caratteristica è collegata al risultato espresso da «che si è strappato».\n\nPer riconoscerla individua i predicati e chiediti quale parte esprime il risultato. Osserva anche eventuali parole che anticipano la conseguenza, come così, tanto, talmente o tale.",
         "examples": [
           {
-            "sentence": "Il filo era così sottile che si spezzò.",
-            "explanation": "Che si spezzò esprime l’effetto dell’eccessiva sottigliezza."
+            "sentence": "Il tessuto era così sottile che si è strappato.",
+            "explanation": "Che si è strappato esprime la conseguenza collegata a così sottile."
           },
           {
-            "sentence": "La stanza è troppo piccola perché vi entrino tutti.",
-            "explanation": "La consecutiva segnala un risultato non possibile nelle condizioni descritte."
+            "sentence": "Lia ha lavorato tanto che è stanca.",
+            "explanation": "Che è stanca esprime il risultato collegato a tanto."
           }
         ]
       },
       {
         "title": "La consecutiva esplicita",
-        "text": "La forma esplicita usa soprattutto che, collegato a un antecedente nella reggente: così… che, tanto… che, tale… che. Esistono anche locuzioni come cosicché, sicché, di modo che. L’indicativo presenta comunemente una conseguenza reale; il congiuntivo può accompagnare una conseguenza eventuale, negata o possibile.\n\nIl condizionale dipende dal contenuto ipotetico. La presenza di che non basta: occorre riconoscere il rapporto di effetto. Alcune classificazioni scolastiche distinguono diversamente i collegamenti conclusivi con sicché; qui consideriamo la dipendenza consecutiva.",
+        "text": "Una consecutiva esplicita ha un verbo di modo finito ed è spesso introdotta da che, in rapporto con una parola nella reggente: «era così stanca che si fermò». Il modo può variare secondo la costruzione e il significato.\n\nNon ogni proposizione con che è consecutiva: confronta «il tessuto che ho scelto», dove che è relativo e riprende tessuto.",
         "examples": [
           {
-            "sentence": "Il corridoio era tanto stretto che il mobile non passava.",
-            "explanation": "Tanto annuncia l’intensità; la subordinata indica la conseguenza effettivamente osservata."
+            "sentence": "Il modello era talmente preciso che non servivano correzioni.",
+            "explanation": "Che non servivano correzioni è una consecutiva esplicita."
+          },
+          {
+            "sentence": "Il tessuto che ho scelto è sottile.",
+            "explanation": "Che ho scelto è relativa e precisa tessuto."
           }
         ]
       },
       {
         "title": "La consecutiva implicita",
-        "text": "La forma implicita è frequente con da e infinito, spesso dopo così, tanto, troppo, abbastanza oppure un aggettivo che esprime idoneità. In Sono abbastanza esperto da riuscirci, la dipendente presenta un risultato reso possibile dal grado di esperienza.\n\nLe costruzioni con per e infinito dopo troppo o abbastanza possono essere vicine alle consecutive; l’interpretazione richiede l’intera frase. Esplicitando, conserva il rapporto di intensità e il soggetto dell’azione. Un semplice per e infinito, senza questo rapporto, può invece esprimere uno scopo.",
+        "text": "Una consecutiva implicita può essere costruita con da + infinito: «il filo è così sottile da rompersi». In altre costruzioni parole come troppo o abbastanza partecipano alla relazione: «è troppo tardi per iniziare».\n\nRicostruisci il significato e controlla a chi si riferisce l’infinito. Alcune frasi possono essere descritte con etichette diverse secondo la grammatica adottata.",
         "examples": [
           {
-            "sentence": "Il piano era così fragile da rompersi al primo urto.",
-            "explanation": "Da rompersi al primo urto è consecutiva implicita e sviluppa l’intensità annunciata da così."
+            "sentence": "Il filo è così sottile da rompersi facilmente.",
+            "explanation": "Da rompersi facilmente esprime una conseguenza collegata a così sottile."
+          },
+          {
+            "sentence": "Il modello è abbastanza preciso da essere usato.",
+            "explanation": "Da essere usato esprime il risultato collegato a abbastanza preciso."
           }
         ]
       },
       {
-        "title": "Conseguenza, fine e conclusione",
-        "text": "Il fine è il risultato che qualcuno cerca; la conseguenza è l’effetto presentato come derivante da una situazione. In Parlo piano affinché nessuno si distragga c’è uno scopo; in Parlo così piano che nessuno mi sente c’è un effetto.\n\nLe locuzioni in modo che e di modo che possono assumere entrambi i valori: indicativo, congiuntivo e contesto orientano la lettura. Una coordinata conclusiva con quindi presenta invece una conclusione sullo stesso piano. Il rapporto di senso può essere vicino, ma cambia la struttura sintattica.",
+        "title": "Conseguenza, scopo e conclusione",
+        "text": "Una consecutiva esprime un risultato collegato alla reggente; una finale indica uno scopo: «parlo chiaramente affinché tu capisca». Una coordinata conclusiva collega proposizioni sullo stesso piano: «piove, perciò resto».\n\nConfronta le costruzioni e il significato, senza decidere soltanto dalla presenza di una parola.",
         "examples": [
           {
-            "sentence": "Il gruppo ha disposto le sedie in modo che tutti vedessero.",
-            "explanation": "Senza altro contesto può prevalere lo scopo dell’organizzazione; non basta in modo che per imporre l’etichetta consecutiva."
+            "sentence": "Pioveva così forte che siamo rimasti in atelier.",
+            "explanation": "Che siamo rimasti esprime la conseguenza collegata a così forte."
+          },
+          {
+            "sentence": "Pioveva, perciò siamo rimasti in atelier.",
+            "explanation": "Perciò introduce una coordinata conclusiva."
           }
         ]
       }
     ],
     "diagram": {
-      "title": "Dall’intensità all’effetto",
+      "title": "La mappa delle consecutive",
       "steps": [
         {
-          "label": "Antecedente",
-          "detail": "Così, tanto, tale, troppo, abbastanza possono annunciare l’effetto."
+          "label": "Significato",
+          "detail": "Esprime una conseguenza o un risultato della reggente."
+        },
+        {
+          "label": "Anticipatori",
+          "detail": "Così, tanto, talmente o tale possono annunciare la conseguenza."
         },
         {
           "label": "Esplicita",
-          "detail": "Così stretto che non passa: che con modo finito."
+          "detail": "Ha un modo finito: così sottile che si è strappato."
         },
         {
           "label": "Implicita",
-          "detail": "Così fragile da rompersi: da con infinito."
+          "detail": "Può usare da + infinito: così sottile da rompersi."
         },
         {
-          "label": "Effetto",
-          "detail": "Può essere reale, possibile o escluso dalle condizioni."
-        },
-        {
-          "label": "Fine diverso",
-          "detail": "La finale presenta un obiettivo; la consecutiva presenta un effetto."
+          "label": "Confronto",
+          "detail": "La finale indica uno scopo; perciò può introdurre una coordinata conclusiva."
         }
       ]
     },
@@ -2355,71 +2475,79 @@
     "sections": [
       {
         "title": "Un’attesa che viene smentita",
-        "text": "La subordinata concessiva indica una circostanza nonostante la quale si verifica il fatto della reggente. Il parlante costruisce un’attesa e poi mostra che non si realizza: essere stanchi potrebbe ostacolare il lavoro, eppure il lavoro viene completato.\n\nLa concessiva non afferma necessariamente un ostacolo materiale; può riguardare anche opinioni, proprietà o situazioni inattese. Per riconoscerla prova la parafrasi nonostante il fatto che. Devi poter individuare quale risultato ci si sarebbe aspettati e come la reggente lo smentisce.",
+        "text": "La subordinata concessiva presenta una circostanza che potrebbe far prevedere un risultato diverso da quello espresso nella reggente: «benché sia tardi, continuiamo». La circostanza non impedisce il fatto espresso nella reggente.\n\nPer riconoscerla chiediti quale aspettativa viene contraddetta e quale fatto o possibilità è affermato nella reggente.",
         "examples": [
           {
-            "sentence": "Benché fosse stanco, Amir completò il disegno.",
-            "explanation": "La stanchezza faceva prevedere una difficoltà; il completamento avviene ugualmente."
+            "sentence": "Benché sia tardi, continuiamo a lavorare.",
+            "explanation": "L’ora tarda potrebbe far prevedere una pausa; la reggente dice che il lavoro continua."
           },
           {
-            "sentence": "Anche se il pannello è leggero, regge bene.",
-            "explanation": "La leggerezza non impedisce la resistenza, contrariamente all’attesa suggerita."
+            "sentence": "Anche se piove, la prova si svolge.",
+            "explanation": "La pioggia è una circostanza che non impedisce la prova."
           }
         ]
       },
       {
         "title": "Le forme esplicite",
-        "text": "Le concessive esplicite usano benché, sebbene, quantunque, nonostante che, per quanto e altre locuzioni, generalmente con il congiuntivo. Anche se introduce spesso l’indicativo quando presenta un fatto reale; può accompagnare altre forme quando il contesto è ipotetico.\n\nEsistono concessive con pronomi o aggettivi indefiniti come chiunque, qualunque e dovunque: Qualunque materiale tu scelga, servirà una prova. La subordinata può precedere o seguire la reggente. Un eventuale comunque o tuttavia nella reggente rende più evidente il contrasto.",
+        "text": "Una concessiva esplicita usa un modo finito e può essere introdotta da benché, sebbene, nonostante o anche se. Con benché e sebbene si usa il congiuntivo: «benché piova». Anche se può introdurre una concessiva all’indicativo: «anche se piove».\n\nLeggi l’intera frase e controlla il modo richiesto dalla costruzione.",
         "examples": [
           {
-            "sentence": "Sebbene la prova fosse difficile, il gruppo la superò.",
-            "explanation": "Sebbene introduce una concessiva al congiuntivo imperfetto."
+            "sentence": "Sebbene il tessuto sia rigido, Lia riesce a piegarlo.",
+            "explanation": "Sebbene introduce una concessiva con il congiuntivo sia."
+          },
+          {
+            "sentence": "Anche se il tessuto è rigido, Lia riesce a piegarlo.",
+            "explanation": "Anche se introduce una concessiva con l’indicativo è."
           }
         ]
       },
       {
         "title": "Le forme implicite",
-        "text": "Le concessive implicite sono frequenti con pur e gerundio, pur e participio, benché e participio oppure altre costruzioni ellittiche interpretabili nel contesto. Pur lavorando con poco spazio, abbiamo completato il progetto equivale a Sebbene lavorassimo con poco spazio.\n\nOccorre controllare il soggetto: deve essere ricostruibile senza attribuire il gerundio alla persona sbagliata. Un participio può avere anche un uso aggettivale; la classificazione come subordinata dipende dalla costruzione considerata. La parola pur segnala spesso il valore concessivo, mentre il solo gerundio resta più aperto.",
+        "text": "Una concessiva implicita può usare pur + gerundio: «pur essendo tardi, continuiamo». Anche un participio può assumere valore concessivo nel contesto.\n\nPer verificare il rapporto, prova a riformulare la frase con benché o anche se, controllando che il significato rimanga coerente.",
         "examples": [
           {
-            "sentence": "Pur avendo poco tempo, Sara controllò ogni quota.",
-            "explanation": "Pur avendo poco tempo è concessiva implicita: il limite non impedisce il controllo accurato."
+            "sentence": "Pur essendo stanca, Lia completa il modello.",
+            "explanation": "Pur essendo stanca equivale nel contesto a benché sia stanca."
+          },
+          {
+            "sentence": "Pur avendo poco tempo, Marta controlla le misure.",
+            "explanation": "La mancanza di tempo non impedisce il controllo."
           }
         ]
       },
       {
-        "title": "Concessione, causa e ipotesi",
-        "text": "La causale spiega perché avviene un fatto; la concessiva presenta una circostanza che farebbe attendere l’esito contrario. Poiché era stanco, si fermò e Benché fosse stanco, continuò costruiscono ragionamenti diversi.\n\nAnche se può inoltre introdurre una situazione reale oppure una condizione concessiva eventuale: Anche se piovesse, partirei. In quest’ultimo caso non si afferma che piova davvero. La classificazione richiede di osservare l’intero rapporto e il contesto, invece di considerare se un segnale sempre condizionale.",
+        "title": "Concessione, contrasto e condizione",
+        "text": "Una concessiva presenta una circostanza che non impedisce il fatto della reggente. Una subordinata avversativa mette in contrasto due fatti; una condizionale esprime una condizione. Le sfumature vanno interpretate nel contesto.\n\nConfronta «anche se piove, esco» con «se piove, resto»: nella prima frase la pioggia non impedisce l’uscita; nella seconda è la condizione per restare.",
         "examples": [
           {
-            "sentence": "Anche se la consegna fosse anticipata, riusciremmo a finire.",
-            "explanation": "La circostanza è ipotetica, ma viene presentata come incapace di impedire il risultato: valore concessivo."
+            "sentence": "Anche se piove, esco.",
+            "explanation": "La pioggia non impedisce l’uscita: rapporto concessivo."
+          },
+          {
+            "sentence": "Se piove, resto.",
+            "explanation": "La pioggia è la condizione per restare: rapporto condizionale."
           }
         ]
       }
     ],
     "diagram": {
-      "title": "Il fatto avviene ugualmente",
+      "title": "La mappa delle concessive",
       "steps": [
         {
-          "label": "Circostanza",
-          "detail": "Presenta qualcosa che farebbe attendere un esito diverso."
-        },
-        {
-          "label": "Risultato",
-          "detail": "Benché sia stanco, continua: la stanchezza non lo ferma."
+          "label": "Significato",
+          "detail": "Una circostanza non impedisce il fatto espresso dalla reggente."
         },
         {
           "label": "Esplicita",
-          "detail": "Benché, sebbene con congiuntivo; anche se spesso con indicativo per fatti reali."
+          "detail": "Benché o sebbene con il congiuntivo; anche se può usare l’indicativo."
         },
         {
           "label": "Implicita",
-          "detail": "Pur e gerundio o participio: pur essendo stanco."
+          "detail": "Può usare pur + gerundio: pur essendo stanca."
         },
         {
-          "label": "Eventualità",
-          "detail": "Anche se piovesse, partirei: la circostanza può essere soltanto ipotizzata."
+          "label": "Confronto",
+          "detail": "Una condizionale esprime una condizione; una concessiva presenta una circostanza non impedente."
         }
       ]
     },
@@ -2529,7 +2657,7 @@
     "sections": [
       {
         "title": "Condizione e conseguenza",
-        "text": "La subordinata condizionale esprime la condizione da cui dipende il fatto della reggente. Insieme formano il periodo ipotetico: la condizionale si chiama protasi, la reggente apodosi.\n\nL’ordine può cambiare senza modificare i ruoli: Se piove, restiamo e Restiamo se piove conservano la stessa struttura. La conseguenza non è necessariamente un evento futuro; può essere una decisione, una valutazione o un ordine. Nell’analisi individua prima quale fatto venga posto come condizione e quale contenuto dipenda da esso.",
+        "text": "La subordinata condizionale esprime la condizione da cui dipende il fatto della reggente. Insieme formano il periodo ipotetico: la condizionale si chiama protasi, la reggente apodosi.\n\nL’ordine può cambiare senza modificare i ruoli: Se piove, restiamo e Restiamo se piove conservano la stessa struttura. La conseguenza non è necessariamente un evento futuro; può essere una decisione, una valutazione o un ordine. Nell’analisi individua prima quale fatto venga posto come condizione e quale contenuto dipenda da esso.\n\nIn «Se il tessuto arrivasse, inizieremmo il lavoro», la protasi «se il tessuto arrivasse» pone la condizione; l’apodosi «inizieremmo il lavoro» esprime la conseguenza. In «Se il tessuto fosse arrivato, avremmo iniziato», il riferimento è a un’ipotesi passata non realizzata.",
         "examples": [
           {
             "sentence": "Se la colla è asciutta, togliamo i morsetti.",
@@ -2577,7 +2705,7 @@
       "steps": [
         {
           "label": "Protasi / apodosi",
-          "detail": "Se arrivi, iniziamo: condizione nella protasi, risultato nell’apodosi."
+          "detail": "Protasi: se il tessuto arrivasse → apodosi: inizieremmo il lavoro."
         },
         {
           "label": "Realtà",
@@ -2702,72 +2830,84 @@
     ],
     "sections": [
       {
-        "title": "Un secondo termine con un verbo",
-        "text": "La subordinata comparativa esprime il secondo termine di un confronto attraverso una proposizione. Nella reggente compaiono spesso più, meno, tanto, così, meglio o peggio.\n\nLa dipendente dice rispetto a quale attesa, comportamento o situazione vale il confronto. Se il secondo termine è soltanto un nome o un pronome, si parla normalmente di complemento di paragone, non di subordinata. La presenza di un predicato autonomo, espresso o ricostruibile in una struttura ellittica, è quindi un indizio da controllare.",
+        "title": "Un confronto fra proposizioni",
+        "text": "La subordinata comparativa introduce un termine di confronto espresso attraverso una proposizione: «il modello è più complesso di quanto pensassi». Il gruppo «di quanto pensassi» contiene un predicato ed è collegato al confronto avviato da più complesso.\n\nPer riconoscerla individua le due parti del confronto e cerca il verbo della subordinata. In «il modello è più complesso del precedente», del precedente è un gruppo nominale e può essere analizzato come complemento di paragone.",
         "examples": [
           {
-            "sentence": "Il piano è più largo di quanto avevamo previsto.",
-            "explanation": "Il confronto è con la larghezza prevista; avevamo previsto è il predicato della comparativa."
+            "sentence": "Il modello è più complesso di quanto pensassi.",
+            "explanation": "Di quanto pensassi contiene un predicato ed esprime il secondo termine di confronto."
           },
           {
-            "sentence": "Il piano è più largo del ripiano.",
-            "explanation": "Del ripiano è un complemento di paragone: manca una seconda proposizione autonoma."
+            "sentence": "Il modello è più complesso del precedente.",
+            "explanation": "Del precedente è un gruppo nominale usato come secondo termine di paragone."
           }
         ]
       },
       {
-        "title": "I tre rapporti principali",
-        "text": "La comparativa di maggioranza si collega a più o meglio e usa di quanto, di come oppure che, secondo la costruzione. Quella di minoranza si collega a meno o peggio.\n\nLa comparativa di uguaglianza usa correlazioni come tanto… quanto e così… come. Non cercare una sola formula valida per ogni frase: i collegamenti cambiano con il tipo di confronto. La dipendente può confrontare quantità, grado di una qualità o modalità di un’azione; deve comunque sviluppare il secondo termine del rapporto comparativo.",
+        "title": "Maggioranza, uguaglianza e minoranza",
+        "text": "La comparativa può esprimere maggioranza, uguaglianza o minoranza. Fra le costruzioni frequenti ci sono «più... di quanto», «tanto... quanto» e «meno... di quanto».\n\nIndividua ciò che viene confrontato e interpreta il rapporto nel contesto. Le parole che introducono il confronto possono variare.",
         "examples": [
           {
-            "sentence": "La stampa è tanto nitida quanto ci aveva promesso il tecnico.",
-            "explanation": "La comparativa esprime uguaglianza fra il grado di nitidezza reale e quello promesso."
+            "sentence": "La lavorazione richiede più tempo di quanto pensassi.",
+            "explanation": "Il tempo richiesto supera quello previsto: rapporto di maggioranza."
+          },
+          {
+            "sentence": "La lavorazione richiede meno tempo di quanto pensassi.",
+            "explanation": "Il tempo richiesto è inferiore a quello previsto: rapporto di minoranza."
           }
         ]
       },
       {
         "title": "Forme esplicite e implicite",
-        "text": "La comparativa esplicita usa un modo finito: indicativo per un confronto presentato come reale, congiuntivo in costruzioni eventuali o valutative, condizionale quando il contenuto esprime una possibilità. Il non in più di quanto non pensassi può essere espletivo e non rovesciare il significato.\n\nLe implicite usano soprattutto l’infinito, spesso in confronti di preferenza con piuttosto che o anziché. Queste costruzioni possono essere chiamate anche comparative di preferenza o avversative, secondo la grammatica adottata: conta chiarire quale scelta venga contrapposta.",
+        "text": "Una comparativa esplicita ha un verbo di modo finito: «più complesso di quanto pensassi». In alcune costruzioni il confronto può essere espresso con un infinito: «preferisco disegnare piuttosto che copiare».\n\nLe grammatiche possono descrivere alcuni confronti impliciti come comparativi o avversativi secondo il valore che assumono. «Come se fosse esperto» introduce invece un confronto con una situazione immaginata: è spesso chiamata comparativa ipotetica e può essere descritta anche in relazione al modo. In caso di dubbio spiega il rapporto tra le azioni.",
         "examples": [
           {
-            "sentence": "Preferisco correggere il disegno piuttosto che rifarlo.",
-            "explanation": "Piuttosto che rifarlo esprime il secondo termine di una preferenza attraverso l’infinito."
+            "sentence": "La prova è più difficile di quanto credessi.",
+            "explanation": "Di quanto credessi contiene un verbo finito: è esplicita."
+          },
+          {
+            "sentence": "Preferisco disegnare piuttosto che copiare.",
+            "explanation": "Piuttosto che copiare contiene un infinito e contrappone l’azione non preferita."
           }
         ]
       },
       {
-        "title": "Confrontare non è descrivere il modo",
-        "text": "Una modale descrive come si svolge un’azione; una comparativa stabilisce un rapporto fra due termini. In Lavora come gli hanno insegnato prevale il modo conforme a un modello; in Lavora più lentamente di quanto pensassi è esplicito il confronto di grado.\n\nAlcune costruzioni con come ammettono letture vicine e le classificazioni possono variare: serve una motivazione basata sulla frase intera. Nell’analisi indica il primo termine, il secondo e il rapporto, evitando di classificare dal solo introduttore.",
+        "title": "Confrontare e descrivere il modo",
+        "text": "Una comparativa mette in relazione due termini; una modale precisa la maniera in cui avviene un’azione. «È più difficile di quanto pensassi» confronta difficoltà effettiva e prevista; «lavora come gli è stato insegnato» può descrivere il modo di lavorare.\n\nNon classificare automaticamente come ogni proposizione che contiene come o quanto: osserva il rapporto nel periodo.",
         "examples": [
           {
-            "sentence": "La nuova prova dura meno di quanto durava quella precedente.",
-            "explanation": "Il confronto riguarda la durata: comparativa esplicita di minoranza."
+            "sentence": "La prova è più lunga di quanto immaginassi.",
+            "explanation": "La frase confronta la durata effettiva con quella immaginata."
+          },
+          {
+            "sentence": "Lia cuce come le è stato insegnato.",
+            "explanation": "La subordinata può indicare il modo in cui Lia cuce."
           }
         ]
       }
     ],
     "diagram": {
-      "title": "Il secondo termine è una proposizione",
+      "title": "La mappa delle comparative",
       "steps": [
         {
-          "label": "Maggioranza",
-          "detail": "Più lungo di quanto pensassi: confronto verso un grado maggiore."
+          "label": "Funzione",
+          "detail": "Esprime un confronto tra due termini."
         },
         {
-          "label": "Minoranza",
-          "detail": "Meno lungo di quanto pensassi: confronto verso un grado minore."
+          "label": "Rapporto",
+          "detail": "Può indicare maggioranza, uguaglianza o minoranza."
         },
         {
-          "label": "Uguaglianza",
-          "detail": "Tanto nitido quanto promettevi: confronto fra gradi uguali."
+          "label": "Esplicita",
+          "detail": "Ha un modo finito: più lungo di quanto pensassi."
         },
         {
-          "label": "Forme",
-          "detail": "Modo finito nell’esplicita; infinito frequente nelle preferenze con piuttosto che."
+          "label": "Implicita",
+          "detail": "Alcune costruzioni usano l’infinito: piuttosto che copiare."
         },
         {
-          "label": "Complemento diverso",
-          "detail": "Più alto di Marco: di Marco è un gruppo nominale, non una proposizione."
+          "label": "Confronto",
+          "detail": "Controlla se la proposizione confronta due elementi o descrive il modo."
         }
       ]
     },
@@ -2799,7 +2939,7 @@
         "answer": "Uguaglianza."
       },
       {
-        "question": "Non in più di quanto non pensassi nega necessariamente il pensiero?",
+        "question": "Il non in «più di quanto non pensassi» nega necessariamente il pensiero?",
         "answer": "No: in questa costruzione può essere espletivo e il confronto mantiene valore positivo."
       }
     ],
@@ -2877,15 +3017,15 @@
     "sections": [
       {
         "title": "Come si svolge il fatto",
-        "text": "La subordinata modale precisa il modo in cui avviene il fatto della reggente. Descrive una maniera di agire, un comportamento oppure la conformità a un modello. La domanda «come?» aiuta, ma non basta: può ricevere anche una risposta che indica il mezzo usato per ottenere un risultato. Per riconoscere una modale prova a parafrasare nel modo in cui. La dipendente deve spiegare lo svolgimento dell’azione, mentre una strumentale evidenzia ciò attraverso cui viene raggiunto un esito.",
+        "text": "La subordinata modale precisa il modo in cui avviene il fatto della reggente. Descrive una maniera di agire, un comportamento oppure la conformità a un modello. La domanda «come?» aiuta, ma non basta: può ricevere anche una risposta che indica il mezzo usato per ottenere un risultato. Per riconoscere una modale prova a parafrasare nel modo in cui. La dipendente deve spiegare lo svolgimento dell’azione, mentre una strumentale evidenzia ciò attraverso cui viene raggiunto un esito.\n\nIn «La modella cammina come le ha mostrato l’insegnante», la dipendente descrive il modo della camminata. Per riconoscerla osserva il rapporto con la reggente: la parola come può introdurre anche costruzioni con altre funzioni.",
         "examples": [
           {
             "sentence": "Disponete gli strumenti come vi ha insegnato il maestro.",
             "explanation": "La dipendente descrive il modo corretto di disporre gli strumenti."
           },
           {
-            "sentence": "Sara lavorava canticchiando.",
-            "explanation": "Nel contesto canticchiando descrive la maniera che accompagna il lavoro, senza indicarne il mezzo."
+            "sentence": "Sara parlava scandendo lentamente le parole.",
+            "explanation": "Scandendo lentamente le parole descrive la maniera di parlare."
           }
         ]
       },
@@ -2925,7 +3065,7 @@
       "steps": [
         {
           "label": "Rapporto",
-          "detail": "Dice nel modo in cui si svolge il fatto."
+          "detail": "Modo dell’azione → cammina come le hanno mostrato."
         },
         {
           "label": "Esplicita",
@@ -3051,7 +3191,7 @@
     "sections": [
       {
         "title": "Attraverso quale procedimento",
-        "text": "La subordinata strumentale esprime l’azione usata come mezzo per realizzare quanto dice la reggente. Il suo contenuto risponde a mediante quale procedimento oppure attraverso quale azione.\n\nRispetto al complemento di mezzo, contiene un nucleo verbale: con il calibro nomina uno strumento, misurando con il calibro presenta un’operazione. Il risultato e il procedimento sono legati, ma rimangono distinti: possiamo individuare un difetto attraverso un confronto, oppure calcolare un costo dividendo una spesa. Il contesto deve rendere riconoscibile questo rapporto.",
+        "text": "La subordinata strumentale esprime l’azione usata come mezzo per realizzare quanto dice la reggente. Il suo contenuto risponde a mediante quale procedimento oppure attraverso quale azione.\n\nRispetto al complemento di mezzo, contiene un nucleo verbale: con il calibro nomina uno strumento, misurando con il calibro presenta un’operazione. Il risultato e il procedimento sono legati, ma rimangono distinti: possiamo individuare un difetto attraverso un confronto, oppure calcolare un costo dividendo una spesa. Il contesto deve rendere riconoscibile questo rapporto.\n\nIn «Abbiamo regolato il modello confrontando le misure», confrontando le misure indica il procedimento usato per la regolazione. Il gerundio, però, non basta da solo a identificare una strumentale: può esprimere anche rapporti diversi.",
         "examples": [
           {
             "sentence": "Abbiamo individuato l’errore confrontando le misure.",
@@ -3065,7 +3205,7 @@
       },
       {
         "title": "Le forme più comuni",
-        "text": "La strumentale ha normalmente forma implicita, soprattutto con il gerundio presente. Sono possibili anche costruzioni con l’infinito sostantivato, spesso preceduto da con: Con il ripetere la prova abbiamo chiarito il problema.\n\nQueste forme sono meno comuni nell’uso quotidiano e una parafrasi più semplice può facilitarne la comprensione. Nelle costruzioni ordinarie il soggetto della strumentale coincide con chi realizza il risultato della reggente. Se il soggetto non è chiaro, esplicita il procedimento evitando un gerundio che sembri riferito alla persona sbagliata.",
+        "text": "La strumentale ha normalmente forma implicita, soprattutto con il gerundio presente. Sono possibili anche costruzioni con l’infinito sostantivato, spesso preceduto da con: Con il ripetere la prova abbiamo chiarito il problema.\n\nAnche a forza di e a furia di seguiti dall’infinito possono introdurre un’azione ripetuta che conduce a un risultato; secondo il contesto il rapporto può essere letto come mezzo o causa. Queste forme sono meno comuni nell’uso quotidiano e una parafrasi più semplice può facilitarne la comprensione. Nelle costruzioni ordinarie il soggetto della strumentale coincide con chi realizza il risultato della reggente. Se il soggetto non è chiaro, esplicita il procedimento evitando un gerundio che sembri riferito alla persona sbagliata.",
         "examples": [
           {
             "sentence": "Calcoliamo il costo per allievo dividendo la spesa totale per il numero dei partecipanti.",
@@ -3089,7 +3229,7 @@
         "examples": [
           {
             "sentence": "Rileggendo il progetto, abbiamo trovato una quota sbagliata.",
-            "explanation": "La rilettura è lo strumento della scoperta; una lettura temporale resterebbe possibile solo con un contesto diverso."
+            "explanation": "La rilettura può essere interpretata come il procedimento della scoperta; il gerundio può suggerire anche una relazione temporale."
           }
         ]
       }
@@ -3099,7 +3239,7 @@
       "steps": [
         {
           "label": "Risultato",
-          "detail": "Abbiamo trovato l’errore: il fatto ottenuto."
+          "detail": "Procedimento → regoliamo il modello confrontando le misure."
         },
         {
           "label": "Procedimento",
@@ -3107,7 +3247,7 @@
         },
         {
           "label": "Forma",
-          "detail": "Normalmente implicita, soprattutto con gerundio; anche con e infinito sostantivato."
+          "detail": "Normalmente implicita, soprattutto con il gerundio; può usare anche «con» e un infinito sostantivato."
         },
         {
           "label": "Modo diverso",
@@ -3170,7 +3310,7 @@
         "focus": "Confrontare letture strumentali, modali e causali.",
         "example": {
           "sentence": "Rileggendo il progetto, abbiamo trovato una quota sbagliata.",
-          "explanation": "La rilettura è lo strumento della scoperta; una lettura temporale resterebbe possibile solo con un contesto diverso."
+          "explanation": "La rilettura può essere interpretata come il procedimento della scoperta; il gerundio può suggerire anche una relazione temporale."
         }
       }
     },
@@ -3225,7 +3365,7 @@
     "sections": [
       {
         "title": "Il campo di validità del giudizio",
-        "text": "La subordinata limitativa precisa entro quali limiti vale il contenuto della reggente. Può riferirsi alle conoscenze di chi parla, a un argomento oppure a un punto di vista.\n\nIn Per quanto ne so, la mostra apre venerdì, il parlante non garantisce una verità assoluta: dichiara che l’informazione vale nei limiti di ciò che conosce. La dipendente non esprime necessariamente un dubbio, ma rende esplicita la base del giudizio. Per riconoscerla domanda rispetto a quale ambito o secondo quali informazioni valga l’affermazione.",
+        "text": "La subordinata limitativa precisa entro quali limiti vale il contenuto della reggente. Può riferirsi alle conoscenze di chi parla, a un argomento oppure a un punto di vista.\n\nIn Per quanto ne so, la mostra apre venerdì, il parlante non garantisce una verità assoluta: dichiara che l’informazione vale nei limiti di ciò che conosce. La dipendente non esprime necessariamente un dubbio, ma rende esplicita la base del giudizio. Per riconoscerla domanda rispetto a quale ambito o secondo quali informazioni valga l’affermazione.\n\nIn «Per quanto ne so, la sfilata inizierà alle dieci», la dipendente delimita ciò che chi parla sa. In «Per quanto sia tardi, continuo a lavorare», la stessa locuzione introduce invece una concessione.",
         "examples": [
           {
             "sentence": "Per quanto ne so, il laboratorio è chiuso.",
@@ -3249,7 +3389,7 @@
       },
       {
         "title": "Le limitative implicite",
-        "text": "La forma implicita è comune con a e infinito, soprattutto in espressioni come a giudicare da, a sentire, a vedere, a parlare di. Il soggetto può essere generico o riferirsi al parlante che compie la valutazione.\n\nLa costruzione A giudicare dai disegni non indica lo scopo del disegno né la condizione necessaria perché il mobile esista: segnala il materiale su cui si basa una stima. Per esplicitare, usa una parafrasi come se consideriamo soltanto ciò che mostrano i disegni, conservando il limite del giudizio.",
+        "text": "La forma implicita può comparire con a e infinito, per esempio in espressioni come a giudicare da e a sentire; il valore va riconosciuto nel contesto. Il soggetto può essere generico o riferirsi al parlante che compie la valutazione.\n\nLa costruzione A giudicare dai disegni non indica lo scopo del disegno né la condizione necessaria perché il mobile esista: segnala il materiale su cui si basa una stima. Per esplicitare, usa una parafrasi come se consideriamo soltanto ciò che mostrano i disegni, conservando il limite del giudizio.",
         "examples": [
           {
             "sentence": "A giudicare dai bozzetti, l’armadio occuperà tutta la parete.",
@@ -3273,7 +3413,7 @@
       "steps": [
         {
           "label": "Conoscenza",
-          "detail": "Per quanto ne so: limita l’affermazione alle informazioni disponibili."
+          "detail": "Limite della conoscenza → per quanto ne so, la sfilata inizierà alle dieci."
         },
         {
           "label": "Ambito",
@@ -3308,7 +3448,7 @@
     "recap": [
       "La subordinata limitativa precisa entro quali limiti vale il contenuto della reggente.",
       "La forma esplicita usa locuzioni come per quanto, per quello che, per ciò che, secondo quanto, quando introducono un limite del giudizio.",
-      "La forma implicita è comune con a e infinito, soprattutto in espressioni come a giudicare da, a sentire, a vedere, a parlare di.",
+      "La forma implicita può comparire con a e infinito, per esempio in espressioni come a giudicare da e a sentire; il valore va riconosciuto nel contesto.",
       "Per quanto può introdurre una limitativa oppure una concessiva."
     ],
     "review": [
@@ -3399,7 +3539,7 @@
     "sections": [
       {
         "title": "La regola e la sua eccezione",
-        "text": "La subordinata eccettuativa indica un caso che fa eccezione rispetto al contenuto della reggente. In La visita è confermata, a meno che il museo chiuda, la conferma vale con una riserva precisa: la chiusura del museo.\n\nPer riconoscerla prova la parafrasi tranne nel caso in cui. La proposizione non presenta un semplice fatto mancante, ma sottrae un’eventualità alla validità dell’affermazione principale. Il rapporto può essere vicino alla condizione; l’etichetta eccettuativa mette in evidenza la particolare organizzazione della regola e della sua eccezione.",
+        "text": "La subordinata eccettuativa indica un caso che fa eccezione rispetto al contenuto della reggente. In La visita è confermata, a meno che il museo chiuda, la conferma vale con una riserva precisa: la chiusura del museo.\n\nPer riconoscerla prova la parafrasi tranne nel caso in cui. La proposizione non presenta un semplice fatto mancante, ma sottrae un’eventualità alla validità dell’affermazione principale. Il rapporto può essere vicino alla condizione; l’etichetta eccettuativa mette in evidenza la particolare organizzazione della regola e della sua eccezione.\n\nIn «La prova si terrà, a meno che non manchi la corrente», la dipendente presenta il caso che fa eccezione. Il non dopo a meno che può essere espletivo: il significato complessivo è «tranne nel caso in cui manchi la corrente».",
         "examples": [
           {
             "sentence": "La mostra aprirà in cortile, a meno che piova.",
@@ -3413,7 +3553,7 @@
       },
       {
         "title": "Le forme esplicite",
-        "text": "Le eccettuative esplicite sono introdotte da a meno che, salvo che, tranne che, eccetto che, fuorché e locuzioni simili. Il verbo è comunemente al congiuntivo quando l’eccezione è eventuale.\n\nCon a meno che si può trovare un non espletivo: A meno che non piova può significare la stessa cosa di A meno che piova. Non interpretare quindi quel non come una negazione automatica dell’evento. Contesto e uso chiariscono se sia espletivo oppure realmente negativo nella specifica costruzione.",
+        "text": "Le eccettuative esplicite possono essere introdotte da a meno che, salvo che, tranne che, eccetto che e locuzioni simili. Il congiuntivo compare spesso quando l’eccezione è eventuale; secondo la costruzione può comparire anche l’indicativo.\n\nCon a meno che si può trovare un non espletivo: A meno che non piova può significare la stessa cosa di A meno che piova. Non interpretare quindi quel non come una negazione automatica dell’evento. Contesto e uso chiariscono se sia espletivo oppure realmente negativo nella specifica costruzione.",
         "examples": [
           {
             "sentence": "La prova si farà fuori, a meno che non piova.",
@@ -3447,7 +3587,7 @@
       "steps": [
         {
           "label": "Regola",
-          "detail": "Andremo alla mostra: decisione che normalmente vale."
+          "detail": "Regola + eccezione → la prova si tiene, salvo che manchi la corrente."
         },
         {
           "label": "Eccezione",
@@ -3573,7 +3713,7 @@
     "sections": [
       {
         "title": "Il fatto e ciò che manca",
-        "text": "La subordinata esclusiva indica che il fatto della reggente avviene senza un’altra azione o circostanza. In Luca uscì senza salutare, l’uscita si verifica e il saluto non l’accompagna.\n\nLa dipendente non formula una regola con un’eccezione: presenta direttamente qualcosa che manca nello svolgimento del fatto. Può avere sfumature vicine al modo, alla concessione o alla conseguenza, ma il suo nucleo rimane l’esclusione di un evento. Per riconoscerla chiediti quale azione non viene compiuta o non si verifica insieme alla reggente.",
+        "text": "La subordinata esclusiva indica che il fatto della reggente avviene senza un’altra azione o circostanza. In Luca uscì senza salutare, l’uscita si verifica e il saluto non l’accompagna.\n\nLa dipendente non formula una regola con un’eccezione: presenta direttamente qualcosa che manca nello svolgimento del fatto. Può avere sfumature vicine al modo, alla concessione o alla conseguenza, ma il suo nucleo rimane l’esclusione di un evento. Per riconoscerla chiediti quale azione non viene compiuta o non si verifica insieme alla reggente.\n\nIn «L’allieva uscì senza spegnere la macchina», l’uscita avviene e l’azione di spegnere non l’accompagna. In «senza che l’insegnante se ne accorgesse», la forma esplicita permette di indicare un soggetto diverso.",
         "examples": [
           {
             "sentence": "Marta consegnò il bozzetto senza firmarlo.",
@@ -3597,7 +3737,7 @@
       },
       {
         "title": "La forma esplicita",
-        "text": "L’esclusiva esplicita usa senza che e il congiuntivo. Permette di rendere evidente il soggetto della dipendente, soprattutto quando è diverso da quello della reggente: Spostai il leggio senza che il musicista se ne accorgesse.\n\nIn presenza di nessuno o niente non occorre aggiungere automaticamente un altro non dopo senza che. Controlla il significato complessivo della negazione. Se i soggetti coincidono, la forma implicita è spesso più semplice, mentre l’esplicita può essere utile quando vuoi sottolineare o chiarire il riferimento.",
+        "text": "L’esclusiva esplicita usa senza che e il congiuntivo. Permette di rendere evidente il soggetto della dipendente, soprattutto quando è diverso da quello della reggente: Spostai il leggio senza che il musicista se ne accorgesse.\n\nIn presenza di nessuno o niente non occorre aggiungere automaticamente un altro non dopo senza che. Controlla il significato complessivo della negazione. Se i soggetti coincidono, la forma implicita è spesso più semplice; se sono diversi, la forma esplicita aiuta a indicarli senza ambiguità.",
         "examples": [
           {
             "sentence": "Spostammo il tavolo senza che Sara se ne accorgesse.",
@@ -3621,7 +3761,7 @@
       "steps": [
         {
           "label": "Fatto",
-          "detail": "Marta consegna il bozzetto: l’evento della reggente avviene."
+          "detail": "Fatto + azione assente → uscì senza spegnere la macchina."
         },
         {
           "label": "Azione esclusa",
@@ -3747,7 +3887,7 @@
     "sections": [
       {
         "title": "Citare o riferire",
-        "text": "Il discorso diretto presenta parole attribuite a un parlante attraverso una citazione, normalmente segnalata da due punti e virgolette. Il discorso indiretto integra il contenuto in una frase retta da dire, affermare, chiedere, spiegare o altri verbi.\n\nNon conserva necessariamente le stesse parole, ma deve rispettare ciò che è stato comunicato e l’intenzione originaria. Può esprimere un’affermazione, una domanda, un ordine o una richiesta. Prima della trasformazione identifica chi parla, a chi si rivolge e chi riferisce il messaggio.",
+        "text": "Il discorso diretto presenta parole attribuite a un parlante attraverso una citazione, di solito tra virgolette. Quando la citazione segue il verbo che la introduce, si usano normalmente i due punti. Il verbo che introduce la citazione può anche seguirla: «Parto», dice Sara. Il discorso indiretto integra il contenuto in una frase retta da dire, affermare, chiedere, spiegare o altri verbi.\n\nNon conserva necessariamente le stesse parole, ma deve rispettare ciò che è stato comunicato e l’intenzione originaria. Può esprimere un’affermazione, una domanda, un ordine o una richiesta. Prima della trasformazione identifica chi parla, a chi si rivolge e chi riferisce il messaggio.\n\nDiscorso diretto: «La sarta dice: “Preparerò il modello domani”». Discorso indiretto: «La sarta dice che preparerà il modello il giorno dopo». Nel passaggio vanno adattati persona, tempi e riferimenti temporali quando il nuovo punto di vista lo richiede.",
         "examples": [
           {
             "sentence": "Anna dice: «Ho finito il modello».",
@@ -3795,7 +3935,7 @@
       "steps": [
         {
           "label": "Diretto",
-          "detail": "Citazione segnalata da virgolette: Sara dice: «Ho finito»."
+          "detail": "Diretto: «Preparerò il modello». Indiretto: dice che preparerà il modello."
         },
         {
           "label": "Indiretto",
@@ -3828,7 +3968,7 @@
       }
     ],
     "recap": [
-      "Il discorso diretto presenta parole attribuite a un parlante attraverso una citazione, normalmente segnalata da due punti e virgolette.",
+      "Il discorso diretto presenta parole attribuite a un parlante attraverso una citazione, di solito tra virgolette. Quando la citazione segue il verbo che la introduce, si usano normalmente i due punti.",
       "Nel passaggio all’indiretto cambiano i riferimenti personali e possessivi secondo il nuovo punto di vista: io può diventare lei, mio può diventare suo.",
       "Con una reggente al presente spesso si conservano i tempi relativi al momento originario.",
       "Le domande diventano interrogative indirette, introdotte da se per quelle totali oppure dalla parola interrogativa originaria per quelle parziali."
@@ -3921,7 +4061,7 @@
     "sections": [
       {
         "title": "Dare un nome a un elemento",
-        "text": "Il complemento di denominazione specifica con un nome proprio la denominazione di un nome comune. È frequente con nomi geografici, giorni, mesi, titoli o altre designazioni, secondo la costruzione.\n\nLa preposizione tipica è di: la città di Cremona, il mese di maggio. Per riconoscerlo controlla se il nome comune e il nome proprio indicano lo stesso referente: Cremona è proprio la città di cui si parla. Il nome non esprime possesso o appartenenza, ma identifica attraverso una denominazione.",
+        "text": "Il complemento di denominazione specifica con un nome proprio la denominazione di un nome comune. È frequente con nomi geografici, giorni, mesi, titoli o altre designazioni, secondo la costruzione.\n\nLa preposizione tipica è di: la città di Cremona, il mese di maggio. Per riconoscerlo controlla se il nome comune e il nome proprio indicano lo stesso referente: Cremona è proprio la città di cui si parla. Il nome non esprime possesso o appartenenza, ma identifica attraverso una denominazione.\n\nNel gruppo «la città di Cremona», Cremona è il nome della città. In «un articolo sulla moda», sulla moda indica invece il tema dell’articolo. Il legame va interpretato nel contesto: non ogni gruppo introdotto da di è denominazione.",
         "examples": [
           {
             "sentence": "La città di Cremona ospita laboratori di liuteria.",
@@ -3969,7 +4109,7 @@
       "steps": [
         {
           "label": "Denominazione",
-          "detail": "La città di Cremona: Cremona è il nome della città."
+          "detail": "Nome comune + nome proprio: la città di Cremona; tema: un articolo sulla moda."
         },
         {
           "label": "Specificazione",
@@ -4095,7 +4235,7 @@
     "sections": [
       {
         "title": "Limitare un giudizio",
-        "text": "Il complemento di limitazione indica rispetto a quale ambito vale una qualità, una valutazione o una condizione. In È abile nel disegno non si afferma che la persona sia abile in ogni attività: il giudizio riguarda il disegno.\n\nSi trova con aggettivi, nomi e verbi, ed è introdotto da in, di, a, per, quanto a, rispetto a e altre espressioni. Può comparire anche senza preposizione in formule particolari. La domanda utile è limitatamente a che cosa oppure sotto quale aspetto, da verificare sempre nel contesto.",
+        "text": "Il complemento di limitazione indica rispetto a quale ambito vale una qualità, una valutazione o una condizione. In È abile nel disegno non si afferma che la persona sia abile in ogni attività: il giudizio riguarda il disegno.\n\nSi trova con aggettivi, nomi e verbi, ed è introdotto da in, di, a, per, quanto a, rispetto a e altre espressioni. Può comparire anche senza preposizione in formule particolari. La domanda utile è limitatamente a che cosa oppure sotto quale aspetto, da verificare sempre nel contesto.\n\nIn «è esperta nel taglio», nel taglio delimita l’ambito del giudizio; in «è più esperta di me», di me introduce il secondo termine del confronto. Le due relazioni rispondono a scopi diversi anche quando compaiono nella stessa frase.",
         "examples": [
           {
             "sentence": "Sara è precisa nelle misure.",
@@ -4143,7 +4283,7 @@
       "steps": [
         {
           "label": "Limitazione",
-          "detail": "Abile nel disegno: l’abilità vale in quell’ambito."
+          "detail": "Ambito del giudizio: esperta nel taglio; confronto: più esperta di me."
         },
         {
           "label": "Maggioranza / minoranza",
@@ -4269,7 +4409,7 @@
     "sections": [
       {
         "title": "Dimensioni e peso",
-        "text": "I complementi di misura quantificano una grandezza. Il complemento di estensione indica lunghezza, larghezza, altezza, profondità o superficie: un pannello largo ottanta centimetri, una stanza di venti metri quadrati. Il complemento di peso o misura quantifica il peso: il tavolo pesa venti chili.\n\nQueste espressioni possono comparire senza preposizione oppure con di, per, a, secondo il verbo e la costruzione. Per analizzarle individua la grandezza, il valore e l’unità. Non classificare la quantità come oggetto solo perché segue direttamente un verbo.",
+        "text": "I complementi di misura quantificano una grandezza. Il complemento di estensione indica lunghezza, larghezza, altezza, profondità o superficie: un pannello largo ottanta centimetri, una stanza di venti metri quadrati. Il complemento di peso o misura quantifica il peso: il tavolo pesa venti chili.\n\nQueste espressioni possono comparire senza preposizione oppure con di, per, a, secondo il verbo e la costruzione. Per analizzarle individua la grandezza, il valore e l’unità. Non classificare la quantità come oggetto solo perché segue direttamente un verbo.\n\nLeggi insieme la grandezza e il contesto: in «un nastro lungo due metri» si misura l’estensione; in «ho comprato il nastro per due euro» si indica il prezzo. Non basta riconoscere una quantità: occorre capire che cosa misura.",
         "examples": [
           {
             "sentence": "Il tavolo pesa venti chili.",
@@ -4317,7 +4457,7 @@
       "steps": [
         {
           "label": "Estensione e peso",
-          "detail": "Largo un metro; pesa venti chili: dimensione oppure peso."
+          "detail": "Due metri: estensione; due euro pagati: prezzo."
         },
         {
           "label": "Distanza ed età",
@@ -4443,7 +4583,7 @@
     "sections": [
       {
         "title": "Una qualità collegata attraverso il verbo",
-        "text": "Il complemento predicativo è un nome o un aggettivo che attribuisce una qualità, uno stato o un ruolo attraverso il verbo. Non si collega soltanto a un nome: completa o accompagna ciò che il verbo dice di quel referente.\n\nSe si riferisce al soggetto è predicativo del soggetto; se si riferisce al complemento oggetto è predicativo dell’oggetto. Per riconoscerlo trova prima il predicato e i suoi argomenti, poi chiedi a chi venga attribuita la qualità o il ruolo. La concordanza aiuta quando la parola è variabile.",
+        "text": "Il complemento predicativo è un nome o un aggettivo che attribuisce una qualità, uno stato o un ruolo attraverso il verbo. Non si collega soltanto a un nome: completa o accompagna ciò che il verbo dice di quel referente.\n\nSe si riferisce al soggetto è predicativo del soggetto; se si riferisce al complemento oggetto è predicativo dell’oggetto. Per riconoscerlo trova prima il predicato e i suoi argomenti, poi chiedi a chi venga attribuita la qualità o il ruolo. La concordanza aiuta quando la parola è variabile.\n\nIn «La sarta sembra soddisfatta», soddisfatta attribuisce una qualità al soggetto attraverso il verbo. In «La classe considera riuscito il progetto», riuscito attribuisce una qualità al progetto, complemento oggetto. Chiediti a quale elemento si riferisce la qualità e quale ruolo svolge quel referente.",
         "examples": [
           {
             "sentence": "Marta sembra stanca.",
@@ -4491,7 +4631,7 @@
       "steps": [
         {
           "label": "Del soggetto",
-          "detail": "Marta sembra stanca: stanca riguarda Marta, soggetto."
+          "detail": "Sembra soddisfatta → qualità del soggetto; considera riuscito il progetto → qualità dell’oggetto."
         },
         {
           "label": "Dell’oggetto",
@@ -4617,7 +4757,7 @@
     "sections": [
       {
         "title": "Dove avviene il fatto: la locativa",
-        "text": "La subordinata locativa indica il luogo, reale o figurato, in cui si svolge l’azione della reggente o verso cui essa si dirige. Può essere introdotta da «dove», «da dove», «fin dove» o espressioni simili e ha una forma esplicita con verbo finito.\n\nNon confonderla con una relativa: nella relativa l’avverbio dove riprende un nome espresso, come laboratorio; nella locativa il luogo è indicato dalla proposizione senza un antecedente nominale espresso. La frase può però ammettere analisi diverse se un antecedente è sottinteso: osserva sempre il contesto.",
+        "text": "La subordinata locativa indica il luogo, reale o figurato, in cui si svolge l’azione della reggente o verso cui essa si dirige. Può essere introdotta da «dove», «da dove», «fin dove» o espressioni simili e ha una forma esplicita con verbo finito.\n\nNon confonderla con una relativa: nella relativa l’avverbio dove riprende un nome espresso, come laboratorio; nella locativa il luogo è indicato dalla proposizione senza un antecedente nominale espresso. La frase può però ammettere analisi diverse se un antecedente è sottinteso: osserva sempre il contesto.\n\nIn «Lavoro dove la luce è migliore», dove la luce è migliore esprime il luogo. In «Oltre a cucire, disegna il modello», oltre a cucire aggiunge un’azione. In «Disegna invece di cucire», invece di cucire contrappone l’azione non scelta a quella svolta.",
         "examples": [
           {
             "sentence": "Riponi il righello dove trovi spazio.",
@@ -4677,7 +4817,7 @@
       "steps": [
         {
           "label": "Dove?",
-          "detail": "La locativa indica il luogo dell’azione."
+          "detail": "Dove lavoro → luogo; oltre a cucire → aggiunta; invece di cucire → contrasto."
         },
         {
           "label": "Che cosa in più?",
@@ -4748,7 +4888,7 @@
         "focus": "Distinguere relativa impropria e proposizione incidentale.",
         "example": {
           "sentence": "Cerco una persona che mi consigli.",
-          "explanation": "Chi mi consigli ha una sfumatura di scopo: cerco una persona perché mi consigli."
+          "explanation": "Che mi consigli ha una sfumatura di scopo: cerco una persona perché mi consigli."
         }
       }
     },

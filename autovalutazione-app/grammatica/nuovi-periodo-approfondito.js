@@ -36,9 +36,9 @@ const groups=[
 ],['Completa con «che»: «Saluto Nora, ___ entra in aula».','che','Che riprende Nora e introduce una relativa.'],['Seleziona la proposizione relativa.',['Ho','incontrato','Lia,','che','entrava','in','aula.'],[3,4,5,6],'Che entrava in aula precisa Lia e può suggerire il tempo dell’incontro.']],
 ['Principale, coordinate e subordinate',[
 ['In «Quando Lea arriva, Nora legge e Luca annota», quale proposizione è principale?','Nora legge',['quando Lea arriva','e Luca annota'],'Nora legge è la principale; Luca annota è coordinata.'],
-['Nello stesso periodo, «e Luca annota» è…','coordinata alla principale',['subordinata causale','interrogativa indiretta'],'E collega la seconda azione alla principale sullo stesso piano.'],
+['In «Quando Lea arriva, Nora legge e Luca annota», «e Luca annota» è…','coordinata alla principale',['subordinata causale','interrogativa indiretta'],'E collega la seconda azione alla principale sullo stesso piano.'],
 ['In «Nora spiega che il banco è libero perché la classe è uscita», da quale verbo dipende «perché la classe è uscita»?','è libero',['spiega direttamente','è uscita'],'La causale spiega perché il banco è libero.'],
-['Nello stesso periodo, che grado ha la causale rispetto a spiega?','secondo',['primo','terzo'],'La causale dipende dalla completiva che il banco è libero, di primo grado.'],
+['In «Nora spiega che il banco è libero perché la classe è uscita», che grado ha la causale rispetto a spiega?','secondo',['primo','terzo'],'La causale dipende dalla completiva che il banco è libero, di primo grado.'],
 ['Qual è il primo passo per analizzare un periodo lungo?','individuare i predicati completi',['contare soltanto le virgole','cercare una sola congiunzione'],'I predicati aiutano a distinguere i nuclei delle proposizioni.']
 ],['Completa con «e»: «Lia misura ___ Nora annota».','e','E coordina le due proposizioni.'],['Seleziona la temporale iniziale.',['Quando','Lia','arriva,','Nora','legge','e','Luca','annota.'],[0,1,2],'Quando Lia arriva indica il momento.']]
 ];

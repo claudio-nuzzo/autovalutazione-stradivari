@@ -24,7 +24,7 @@ const rows=[
 ['Ausiliari',2,'In «Sono arrivati i campioni», quale ausiliare compare?','essere',['avere','stare'],'Sono è una forma dell’ausiliare essere.'],
 ['Ausiliari',2,'Quale frase contiene essere con funzione di copula, non ausiliare?','La cornice è leggera.',['La cornice è stata riparata.','La cornice è caduta.'],'È collega il soggetto alla qualità leggera; nelle altre frasi partecipa a forme verbali composte.'],
 ['Ausiliari',3,'Quale frase contiene avere con significato di possesso?','Ho due matite.',['Ho comprato due matite.','Ho scelto due matite.'],'In «Ho due matite», ho è verbo autonomo e indica possesso; in «Ho comprato» e «Ho scelto» forma tempi composti.'],
-['Ausiliari',3,'Quale forma concorda con «le allieve»?','sono arrivate',['sono arrivato','hanno arrivate'],'Con essere il participio arrivato concorda con il soggetto femminile plurale.'],
+['Ausiliari',3,'Quale forma concorda con «le allieve»?','sono arrivate',['sono arrivato','hanno arrivate'],'Con essere il participio concorda: arrivate è femminile plurale, come le allieve.'],
 ['Verbi · Passivo',1,'Quale passivo corrisponde a «Il tecnico monta il tavolo»?','Il tavolo è montato dal tecnico.',['Il tecnico è montato dal tavolo.','Il tavolo monta il tecnico.'],'Il tavolo, oggetto dell’attiva, diventa soggetto della passiva.'],
 ['Verbi · Passivo',2,'Quale forma mantiene il passato prossimo di «Lia ha cucito la fodera»?','La fodera è stata cucita da Lia.',['La fodera sarà cucita da Lia.','La fodera è cucita da Lia.'],'È stata cucita è un passato prossimo passivo.'],
 ['Verbi · Passivo',2,'In «Il telo viene spostato dal vento», il soggetto è…','il telo',['il vento','spostato'],'Il telo subisce l’azione; dal vento esprime la causa efficiente.'],

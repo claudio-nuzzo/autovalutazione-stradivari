@@ -78,5 +78,48 @@ exact('Ortografia',2,'Completa con l’avverbio di luogo accentato: «Il righell
 exact('Ortografia',2,'Completa con la forma del verbo dare: «Marta ___ una mano a Lea».',['dà'],'Dà, indicativo presente di dare, porta l’accento grave.');
 tokens('Ortografia',2,'Seleziona tutte le forme del verbo avere.',['Hai','un','quaderno','e','ho','una','matita.'],[0,4],'Hai e ho sono forme del verbo avere.');
 tokens('Ortografia',2,'Seleziona tutte le parole accentate.',['Sì,','il','caffè','è','pronto.'],[0,2,3],'Sì, caffè ed è sono tre parole accentate.');
+choice('Suoni e sillabe',1,'Quale divisione in sillabe è corretta?','na-stro',['nas-tro','n-astro','na-st-ro'],'La s seguita da consonante resta con il gruppo che segue: na-stro.');
+choice('Suoni e sillabe',2,'Quale parola contiene uno iato?','boa',['piuma','fiore','tuoi'],'In bo-a le vocali o e a appartengono a due sillabe.');
+choice('Modi verbali',1,'Quale forma è un congiuntivo?','che la sarta cucia',['la sarta cuce','la sarta cucirebbe','cucite!'],'Cucia è congiuntivo presente; le altre forme sono indicativo, condizionale e imperativo.');
+choice('Formazione delle parole',1,'Quale parola si forma aggiungendo un prefisso a tagliare?','ritagliare',['taglierina','taglio','tagliato'],'Il prefisso ri- precede la base tagliare.');
+choice('Significato e registro',1,'Quale parola indica una categoria più generale di velluto?','tessuto',['abito','giacca','bottone'],'Il velluto è un tipo di tessuto.');
+choice('Interiezioni',1,'In «Ahi, mi sono punta con uno spillo!», quale parola esprime la reazione?','Ahi',['punta','spillo','con'],'Ahi esprime dolore nella situazione descritta.');
+choice('Verbi · Uso dei tempi',2,'In «Quando arrivai, Lea aveva già tagliato il tessuto», quale fatto avvenne prima?','Lea tagliò il tessuto.',['Io arrivai.','I due fatti avvennero necessariamente insieme.','Non è possibile ricavarlo.'],'Aveva tagliato indica un fatto precedente al riferimento passato arrivai.');
+// Nuove attività originali: i riferimenti didattici sono nel registro di revisione.
+choice('Significato e registro',2,'In «Nora ha perso il filo del discorso», che cosa significa «perdere il filo»?','Non riuscire più a seguire il discorso.',['Lasciar cadere del filo sul pavimento.','Terminare un lavoro a maglia.','Parlare più forte.'],'Qui filo è figurato: il contesto riguarda un discorso, non un oggetto.');
+choice('Significato e registro',2,'Quale parola indica la categoria più generale che comprende flauto e tromba?','strumento musicale',['melodia','tastiera','cassa'],'Il flauto e la tromba sono tipi di strumento musicale; melodia indica invece una successione di suoni.');
+choice('Significato e registro',2,'Nella frase «Lo scaffale è stabile», quale parola esprime il contrario di «stabile»?','instabile',['sicuro','solido','fermo'],'Instabile esprime il contrario di stabile nel contesto.');
+choice('Significato e registro',3,'Scegli il termine più adatto a una richiesta cortese a un ufficio. «Buongiorno, ___ inviarmi il modulo?»','potrebbe',['ehi, puoi','dai, devi','oh, sai'],'Potrebbe è una forma cortese adatta alla situazione; la chiarezza rimane importante.');
+choice('Significato e registro',3,'In quale frase «leggero» riguarda il peso?','Il pacco è leggero.',['La pioggia è leggera.','Il film è leggero.','Il commento è leggero.'],'Nel caso del pacco leggero riguarda il peso; nelle altre frasi descrive qualità diverse.');
+choice('Significato e registro',2,'Quale coppia contiene una categoria generale e un suo esempio specifico?','capo di abbigliamento; gonna',['gonna; manica','libro; pagina','albero; foglia'],'Una gonna è un capo di abbigliamento; nelle altre coppie il secondo elemento non è un tipo del primo.');
+exact('Significato e registro',2,'Completa scegliendo tra «formale» e «informale»: «Gentile professoressa, potrebbe ripetere la consegna?» usa un registro ___.',['formale'],'La formula di cortesia e il condizionale indicano qui un registro formale.');
+tokens('Significato e registro',2,'Seleziona la parola che in questa frase è usata in senso figurato.',['Ho','una','montagna','di','compiti','.'],[2],'Montagna indica una grande quantità di compiti, non un rilievo geografico.');
+// Punteggiatura: legami e intenzione comunicativa.
+choice('Punteggiatura',1,'Quale segno conclude una domanda diretta?','?',['.',':'],'Il punto interrogativo segnala la domanda diretta.');
+choice('Punteggiatura',2,'Quale frase racchiude l’inciso tra due virgole?','Lia, dopo la pausa, riprende.',['Lia, dopo la pausa riprende,','Lia dopo, la pausa riprende.'],'Le due virgole delimitano dopo la pausa.');
+choice('Punteggiatura',2,'Quale frase presenta un elenco introdotto da due punti?','Servono tre cose: carta, colla e forbici.',['Servono tre cose? carta, colla e forbici.','Servono tre cose! carta, colla e forbici.'],'I due punti introducono l’elenco annunciato.');
+choice('Punteggiatura',2,'Quale frase contiene una domanda diretta?','«Hai finito?», chiede Lia.',['Lia chiede se hai finito.','Lia sa che hai finito.'],'Le parole riportate direttamente contengono una domanda.');
+choice('Punteggiatura',2,'Quale frase contiene una domanda indiretta?','Ada chiede se la mostra è aperta.',['Ada chiede: «La mostra è aperta?»','La mostra è aperta?'],'La domanda è inserita in un enunciato dichiarativo.');
+choice('Punteggiatura',2,'Quale frase segue la punteggiatura consueta senza inciso?','La classe prepara la mostra.',['La classe, prepara la mostra.','La classe prepara, la mostra.'],'Di norma una sola virgola non separa il soggetto dal predicato.');
+choice('Punteggiatura',3,'In «Ada, che ama leggere, sorride», le virgole…','delimitano un inciso',['introducono un elenco','concludono la frase'],'Che ama leggere è un’informazione inserita tra soggetto e predicato.');
+choice('Punteggiatura',3,'In «Lia apre la finestra; Ada accende la luce», il punto e virgola…','separa due proposizioni collegate',['introduce una domanda diretta','sostituisce un apostrofo'],'Il punto e virgola separa due proposizioni vicine nel contesto.');
+// Ortografia: scegli la grafia osservando la funzione.
+choice('Ortografia',1,'Completa: «Ada ___ letto il libro».','ha',['a','à'],'Ha è una forma del verbo avere.');
+choice('Ortografia',2,'Completa: «Lia va ___ scuola».','a',['ha','à'],'A introduce una destinazione.');
+choice('Ortografia',2,'Quale forma completa «___ il programma?»','Qual è',['Qual’è','Quale’'],'Qual è si scrive senza apostrofo.');
+choice('Ortografia',2,'Quale forma completa «Ne manca un ___»?','po’',['pò','po'],'Po’ si scrive con l’apostrofo.');
+choice('Ortografia',2,'Completa: «Ada ___ un libro a Lia».','dà',['da','da’'],'Dà è la terza persona singolare del verbo dare.');
+choice('Ortografia',3,'Completa: «Ada parla ___ ascolta».','e',['è','é'],'E collega due azioni.');
+choice('Ortografia',3,'Quale parola indica due elementi considerati insieme?','coppia',['copia','copìa'],'Coppia si scrive con doppia p.');
+exact('Ortografia',2,'Correggi la grafia: «squola» → ___.',['scuola'],'Scuola si scrive con sc.');
+// Formazione delle parole: esempi originali.
+choice('Formazione delle parole',1,'Quale parola contiene il prefisso ri-?','rifare',['fare','fatto'],'Ri- precede la base fare.');
+choice('Formazione delle parole',2,'Quale coppia mostra un cambiamento di numero senza creare una nuova parola?','gatto / gatti',['fiore / fioraio','carta / cartiera'],'Gatto e gatti sono forme flesse dello stesso nome.');
+choice('Formazione delle parole',2,'Quale nome di persona deriva da fiore con un suffisso?','fioraio',['fiore','rifiorire'],'Il suffisso -aio contribuisce a formare fioraio.');
+choice('Formazione delle parole',2,'Quale parola è un diminutivo di casa?','casetta',['caserma','casato'],'Casetta indica una casa piccola.');
+choice('Formazione delle parole',2,'Quale parola è formata da due basi lessicali?','portafoglio',['fioraio','rifare'],'Portafoglio unisce porta e foglio.');
+choice('Formazione delle parole',3,'Quale parola non indica un tipo di botte ed è un falso alterato?','bottone',['botticella','botticina'],'Bottone non indica una botte grande: è un falso alterato.');
+exact('Formazione delle parole',2,'Scrivi il prefisso di «rifare»: ___.',['ri','ri-'],'Ri- precede fare.');
+exact('Formazione delle parole',3,'Scrivi la forma plurale di «il gatto» senza articolo: ___.',['gatti'],'Gatti è la forma plurale del nome gatto.');
 window.ATELIER_NEW_ORTOGRAFIA=items;
 })();

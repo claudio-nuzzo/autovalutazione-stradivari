@@ -66,5 +66,23 @@ choice('Nome',3,'In quale frase «capitale» è femminile e indica una città?',
 choice('Nome',3,'Quale coppia contiene due nomi primitivi, non derivati?','legno; fiore',['legname; fioraio','legnoso; fiorista'],'Legno e fiore sono basi da cui derivano altre parole.');
 choice('Nome',3,'Quale nome composto ha plurale invariabile?','il portacenere → i portacenere',['il capostazione → i capistazione','la ferrovia → le ferrovie'],'Portacenere resta uguale nella forma; cambia l’articolo.');
 choice('Nome',3,'Quale plurale indica le due parti del corpo umano?','le braccia',['i bracci','le braccie'],'Il plurale braccia indica normalmente le parti del corpo; bracci si usa anche per elementi meccanici.');
+// Articolo: esempi originali basati sui casi discussi nel notebook.
+choice('Articolo',1,'Completa: «___ zaino è aperto».','Lo',['Il','La'],'Davanti a z iniziale si usa lo.');
+choice('Articolo',2,'Quale gruppo contiene un articolo partitivo?','Ho comprato delle pere.',['Il colore delle pere è vivace.','Parliamo delle pere raccolte.'],'Delle pere indica una quantità imprecisata; negli altri esempi delle introduce un complemento.');
+choice('Articolo',2,'Completa: «___ stesso quaderno è qui».','Lo',['Il','Gli'],'L’articolo precede stesso, che comincia per s seguita da consonante.');
+choice('Articolo',2,'Quale gruppo è scritto correttamente?','un’amica',['un’ amica','un’ amico'],'Amica è femminile: una si può elidere davanti a vocale.');
+choice('Articolo',3,'In «Il gatto è un mammifero», il determinativo presenta…','una categoria generale',['solo un gatto già nominato','una quantità imprecisata'],'La frase attribuisce una proprietà alla categoria dei gatti.');
+choice('Articolo',3,'Quale frase usa delle come preposizione articolata?','Conosco il profumo delle rose.',['Ho raccolto delle rose.','Sono sbocciate delle rose.'],'Delle rose completa il nome profumo: equivale a di + le rose.');
+exact('Articolo',2,'Scrivi il solo articolo determinativo: «___ psicologi».',['gli'],'Davanti a ps si usa gli al plurale maschile.');
+exact('Articolo',2,'Scrivi il solo articolo indeterminativo maschile: «___ amico».',['un'],'Un maschile non richiede apostrofo.');
+// Nome: esercizi originali su forma e significato.
+choice('Nome',1,'Quale nome indica un insieme anche al singolare?','sciame',['ape','fiore'],'Sciame indica un insieme di insetti.');
+choice('Nome',2,'Quale coppia mantiene la stessa forma del nome al maschile e al femminile?','il cantante; la cantante',['il fratello; la sorella','il cugino; la cugina'],'Cantante ha la stessa forma; cambia l’articolo.');
+choice('Nome',2,'Quale plurale corrisponde al singolare «camicia»?','camicie',['camicce','camicee'],'La i di camicia si conserva nel plurale camicie.');
+choice('Nome',2,'Quale coppia contiene due nomi con significati diversi, non il maschile e il femminile della stessa persona?','il panno; la panna',['il cugino; la cugina','il maestro; la maestra'],'Panno e panna indicano cose diverse.');
+choice('Nome',3,'Quale parola non indica un tipo di botte ed è un falso alterato?','bottone',['botticella','botticina'],'Bottone è un falso alterato: non indica una botte grande.');
+choice('Nome',3,'In «La capitale della Francia è Parigi», capitale indica…','una città',['un patrimonio','una somma investita'],'La capitale indica qui una città; il capitale può indicare un patrimonio.');
+exact('Nome',2,'Scrivi il plurale del nome «goccia»: ___.',['gocce'],'Nel plurale gocce la i non si conserva.');
+exact('Nome',2,'Scrivi il plurale del nome «farmacia»: ___.',['farmacie'],'In farmacia la i è accentata nella pronuncia e si conserva al plurale.');
 window.ATELIER_NEW_ARTICOLO_NOME=items;
 })();

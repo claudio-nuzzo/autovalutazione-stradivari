@@ -115,7 +115,7 @@ window.ATELIER_CONTENT = {
       "options": [],
       "answer": null,
       "solution": "uno schizzo; un’idea; un’etichetta oppure una etichetta.",
-      "feedback": "Davanti a schizzo maschile si usa uno. Davanti a etichetta si può usare la forma elisa un’ oppure la forma intera una.",
+      "feedback": "Davanti a schizzo maschile si usa uno. Idea è femminile: davanti alla vocale, una può elidersi in un’. Anche davanti a etichetta si può usare la forma elisa un’ oppure la forma intera una.",
       "minutes": 3,
       "source": "Banca originale articolo · 8",
       "review": "bozza"
@@ -220,7 +220,7 @@ window.ATELIER_CONTENT = {
       "options": [],
       "answer": null,
       "solution": "del legno; della vernice; agli studenti; sullo sgabello.",
-      "feedback": "Del legno e della vernice sono articoli partitivi (quantità non precisate); agli studenti e sullo sgabello sono preposizioni articolate. Le forme si accordano con genere, numero e iniziale del nome.",
+      "feedback": "Del e della sono articoli partitivi nelle espressioni del legno e della vernice (quantità non precisate); agli e sullo sono preposizioni articolate. Le forme si accordano con genere, numero e iniziale del nome.",
       "minutes": 4,
       "source": "Banca originale articolo · 15",
       "review": "bozza"
@@ -309,8 +309,8 @@ window.ATELIER_CONTENT = {
       "prompt": "La nota è sullo pagina, il disegno è nello cartellina e i materiali sono ai scaffali.",
       "options": [],
       "answer": null,
-      "solution": "La nota è sulla pagina, il disegno è nella cartellina e i materiali sono sugli scaffali.",
-      "feedback": "pagina e cartellina sono femminili singolari: sulla, nella. Scaffali è maschile plurale con s + consonante: sugli.",
+      "solution": "La nota è sulla pagina, il disegno è nella cartellina e i materiali sono agli scaffali.",
+      "feedback": "pagina e cartellina sono femminili singolari: sulla, nella. Scaffali è maschile plurale con s + consonante: agli.",
       "minutes": 4,
       "source": "Banca originale articolo · 21",
       "review": "bozza"
@@ -480,8 +480,8 @@ window.ATELIER_CONTENT = {
       "prompt": "Inserisci articoli determinativi, indeterminativi o partitivi secondo il significato.\n\nPer ___ seduta del prototipo useremo ___ legno chiaro e ___ imbottitura. Aggiungeremo anche ___ rivetti e ___ stoffa resistente. Domani arriveranno ___ campioni; la quantità non è precisata.",
       "options": [],
       "answer": null,
-      "solution": "Per la seduta useremo del legno chiaro e un’imbottitura (oppure una imbottitura). Aggiungeremo anche dei rivetti e della stoffa resistente. Domani arriveranno dei campioni.",
-      "feedback": "La scheda identifica una seduta (la); indica quantità non precisate di legno, rivetti, stoffa e campioni (del, dei, della, dei); davanti a imbottitura sono possibili un’ oppure la forma intera una.",
+      "solution": "Una possibile soluzione: per la seduta useremo del legno chiaro e un’imbottitura (oppure una imbottitura). Aggiungeremo anche dei rivetti e della stoffa resistente. Domani arriveranno dei campioni.",
+      "feedback": "Questa è una possibile scelta: i partitivi del, dei e della indicano quantità non precisate. In un contesto diverso possono essere adatti anche articoli determinativi, per esempio i rivetti già individuati o l’imbottitura già nota. Per campioni la quantità non è precisata.",
       "minutes": 5,
       "source": "Banca originale articolo · 32",
       "review": "bozza"
@@ -932,7 +932,7 @@ window.ATELIER_CONTENT = {
       "prompt": "«Dopo la lezione, il gruppo ha confrontato due campioni e ha annotato le differenze.»\n\nIndica soggetto, predicati e complementi oggetto delle proposizioni coordinate.",
       "options": [],
       "answer": null,
-      "solution": "soggetto sottinteso comune: il gruppo; predicati: ha confrontato, ha annotato; complementi oggetto: due campioni, le differenze.",
+      "solution": "soggetto: il gruppo, espresso nella prima proposizione e sottinteso nella seconda; predicati: ha confrontato, ha annotato; complementi oggetto: due campioni, le differenze.",
       "feedback": "il soggetto espresso all’inizio vale anche per il secondo verbo coordinato.",
       "minutes": 8,
       "source": "Banca originale logica · 25",

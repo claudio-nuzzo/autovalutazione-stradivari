@@ -54,5 +54,27 @@ exact('Pronomi',2,'Completa con «lo», «la», «li» o «le»: «Il campione? 
 exact('Pronomi',2,'Completa con «lo», «la», «li» o «le»: «Le misure? ___ verifico subito».',['le'],'Le riprende le misure, femminile plurale, come oggetto diretto.');
 exact('Pronomi',3,'Completa con «che» o «cui»: «Il disegno di ___ parli è sul banco».',['cui'],'Dopo la preposizione di si usa qui il relativo cui: di cui.');
 tokens('Pronomi',3,'Seleziona i pronomi personali della frase.',['Luca','mi','mostra','il','modello','e','io','lo','osservo.'],[1,6,7],'Mi, io e lo sono pronomi personali; il è un articolo.');
+choice('Pronomi',2,'La modella indossa l’abito e lo mostra. Quale funzione ha «lo»?','pronome personale complemento oggetto',['articolo determinativo','pronome interrogativo'],'Lo richiama l’abito e risponde alla domanda: mostra che cosa?');
+choice('Pronomi',2,'Il sarto invia il figurino al cliente: ___ invia subito. Quale forma completa la frase?','glielo',['gli lo','gliela'],'Glielo unisce il riferimento al cliente, destinatario, e al figurino, oggetto inviato.');
+choice('Pronomi',2,'In quale frase «mio» è un pronome possessivo?','Il tuo metro è qui; il mio è sul banco.',['Il mio metro è sul banco.','Il mio progetto è pronto.'],'Il mio sottintende il nome metro; nelle altre frasi mio accompagna un nome.');
+choice('Pronomi',3,'In quale frase «chi» è un pronome relativo misto?','Chi realizza il modello controlla le misure.',['Chi realizza il modello?','Non so chi realizzi il modello.'],'In «Chi realizza il modello controlla le misure», chi equivale a «la persona che»; nelle altre frasi introduce una domanda diretta o indiretta.');
+// Aggettivo: esercizi originali su concordanza, gradi e funzione.
+choice('Aggettivo',1,'In «Ada legge un libro interessante», quale parola descrive il libro?','interessante',['legge','un'],'Interessante attribuisce una qualità al libro.');
+choice('Aggettivo',2,'Quale forma completa «due ragazze ___»?','curiose',['curioso','curiosi'],'Curiose concorda con ragazze, femminile plurale.');
+choice('Aggettivo',2,'In «Questo quaderno è nuovo», questo è…','un aggettivo dimostrativo',['un pronome dimostrativo','un verbo'],'Questo accompagna il nome quaderno.');
+choice('Aggettivo',2,'In «Questo è nuovo», questo è…','un pronome dimostrativo',['un aggettivo dimostrativo','un articolo'],'Questo indica un elemento senza accompagnare un nome espresso.');
+choice('Aggettivo',3,'Quale espressione contiene un superlativo relativo?','il più alto della classe',['molto alto','alto come Ada'],'Il più alto della classe confronta un elemento con un insieme.');
+choice('Aggettivo',3,'Quale forma esprime il comparativo di maggioranza di buono?','migliore',['ottimo','buonissimo'],'Migliore è una forma del comparativo di maggioranza; ottimo e buonissimo sono superlativi assoluti.');
+exact('Aggettivo',2,'Scrivi il plurale maschile di «felice»: ___.',['felici'],'Felice ha il plurale felici.');
+exact('Aggettivo',2,'Scrivi il comparativo di maggioranza sintetico di «cattivo»: ___.',['peggiore'],'Peggiore è la forma sintetica del comparativo di maggioranza.');
+// Pronomi: esercizi originali su riferimento e funzione.
+choice('Pronomi',1,'In «Ada saluta Lia; lei sorride», quale parola è un pronome personale?','lei',['saluta','sorride'],'Lei è un pronome personale; il contesto non precisa necessariamente chi sorride.');
+choice('Pronomi',2,'In «Ho visto Luca e l’ho salutato», chi è ripreso da l’?','Luca',['chi parla','una persona non nominata'],'L’ riprende Luca come complemento oggetto.');
+choice('Pronomi',2,'Quale frase usa questo come pronome?','Questo è pronto.',['Questo libro è pronto.','Questo foglio è pronto.'],'In «Questo è pronto», questo indica un elemento senza accompagnare un nome espresso.');
+choice('Pronomi',2,'Completa: «La persona ___ ho parlato arriva».','di cui',['che','cui'],'Parlare di qualcuno richiede di: la persona di cui ho parlato.');
+choice('Pronomi',3,'In «Chi ascolta impara», chi equivale a…','la persona che',['la cosa che','perché'],'Chi unisce il riferimento a una persona e il relativo che.');
+choice('Pronomi',3,'In «La penna che uso è blu», che ha funzione di…','complemento oggetto',['soggetto','complemento di termine'],'Uso che cosa? La penna: che è oggetto di uso.');
+exact('Pronomi',2,'Completa con il pronome personale atono: «Scrivo ad Ada» → «___ scrivo».',['le'],'Le sostituisce ad Ada come complemento di termine.');
+exact('Pronomi',2,'Completa con il pronome relativo: «Il libro ___ leggo è interessante».',['che'],'Che riprende libro e fa da oggetto del verbo leggo.');
 window.ATELIER_NEW_PRONOMI_AGGETTIVI=bank;
 })();

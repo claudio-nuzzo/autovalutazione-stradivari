@@ -109,3 +109,16 @@ body[data-view="teoria"] #teoria{display:block}
   #learningSetup,#classRaces,.final-check-entry{scroll-margin-top:72px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.theory-comic{margin:1.5rem 0}.theory-comic img{display:block;width:100%;height:auto;border-radius:12px}.theory-comic figcaption{padding:.75rem 1rem;background:var(--theory-soft,var(--cream));border-radius:0 0 12px 12px}
+
+.theory-audio{margin:1rem 0;padding:1rem;border:1px solid #d5c9c4;border-radius:.75rem;background:#fff}.theory-audio audio{width:100%;max-width:36rem}.theory-audio summary{cursor:pointer;font-weight:600}.theory-audio details p{line-height:1.55}
+
+.theory-translations{margin:1rem 0;padding:1rem;border:1px solid #d5c9c4;border-radius:.75rem;background:#fff}.theory-translations summary{cursor:pointer;font-weight:600}.theory-translations section{padding:.25rem 0}.theory-translations p{line-height:1.55}
+
+/* Supporti di lettura e bersagli tattili anche nel ripasso. */
+.path-dsa .theory-lesson :is(p,li,.example-sentence,.theory-lead),
+.path-dsa .theory-infographic p{line-height:1.85}
+.theory-audio summary,.theory-translations summary{min-height:44px;padding-block:10px}
+@media(max-width:680px){#learningSteps button:focus-visible{outline-offset:-3px}}
+@media(max-height:500px) and (orientation:landscape){#learningSteps,body[data-view="work"] .lesson-progress{position:static}}

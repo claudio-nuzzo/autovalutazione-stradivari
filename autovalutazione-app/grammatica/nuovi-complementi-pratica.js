@@ -37,7 +37,7 @@ const data=[
 ['In «Luca pranza con la sorella», il gruppo finale esprime…','compagnia',['unione','mezzo'],'La sorella è la persona insieme alla quale Luca pranza.'],
 ['In «Luca esce con una borsa», il gruppo finale esprime…','unione',['compagnia','termine'],'La borsa è la cosa portata insieme.'],
 ['Quale frase contiene compagnia?','Disegno insieme a un’amica.',['Disegno con una matita.','Disegno per un’amica.'],'Un’amica è la persona che partecipa all’azione.'],
-['Quale frase contiene unione?','Viaggio con una valigia.',['Viaggio con la guida.','Viaggio verso la costa.'],'La valigia è una cosa portata con sé.'],
+['Quale frase contiene unione?','Viaggio con una valigia.',['Viaggio con mia sorella.','Viaggio verso la costa.'],'La valigia è una cosa portata con sé.'],
 ['In «Nina cammina con il cane», il gruppo finale esprime…','compagnia',['mezzo','materia'],'Il cane accompagna Nina.']
 ],['Scrivi il complemento di compagnia in «Lavoro con Ada».','con Ada','Ada è la persona insieme alla quale lavoro.'],['Scrivi il complemento di unione in «Esco con il quaderno».','con il quaderno','Il quaderno è la cosa portata con sé.'],['Seleziona il complemento di compagnia.',['Paolo','parte','insieme','a','Lia.'],[2,3,4],'Insieme a Lia indica la persona che accompagna Paolo.']],
 ['Materia e qualità',[
@@ -98,5 +98,14 @@ const data=[
 ],['Scrivi il complemento di privazione in «La vetrina è priva di maniglie».','di maniglie','Di maniglie indica ciò che manca.'],['Scrivi il complemento di abbondanza in «Il vaso è pieno di fiori».','di fiori','Di fiori indica ciò che riempie il vaso.'],['Seleziona il complemento di vantaggio.',['Raccogliamo','fondi','a','favore','della','biblioteca.'],[2,3,4,5],'A favore della biblioteca indica la beneficiaria della raccolta.']]
 ];
 for(const [group,choices,e1,e2,t] of data){for(const [q,a,w,f] of choices)choice(group,q,a,w,f);exact(group,...e1);exact(group,...e2);tokens(group,...t)}
+// Attività originali aggiunte in coda per conservare gli ID precedenti.
+choice('Altri complementi','In «Lina separa le carte usate da quelle nuove», «da quelle nuove» indica…','separazione',['origine','moto da luogo'],'Il gruppo indica da quali carte vengono separate quelle usate.');
+choice('Altri complementi','In «La giovane discende da una famiglia di insegnanti», il gruppo finale indica…','origine',['separazione','pena'],'Il gruppo precisa l’origine familiare.');
+choice('Altri complementi','Quale frase indica uno svantaggio per i partecipanti?','La modifica va a danno dei partecipanti.',['La modifica è discussa dai partecipanti.','La modifica è utile ai partecipanti.'],'A danno dei partecipanti indica chi subisce uno svantaggio.');
+choice('Altri complementi','In «Il contenitore è privo di coperchio», «di coperchio» indica…','privazione',['abbondanza','specificazione'],'Il coperchio è ciò che manca al contenitore.');
+exact('Altri complementi','Scrivi il complemento di separazione in «Lia divide i fogli bianchi da quelli colorati».','da quelli colorati','Da quelli colorati indica ciò da cui i fogli bianchi vengono separati.');
+exact('Altri complementi','Scrivi il complemento di colpa in «Il concorrente è accusato di frode».','di frode','Di frode indica il fatto contestato.');
+tokens('Altri complementi','Seleziona il complemento di pena.',['La','squadra','è','punita','con','una','squalifica.'],[4,5,6],'Con una squalifica indica la sanzione inflitta.');
+tokens('Altri complementi','Seleziona il complemento di abbondanza.',['Il','vaso','è','colmo','di','fiori.'],[4,5],'Di fiori indica ciò che riempie il vaso.');
 window.ATELIER_NEW_COMPLEMENTI_PRATICA=out;
 })();

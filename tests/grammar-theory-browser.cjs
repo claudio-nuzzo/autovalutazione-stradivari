@@ -95,6 +95,24 @@ async function checkProductionGate(browser) {
       await page.locator('.theory-lesson').waitFor({ state: 'visible' });
       assert.equal(await page.locator('.theory-lesson').getAttribute('data-theory-topic'), topic);
       assert.equal(await page.locator('.theory-anchor .example-sentence').innerText(), lesson.anchor.sentence);
+      const comic = page.locator('.theory-comic img');
+      assert.equal(await comic.count(), 1);
+      assert.ok(await comic.getAttribute('alt'));
+      const imageFile = (await comic.getAttribute('src')).replace(/^immagini\//, '');
+      assert.ok(fs.statSync(path.join(root, 'immagini', imageFile)).size > 1000);
+      {
+        const audio = page.locator('.theory-audio audio');
+        assert.equal(await audio.count(), 1);
+        assert.equal(await audio.getAttribute('preload'), 'none');
+        const file = (await audio.getAttribute('src')).replace(/^audio\//, '');
+        assert.ok(fs.statSync(path.join(root, 'audio', file)).size > 1000);
+        assert.ok(await page.locator('.theory-audio details p').count() > 0);
+      }
+      {
+        assert.equal(await page.locator('.theory-translations [lang="en"]').count(), 1);
+        assert.equal(await page.locator('.theory-translations [lang="ar"][dir="rtl"]').count(), 1);
+        assert.equal(await page.locator('.theory-translations [lang="ko"]').count(), 1);
+      }
       assert.equal(await page.locator('#accountDialog').isVisible(), false);
       await page.locator('#goReview').click();
       await page.waitForURL(/#ripasso\//);
@@ -156,8 +174,15 @@ async function main() {
   }
   async function stepper(stage) {
     assert.equal(await page.locator('#learningSteps').isVisible(), true, `${stage}: learning path is visible`);
-    const position = await page.locator('#learningSteps').boundingBox();
     const viewport = page.viewportSize();
+    const positionMode = await page.locator('#learningSteps').evaluate(node => getComputedStyle(node).position);
+    if (viewport.height <= 500 && viewport.width > viewport.height) {
+      assert.equal(positionMode, 'static', `${stage}: low landscape layout avoids a fixed overlay`);
+      await page.locator('#learningSteps').scrollIntoViewIfNeeded();
+    } else {
+      assert.equal(positionMode, 'sticky', `${stage}: learning path stays sticky`);
+    }
+    const position = await page.locator('#learningSteps').boundingBox();
     assert.ok(position && position.y >= -1 && position.y + position.height <= viewport.height + 1, `${stage}: learning path remains in the viewport`);
     assert.deepEqual(await page.locator('#learningSteps [data-learning-go]').evaluateAll(nodes => nodes.map(node => node.dataset.learningGo)), stages);
     assert.equal(await page.locator('#learningSteps [aria-current="step"]').getAttribute('data-learning-go'), stage);
@@ -201,10 +226,12 @@ async function main() {
         return window.ATELIER_REVIEW_BANK.find(candidate => candidate.id === id);
       });
       assert.ok(item, `Missing item at position ${index}`);
-      if (assessment) assert.ok(['choice', 'exact', 'tokens'].includes(item.kind), 'Assessment must use automatically graded items');
+      if (assessment) assert.ok(['choice', 'exact', 'tokens', 'multipart'].includes(item.kind), 'Assessment must use automatically graded items');
       if (item.kind === 'choice') await card.locator('input[type=radio]').nth(item.answer).check();
       else if (item.kind === 'exact') await card.locator('.inline-gap').fill(item.answers[0]);
-      else if (item.kind === 'tokens') {
+      else if (item.kind === 'multipart') {
+        for (const field of item.fields) await card.locator(`[data-part="${field.id}"]`).fill(field.answers[0]);
+      } else if (item.kind === 'tokens') {
         for (const token of item.answer) await card.locator(`[data-token="${token}"]`).click();
       } else {
         assert.equal(item.kind, 'open');

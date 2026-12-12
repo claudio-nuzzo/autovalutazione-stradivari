@@ -41,7 +41,7 @@ exact('t04','Nome: plurale irregolare','parole',2,'Trasforma al plurale, riferen
 choice('t05','Nome: alterati','parole',2,'In «un librone», il suffisso -one indica:',['un libro molto grande','un libro piccolo','un libro affettuoso'],0,'Librone è un accrescitivo: indica un libro grande.');
 choice('t06','Aggettivo qualificativo','parole',1,'Qual è l’aggettivo in «La strada stretta sale»?',['strada','stretta','sale'],1,'Stretta qualifica il nome strada.');
 choice('t07','Gradi dell’aggettivo','parole',2,'«Più veloce di» esprime il comparativo:',['di maggioranza','di minoranza','di uguaglianza'],0,'Più… di introduce un comparativo di maggioranza.');
-exact('t08','Aggettivo: superlativo','parole',2,'Forma il superlativo assoluto di «gentile».',['gentilissimo','molto gentile'],'Gentilissimo (oppure molto gentile) esprime il superlativo assoluto.');
+exact('t08','Aggettivo: superlativo','parole',2,'Forma il superlativo assoluto di «gentile».',['gentilissimo','gentilissima','gentilissimi','gentilissime','molto gentile','molto gentili'],'Gentilissimo (oppure molto gentile) esprime il superlativo assoluto.');
 choice('t09','Aggettivo: concordanza','parole',1,'Scegli la forma corretta: «Le finestre sono ___».',['aperta','aperti','aperte'],2,'L’aggettivo concorda con finestre, femminile plurale.');
 choice('t10','Pronomi personali','parole',1,'In «Loro arrivano domani», quale parola è pronome personale?',['arrivano','domani','Loro'],2,'Loro è un pronome personale soggetto.');
 choice('t11','Pronomi: uso del pronome','parole',2,'Evita la ripetizione: «Vedo Sara e ___ saluto».',['la','le','li','ne'],0,'La sostituisce Sara e svolge la funzione di complemento oggetto.');

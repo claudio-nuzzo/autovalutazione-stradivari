@@ -109,6 +109,7 @@ const server=http.createServer((req,res)=>{
     const finishRace=async()=>{
       await page.getByRole('button',{name:'Partecipa',exact:true}).click();
       assert.match(await page.locator('#work .worktop').innerText(),/Gara di classe/i);
+      assert.equal(await page.locator('#checkAnswer').count(),0,'races must not expose immediate practice feedback');
       assert.match(await page.locator('#work h2').innerText(),/Articolo in atelier/);
       const length=await page.locator('.exercise').count();assert.ok(length>0&&length<=8);
       for(let index=0;index<length;index++){

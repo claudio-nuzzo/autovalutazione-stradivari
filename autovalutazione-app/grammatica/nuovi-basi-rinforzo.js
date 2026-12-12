@@ -87,5 +87,6 @@ const groups=[
 ],[['Completa con «piove» o «piovono»: «Oggi ___».','piove','Piove indica qui un fenomeno atmosferico.'],['Completa con «bisogna» o «bisognano»: «___ controllare».','bisogna','Bisogna è usato impersonalmente.'],['Completa con «si» o «ci»: «In biblioteca ___ studia».','si','Si studia è una costruzione impersonale.']],[['Seleziona il verbo impersonale.',['Oggi','nevica','in','montagna.'],[1],'Nevica è un verbo atmosferico impersonale.'],['Seleziona la costruzione impersonale.',['In','biblioteca','si','studia','in','silenzio.'],[2,3],'Si studia non indica un soggetto determinato.']]]
 ];
 for(const [area,group,choices,ex,ts] of groups){for(const x of choices)choice(area,group,...x);for(const x of ex)exact(area,group,...x);for(const x of ts)tokens(area,group,...x)}
+items.find(item=>item.id==='basi-rinforzo-049').answers.push('Sara');
 window.ATELIER_NEW_BASI_RINFORZO=items;
 })();

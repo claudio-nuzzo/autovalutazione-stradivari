@@ -54,5 +54,41 @@ choice('Interiezioni',1,'In «Oh! Non ti avevo visto», quale interpretazione è
 choice('Interiezioni',2,'Quale frase usa «silenzio!» come esclamazione autonoma?','Silenzio! Inizia la prova.',['Il silenzio aiuta la concentrazione.','Cerco il silenzio.'],'Silenzio! funziona qui come invito autonomo.');
 choice('Interiezioni',2,'Quale frase contiene un’interiezione e un verbo?','Ops! Ho sbagliato.',['Ops!','Il mio errore.'],'Ops esprime una reazione; ho sbagliato contiene un verbo.');
 tokens('Interiezioni',2,'Seleziona l’interiezione che esprime sorpresa.',['Oh!','Il','violino','è','già','pronto.'],[0],'Oh! esprime qui una reazione di sorpresa.');
+// Nuove attività in coda, rielaborate dopo il controllo delle fonti.
+choice('Interiezioni',2,'In «Coraggio! Prova ancora», quale funzione ha coraggio?','interiezione impropria',['nome usato come soggetto','preposizione'],'Coraggio è qui una parola di altra categoria usata per incoraggiare.');
+choice('Interiezioni',2,'In «Serve coraggio per riprovare», coraggio è…','un nome',['un’interiezione autonoma','una congiunzione'],'Coraggio è un nome nella costruzione con serve.');
+choice('Interiezioni',2,'Quale espressione imita il suono di un orologio?','tic tac',['per fortuna','coraggio'],'Tic tac imita un suono: è un’onomatopea.');
+choice('Interiezioni',2,'Quale espressione è una locuzione interiettiva?','Per fortuna!',['Tic tac','Nel corridoio'],'Per fortuna è un’espressione di più parole usata come reazione.');
+choice('Interiezioni',3,'In «Ah, adesso ho capito!», quale interpretazione è coerente con il contesto?','presa di coscienza',['una misura di tempo','una preposizione'],'La frase successiva orienta verso la comprensione; ah può avere altri valori in altri contesti.');
+choice('Interiezioni',3,'Quale frase usa la stessa parola come nome e non come esclamazione?','Il coraggio aiuta.',['Coraggio! Riprova.','Coraggio! Ce la fai.'],'In «Il coraggio aiuta», coraggio è un nome accompagnato dall’articolo.');
+exact('Interiezioni',1,'Scrivi la parola che imita il verso del gatto in «Miao! Il gatto arriva».',['miao'],'Miao imita il verso del gatto.');
+tokens('Interiezioni',2,'Seleziona la locuzione interiettiva.',['Per','fortuna!','Il','lavoro','è','finito.'],[0,1],'Per fortuna è una locuzione interiettiva formata da più parole.');
+// Nuove preposizioni in coda, rielaborate dopo il controllo delle fonti.
+choice('Preposizioni',2,'In «Il colore del foglio è chiaro», del è…','preposizione articolata',['articolo partitivo','verbo'],'Del introduce una relazione: il colore di quel foglio.');
+choice('Preposizioni',2,'In «Abbiamo comprato dei fogli», dei è…','articolo partitivo',['preposizione articolata di specificazione','verbo'],'Dei indica qui una quantità non precisata: alcuni fogli.');
+choice('Preposizioni',2,'In «Il libro è sopra il banco», sopra funziona come…','preposizione impropria',['avverbio senza complemento','articolo'],'Sopra introduce il gruppo il banco.');
+choice('Preposizioni',2,'In «Guarda sopra», sopra funziona come…','avverbio',['preposizione che introduce un nome','articolo'],'Sopra non introduce qui un gruppo nominale.');
+choice('Preposizioni',3,'Quale forma equivale a con il?','col',['dal','sul'],'Col è una forma possibile di con il.');
+choice('Preposizioni',3,'Quale espressione è una locuzione prepositiva?','davanti a',['davanti','il'],'Davanti a è un gruppo di parole che introduce un elemento.');
+exact('Preposizioni',1,'Completa l’unione di in + gli: «___ incontri».',['negli'],'In più gli forma negli.');
+tokens('Preposizioni',2,'Seleziona la locuzione prepositiva.',['Lia','si','ferma','davanti','a','scuola.'],[3,4],'Davanti a introduce il luogo scuola.');
+// Nuovi avverbi in coda, rielaborati dopo il controllo delle fonti.
+choice('Avverbi',2,'In «Ada parla chiaramente», chiaramente precisa…','il modo di parlare',['il nome Ada','un oggetto'],'Chiaramente modifica il verbo parla e indica il modo.');
+choice('Avverbi',2,'In «Il foglio è molto chiaro», molto modifica…','l’aggettivo chiaro',['il nome foglio','un pronome'],'Molto intensifica l’aggettivo chiaro.');
+choice('Avverbi',2,'In «Guarda sopra», sopra funziona come…','avverbio',['preposizione che introduce un nome','articolo'],'Sopra non introduce qui un gruppo nominale.');
+choice('Avverbi',2,'In «Guarda sopra il banco», sopra funziona come…','preposizione',['avverbio senza complemento','articolo'],'Sopra introduce il gruppo il banco.');
+choice('Avverbi',3,'Quale frase usa molti come aggettivo?','Molti fogli sono pronti.',['Molti sono pronti.','Lia lavora molto.'],'Molti accompagna il nome fogli.');
+choice('Avverbi',3,'In «Forse Ada arriverà domani», forse esprime…','dubbio',['una quantità','un luogo'],'Forse presenta l’arrivo come incerto.');
+exact('Avverbi',1,'Completa con il comparativo di bene: «Oggi lavoro ___ di ieri».',['meglio'],'Meglio è il comparativo di bene.');
+tokens('Avverbi',2,'Seleziona la locuzione avverbiale di modo.',['Lia','lavora','con','cura.'],[2,3],'Con cura precisa come lavora Lia.');
+// Congiunzioni: attività originali, controllate sul contesto.
+choice('Congiunzioni',1,'In «Ada legge e Lia disegna», e collega…','due proposizioni sullo stesso piano',['una causa a un effetto','un nome a un articolo'],'E aggiunge una proposizione alla prima.');
+choice('Congiunzioni',2,'In «Resto perché piove», perché introduce…','la causa',['uno scopo','un’alternativa'],'Perché spiega la ragione per cui resto.');
+choice('Congiunzioni',2,'Quale frase esprime un contrasto?','È tardi, ma continuo.',['È tardi, quindi continuo.','Continuo perché è tardi.'],'Ma mette in contrasto le due informazioni.');
+choice('Congiunzioni',2,'In «Se piove, resto», se introduce…','una condizione',['una conclusione','una spiegazione'],'La permanenza dipende dalla condizione che piova.');
+choice('Congiunzioni',2,'In «Non so se verrà», se introduce…','una domanda indiretta',['una condizione','una conseguenza'],'La frase riferisce un dubbio: verrà oppure no?');
+tokens('Congiunzioni',2,'Seleziona la locuzione congiuntiva.',['Lia','esce','anche','se','piove.'],[2,3],'Anche se introduce una concessione.');
+choice('Congiunzioni',3,'In «Penso che arriverà», che è…','congiunzione',['pronome relativo','articolo'],'Che introduce una proposizione dipendente dal verbo penso.');
+choice('Congiunzioni',3,'In «Il libro che leggo è breve», che è…','pronome relativo',['congiunzione','articolo'],'Che riprende libro e svolge la funzione di oggetto nella relativa.');
 window.ATELIER_NEW_INVARIABILI=bank;
 })();

@@ -86,5 +86,158 @@ g('Strumentali',[
 [3,'Quale frase contiene una strumentale implicita?','Abbiamo risparmiato stoffa riutilizzando i ritagli.',['Abbiamo risparmiato stoffa perché costava.','Abbiamo risparmiato stoffa quando potevamo.'],'Riutilizzando i ritagli indica il mezzo del risparmio.'],
 [3,'In «Lea corregge l’errore confrontando i disegni», il confronto serve…','come mezzo della correzione',['come causa del disegno necessariamente','come domanda diretta'],'Il gerundio indica il mezzo adottato.']
 ],['Completa con «usando»: «Fisso il foglio ___ due clip».',['usando'],'Usando due clip indica il mezzo.'],['Seleziona la strumentale.',['Controlliamo','il','risultato','confrontando','le','misure.'],[3,4,5],'Confrontando le misure indica il mezzo del controllo.']);
+// Attività originali in coda, con riferimenti contestualizzati.
+c('Discorso diretto e indiretto',2,'Lia chiede ad Ada: «Sei pronta?». Quale frase riporta la domanda senza cambiare il destinatario?','Lia chiede ad Ada se sia pronta.',['Lia chiede ad Ada dove sia pronta.','Ada ordina a Lia di partire.'],'Se introduce la domanda indiretta totale; Ada resta la destinataria.');
+c('Discorso diretto e indiretto',2,'Lunedì Sara dice: «Domani parto». Venerdì si riferisce il messaggio. Quale giorno indica il giorno dopo?','martedì',['sabato','venerdì'],'Il giorno dopo si riferisce al lunedì originario: martedì.');
+c('Discorso diretto e indiretto',2,'Nel periodo «Ada disse che avrebbe chiamato», avrebbe chiamato indica normalmente…','un fatto successivo al momento del dire',['un fatto necessariamente precedente','un ordine diretto'],'Il condizionale passato può esprimere il futuro nel passato.');
+c('Discorso diretto e indiretto',3,'Quale frase mantiene una domanda parziale?','Lia chiede ad Ada dove abiti.',['Lia chiede ad Ada se abiti.','Lia ordina ad Ada di abitare.'],'Dove conserva l’informazione richiesta dalla domanda parziale.');
+c('Discorso diretto e indiretto',3,'Quale frase riferisce la richiesta «Lia disse ad Ada: “Apri la porta”»?','Lia chiese ad Ada di aprire la porta.',['Ada chiese a Lia di aprire la porta.','Lia disse che Ada avrebbe aperto la porta.'],'La richiesta resta rivolta da Lia ad Ada.');
+e('Discorso diretto e indiretto','Completa con il connettivo di una domanda indiretta totale: «Lia chiede ad Ada ___ sia pronta».',['se'],'Se introduce la domanda indiretta totale.');
+e('Discorso diretto e indiretto','Completa con la parola interrogativa di luogo: «Ada domanda ___ si trovi il libro».',['dove'],'Dove conserva la richiesta di luogo.');
+t('Discorso diretto e indiretto','Seleziona le parole che formano la domanda indiretta.',['Lia','chiede','ad','Ada','se','sia','pronta.'],[4,5,6],'Se sia pronta è l’interrogativa indiretta totale.');
+// Causali: collega la ragione al fatto senza affidarti solo al connettivo.
+c('Causali',2,'In «Ada resta perché piove», perché piove esprime…','la causa',['lo scopo','una condizione'],'La pioggia è il motivo per cui Ada resta.');
+c('Causali',2,'In «Poiché piove, Ada resta», quale proposizione è causale?','Poiché piove',['Ada resta','Non c’è una causale.'],'Poiché piove spiega il motivo.');
+c('Causali',2,'In «Ada studia per capire», per capire esprime…','uno scopo',['una causa','una condizione'],'Per capire indica il risultato cercato.');
+c('Causali',2,'In «Ada è felice per aver finito», per aver finito è…','causale implicita',['causale esplicita','complemento senza verbo'],'Aver finito è un infinito passato e indica il motivo.');
+c('Causali',3,'In «Avendo perso il treno, Ada arriva tardi», la proposizione iniziale può indicare…','la causa del ritardo',['lo scopo del ritardo','una domanda diretta'],'Avendo perso il treno spiega il motivo del ritardo.');
+c('Causali',3,'In «Ada resta per la pioggia», per la pioggia è…','complemento di causa',['subordinata con verbo','proposizione principale'],'Il gruppo non contiene un verbo.');
+e('Causali','Completa scegliendo tra poiché e siccome: «___ piove, Ada resta».',['poiché','siccome','poiche'],'Poiché e siccome introducono qui il motivo.');
+t('Causali','Seleziona la proposizione causale.',['Ada','resta','perché','piove.'],[2,3],'Perché piove spiega il motivo per cui Ada resta.');
+// Finali: riconosci lo scopo e la forma della subordinata.
+c('Finali',2,'In «Ada studia per capire», per capire indica…','lo scopo',['la causa','una condizione'],'Capire è il risultato cercato attraverso lo studio.');
+c('Finali',2,'In «Ada spiega affinché Lia capisca», affinché Lia capisca è…','finale esplicita',['causale implicita','complemento senza verbo'],'Capisca è congiuntivo e la frase indica uno scopo.');
+c('Finali',2,'In «Ada studia per capire», per capire è…','finale implicita',['finale esplicita','complemento senza verbo'],'Capire è un infinito e indica uno scopo.');
+c('Finali',2,'In «Ada resta perché piove», perché piove indica…','la causa',['lo scopo','una conseguenza'],'La pioggia è il motivo per cui Ada resta.');
+c('Finali',3,'In «Ada prepara gli inviti per la festa», per la festa è…','un complemento di fine',['una subordinata con verbo','una principale'],'Il gruppo indica uno scopo e non contiene un verbo.');
+c('Finali',3,'In «Ti presto il libro perché tu lo legga», chi legge?','la persona a cui si parla',['necessariamente chi presta','il libro'],'Tu è il soggetto espresso di legga.');
+e('Finali','Completa scegliendo tra affinché e poiché per esprimere uno scopo: «Ada spiega ___ Lia capisca».',['affinché','affinche'],'Affinché introduce qui una finale al congiuntivo.');
+t('Finali','Seleziona la proposizione finale.',['Ada','studia','per','capire.'],[2,3],'Per capire indica lo scopo dello studio.');
+// Temporali: confronta gli eventi e chiarisci il riferimento.
+c('Temporali',2,'In «Quando Ada arriva, Lia saluta», quando Ada arriva indica…','il momento del saluto',['la causa del saluto','lo scopo del saluto'],'La subordinata colloca il saluto nel tempo.');
+c('Temporali',2,'In «Mentre Ada legge, Lia disegna», le azioni sono presentate come…','contemporanee',['necessariamente separate da anni','una causa e un effetto'],'Mentre presenta le azioni nello stesso periodo.');
+c('Temporali',2,'In «Dopo che Ada arriva, Lia saluta», quale fatto avviene prima?','Ada arriva.',['Lia saluta.','Non si può stabilire.'],'L’arrivo precede il saluto.');
+c('Temporali',2,'In «Prima che Ada arrivi, Lia prepara il banco», quale fatto avviene prima?','Lia prepara il banco.',['Ada arriva.','Non si può stabilire.'],'La preparazione precede l’arrivo.');
+c('Temporali',3,'In «Dopo aver letto, Ada esce», dopo aver letto è…','temporale implicita',['temporale esplicita','complemento senza verbo'],'Aver letto è infinito passato.');
+c('Temporali',3,'In «Non so quando Ada arriva», quando introduce…','una domanda indiretta',['una temporale che colloca so','una finale'],'Quando significa in quale momento.');
+e('Temporali','Completa scegliendo tra mentre e affinché per indicare contemporaneità: «___ Ada legge, Lia disegna».',['mentre'],'Mentre introduce qui la contemporaneità.');
+t('Temporali','Seleziona la proposizione temporale.',['Quando','Ada','arriva,','Lia','saluta.'],[0,1,2],'Quando Ada arriva colloca nel tempo il saluto.');
+// Condizionali: distingui condizione e conseguenza nel periodo.
+c('Condizionali e periodo ipotetico',2,'In «Se piove, Ada resta», quale proposizione pone la condizione?','Se piove',['Ada resta','Non c’è una condizione.'],'Se piove è la protasi.');
+c('Condizionali e periodo ipotetico',2,'In «Se piove, Ada resta», quale proposizione esprime la conseguenza?','Ada resta',['Se piove','Non c’è una conseguenza.'],'Ada resta è l’apodosi.');
+c('Condizionali e periodo ipotetico',2,'In «Ada resta se piove», la condizione è…','se piove',['Ada resta','l’intero periodo senza distinzioni'],'L’ordine cambia, ma se piove resta la protasi.');
+c('Condizionali e periodo ipotetico',2,'In «Non so se pioverà», se introduce…','una domanda indiretta',['una condizione','una finale'],'La frase esprime il dubbio se pioverà o no.');
+c('Condizionali e periodo ipotetico',3,'Ieri Ada non aveva la chiave. In «Se l’avesse avuta, avrebbe aperto», l’ipotesi riguarda…','un fatto passato non realizzato',['un ordine presente','una domanda indiretta'],'Il contesto chiarisce che la chiave mancava.');
+c('Condizionali e periodo ipotetico',3,'In «Se avessi salvato ieri, ora sarei tranquillo», la conseguenza riguarda…','il presente',['solo il passato','una domanda diretta'],'Ora colloca la conseguenza nel presente.');
+e('Condizionali e periodo ipotetico','Completa scegliendo tra se e affinché per indicare una condizione: «___ piove, restiamo».',['se'],'Se introduce qui la condizione.');
+t('Condizionali e periodo ipotetico','Seleziona la protasi.',['Se','piove,','Ada','resta.'],[0,1],'Se piove pone la condizione.');
+// Consecutive: distingui risultato, scopo e coordinazione.
+c('Consecutive',2,'In «Ada è così stanca che si ferma», che si ferma indica…','una conseguenza',['uno scopo','una condizione'],'La fermata è il risultato collegato a così stanca.');
+c('Consecutive',2,'In «Ada parla affinché Lia capisca», affinché Lia capisca indica…','uno scopo',['una conseguenza consecutiva','una condizione'],'Capire è il risultato cercato da Ada.');
+c('Consecutive',2,'In «Piove, perciò resto», perciò resto è…','coordinata conclusiva',['subordinata consecutiva','subordinata relativa'],'Perciò collega due proposizioni sullo stesso piano.');
+c('Consecutive',2,'In «Ada è così stanca che si ferma», che si ferma è…','consecutiva esplicita',['consecutiva implicita','complemento senza verbo'],'Si ferma è un verbo finito.');
+c('Consecutive',3,'In «Il filo è così sottile da rompersi», da rompersi è…','consecutiva implicita',['consecutiva esplicita','complemento senza verbo'],'Rompersi è infinito e indica il risultato.');
+c('Consecutive',3,'In «Il libro che leggo è breve», che leggo è…','una relativa',['una consecutiva','una finale'],'Che riprende libro ed è oggetto di leggo.');
+e('Consecutive','Completa scegliendo tra così e affinché: «È ___ stanca che si ferma».',['così','cosi'],'Così anticipa la conseguenza introdotta da che.');
+t('Consecutive','Seleziona la proposizione consecutiva.',['Ada','è','così','stanca','che','si','ferma.'],[4,5,6],'Che si ferma esprime il risultato.');
+// Concessive: un ostacolo non impedisce il fatto della reggente.
+c('Concessive',2,'In «Benché piova, Ada esce», benché piova indica…','una circostanza che non impedisce l’uscita',['lo scopo dell’uscita','una condizione necessaria'],'La pioggia non impedisce ad Ada di uscire.');
+c('Concessive',2,'In «Anche se piove, Ada esce», anche se piove è…','concessiva esplicita',['causale implicita','complemento senza verbo'],'Piove è un verbo finito e la pioggia non impedisce l’uscita.');
+c('Concessive',2,'In «Pur essendo stanca, Ada continua», pur essendo stanca è…','concessiva implicita',['concessiva esplicita','complemento senza verbo'],'Essendo è un gerundio.');
+c('Concessive',2,'In «Se piove, Ada resta», se piove indica…','una condizione',['una concessione','uno scopo'],'La pioggia è la condizione per restare.');
+c('Concessive',3,'In «Ada è stanca, ma continua», ma continua è…','coordinata avversativa',['subordinata concessiva','subordinata finale'],'Ma collega due proposizioni sullo stesso piano.');
+c('Concessive',3,'In «Nonostante la pioggia, Ada esce», nonostante la pioggia è…','un complemento concessivo',['una subordinata con verbo','una principale'],'Il gruppo indica una concessione senza contenere un verbo.');
+e('Concessive','Completa scegliendo tra benché e perché: «___ piova, Ada esce».',['benché','benche'],'Benché introduce qui una concessiva.');
+t('Concessive','Seleziona la proposizione concessiva.',['Benché','piova,','Ada','esce.'],[0,1],'Benché piova presenta la circostanza che non impedisce l’uscita.');
+// Relative: trova l’antecedente e ricostruisci la funzione.
+c('Relative',2,'In «La ragazza che legge sorride», che è…','soggetto di legge',['oggetto di legge','congiunzione causale'],'Che riprende la ragazza: la ragazza legge.');
+c('Relative',2,'In «Il libro che Ada legge è breve», che è…','oggetto di legge',['soggetto di legge','congiunzione causale'],'Che riprende il libro: Ada legge il libro.');
+c('Relative',2,'In «Penso che Ada arrivi», che è…','congiunzione',['pronome relativo con antecedente','aggettivo'],'Che introduce una completiva e non riprende un nome.');
+c('Relative',2,'In «La persona a cui scrivo risponde», a cui riprende…','la persona',['scrivo','risponde'],'A cui indica la persona a cui scrivo.');
+c('Relative',3,'In «I fogli che sono pronti partono», la relativa…','seleziona i fogli pronti',['aggiunge necessariamente un’informazione su tutti i fogli','esprime una domanda diretta'],'Senza virgole la relativa può individuare i fogli pronti.');
+c('Relative',3,'In «I fogli, che sono pronti, partono», la relativa…','aggiunge un’informazione sui fogli',['seleziona soltanto una parte tra i fogli','esprime una domanda diretta'],'Le virgole isolano una precisazione aggiuntiva.');
+e('Relative','Completa scegliendo tra cui e perché: «La persona a ___ scrivo risponde».',['cui'],'A cui riprende la persona.');
+t('Relative','Seleziona la proposizione relativa.',['Il','libro','che','Ada','legge','è','breve.'],[2,3,4],'Che Ada legge precisa libro.');
+// Completive: osserva la costruzione da completare.
+c('Completive',2,'In «È necessario che Ada studi», che Ada studi è…','soggettiva esplicita',['oggettiva implicita','temporale'],'La subordinata completa la costruzione impersonale è necessario.');
+c('Completive',2,'In «Ada dice che Lia arriva», che Lia arriva è…','oggettiva esplicita',['soggettiva implicita','temporale'],'La subordinata esprime ciò che Ada dice.');
+c('Completive',2,'In «È necessario studiare», studiare è…','soggettiva implicita',['oggettiva esplicita','relativa'],'Studiare è un infinito che completa è necessario.');
+c('Completive',2,'In «Ada spera di arrivare», di arrivare è…','oggettiva implicita',['soggettiva esplicita','temporale'],'Di arrivare completa il verbo spera con un infinito.');
+c('Completive',3,'In «Ada chiede quando arriva Lia», quando arriva Lia è…','interrogativa indiretta',['temporale che colloca chiede','causale'],'Quando significa in quale momento.');
+c('Completive',3,'In «Ho una speranza: che Ada arrivi», che Ada arrivi è…','dichiarativa',['relativa','temporale'],'La subordinata chiarisce il contenuto della speranza.');
+e('Completive','Completa scegliendo tra che e affinché: «Ada dice ___ Lia arriva».',['che'],'Che introduce il contenuto di dice.');
+t('Completive','Seleziona la proposizione oggettiva.',['Ada','dice','che','Lia','arriva.'],[2,3,4],'Che Lia arriva esprime ciò che Ada dice.');
+// Interrogative indirette: riconosci la domanda riferita.
+c('Interrogative indirette',2,'In «Non so se Ada arriva», se Ada arriva è…','interrogativa indiretta',['condizionale','temporale'],'La frase esprime il dubbio se Ada arrivi o no.');
+c('Interrogative indirette',2,'In «Se Ada arriva, iniziamo», se Ada arriva è…','condizionale',['interrogativa indiretta','finale'],'L’arrivo è la condizione per iniziare.');
+c('Interrogative indirette',2,'In «Non so quando Ada arriva», quando Ada arriva è…','interrogativa indiretta',['temporale che colloca so','causale'],'Quando significa in quale momento.');
+c('Interrogative indirette',2,'In «Ti avviso quando Ada arriva», quando Ada arriva è…','temporale',['interrogativa indiretta','finale'],'La subordinata indica il momento dell’avviso.');
+c('Interrogative indirette',3,'In «Non so quale libro scegliere», quale libro scegliere è…','interrogativa indiretta implicita',['interrogativa indiretta esplicita','complemento senza verbo'],'Scegliere è un infinito e la frase riferisce una domanda.');
+c('Interrogative indirette',3,'In «Mi chiedo se Ada arrivi», la domanda riferita è…','totale',['parziale sul luogo','un ordine'],'La domanda ammette una risposta sì o no.');
+e('Interrogative indirette','Completa scegliendo tra se e affinché: «Non so ___ Ada arriverà».',['se'],'Se introduce il dubbio se Ada arriverà o no.');
+t('Interrogative indirette','Seleziona la domanda indiretta.',['Non','so','quando','Ada','arriva.'],[2,3,4],'Quando Ada arriva esprime ciò che non so.');
+// Dichiarative: cerca il nome o il pronome che anticipa il contenuto.
+c('Dichiarative',2,'In «Ada ha la speranza che Lia arrivi», che Lia arrivi chiarisce…','il nome speranza',['il verbo arriva senza altri legami','un luogo'],'La subordinata esplicita il contenuto della speranza.');
+c('Dichiarative',2,'In «Ada spera che Lia arrivi», che Lia arrivi è…','oggettiva',['dichiarativa che chiarisce un nome espresso','temporale'],'La subordinata completa il verbo spera.');
+c('Dichiarative',2,'In «Ada ha il desiderio di partire», di partire è…','dichiarativa implicita',['dichiarativa esplicita','complemento senza verbo'],'Di partire chiarisce desiderio e contiene un infinito.');
+c('Dichiarative',2,'In «Ada ha la certezza che Lia arrivi», che Lia arrivi è…','dichiarativa esplicita',['dichiarativa implicita','relativa'],'La subordinata chiarisce certezza e contiene un verbo finito.');
+c('Dichiarative',3,'In «Il libro che Ada legge è breve», che Ada legge è…','relativa',['dichiarativa che spiega una certezza','finale'],'Che riprende libro ed è oggetto di legge.');
+c('Dichiarative',3,'In «Questo desidero: che Ada arrivi», che Ada arrivi chiarisce…','il contenuto di questo',['un luogo','il tempo'],'La subordinata esplicita ciò che è anticipato da questo.');
+e('Dichiarative','Completa scegliendo tra che e quando: «Ho la speranza ___ Ada arrivi».',['che'],'Che introduce il contenuto della speranza.');
+t('Dichiarative','Seleziona la subordinata dichiarativa.',['Ho','una','speranza:','che','Ada','arrivi.'],[3,4,5],'Che Ada arrivi chiarisce il contenuto della speranza.');
+// Coordinate: cerca i predicati e il rapporto tra proposizioni.
+c('Coordinate',2,'In «Ada legge e Lia scrive», e Lia scrive è…','coordinata copulativa',['subordinata causale','complemento senza verbo'],'E collega due proposizioni sullo stesso piano.');
+c('Coordinate',2,'In «Ada è stanca, ma continua», ma continua è…','coordinata avversativa',['subordinata finale','complemento senza verbo'],'Ma introduce un contrasto.');
+c('Coordinate',2,'In «Ada legge oppure Lia scrive», oppure introduce…','un’alternativa',['una causa','uno scopo'],'Oppure collega alternative.');
+c('Coordinate',2,'In «Piove, perciò resto», perciò resto è…','coordinata conclusiva',['subordinata consecutiva','subordinata relativa'],'Perciò collega due proposizioni sullo stesso piano.');
+c('Coordinate',3,'In «So che Ada legge e che Lia scrive», le due subordinate sono…','coordinate fra loro',['una necessariamente subordinata all’altra','prive di verbo'],'Entrambe dipendono da so e sono collegate da e.');
+c('Coordinate',3,'In «Ada legge, scrive, disegna», il collegamento è…','per asindeto',['per polisindeto','una sola proposizione'],'Le proposizioni sono accostate senza congiunzioni.');
+e('Coordinate','Completa scegliendo tra ma e affinché per indicare contrasto: «Ada è stanca, ___ continua».',['ma'],'Ma introduce il contrasto tra le due proposizioni.');
+t('Coordinate','Seleziona la proposizione coordinata.',['Ada','legge','e','Lia','scrive.'],[2,3,4],'E Lia scrive è coordinata alla prima proposizione.');
+// Principale e proposizioni: riconosci i nuclei e la dipendenza.
+c('Principale e proposizioni',2,'In «Ada ha letto», quante proposizioni ci sono?','una',['due','tre'],'Ha letto è un solo predicato composto.');
+c('Principale e proposizioni',2,'In «Ada è felice», è felice è…','un predicato nominale',['due proposizioni','una subordinata'],'È felice forma un unico predicato nominale.');
+c('Principale e proposizioni',2,'In «Quando Ada arriva, Lia saluta», la principale è…','Lia saluta',['Quando Ada arriva','Ada arriva'],'Quando Ada arriva dipende da Lia saluta.');
+c('Principale e proposizioni',2,'In «Lia saluta quando Ada arriva», la principale è…','Lia saluta',['quando Ada arriva','Ada arriva'],'La principale non dipende dall’ordine.');
+c('Principale e proposizioni',3,'In «Il libro, che Ada legge, è breve», la principale è…','Il libro è breve',['che Ada legge','Ada legge'],'La relativa è inserita nella principale.');
+c('Principale e proposizioni',3,'In «Penso che Ada arrivi», penso è…','principale',['subordinata temporale','complemento oggetto'],'Penso è principale anche se il contenuto è espresso dalla subordinata.');
+e('Principale e proposizioni','Completa scegliendo tra quando e affinché per indicare il momento: «___ Ada arriva, Lia saluta».',['quando'],'Quando introduce qui una temporale.');
+t('Principale e proposizioni','Seleziona la proposizione principale.',['Quando','Ada','arriva,','Lia','saluta.'],[3,4],'Lia saluta è la principale.');
+// Subordinate e gradi: segui i legami, non l’ordine delle frasi.
+c('Subordinate e gradi',2,'In «So che Ada arriva», che Ada arriva dipende da…','so',['arriva','una proposizione assente'],'La subordinata completa il verbo so.');
+c('Subordinate e gradi',2,'In «So che Ada arriva», che Ada arriva è di…','primo grado',['secondo grado','terzo grado'],'Dipende direttamente dalla principale.');
+c('Subordinate e gradi',2,'In «So che Ada pensa di partire», di partire dipende da…','che Ada pensa',['so direttamente','una proposizione assente'],'Di partire completa pensa.');
+c('Subordinate e gradi',2,'In «So che Ada pensa di partire», di partire è di…','secondo grado',['primo grado','terzo grado'],'Dipende dalla subordinata di primo grado che Ada pensa.');
+c('Subordinate e gradi',3,'In «Quando Ada arriva, Lia apre perché è buio», le due subordinate dipendono da…','Lia apre',['una necessariamente dall’altra','nessuna reggente'],'Entrambe precisano la principale.');
+c('Subordinate e gradi',3,'In «So che Ada legge e che Lia scrive», le subordinate sono…','coordinate fra loro',['una necessariamente subordinata all’altra','prive di verbo'],'Entrambe dipendono da so.');
+e('Subordinate e gradi','Completa scegliendo tra primo e secondo: «In “So che Ada arriva”, la subordinata è di ___ grado».',['primo'],'Dipende direttamente dalla principale.');
+t('Subordinate e gradi','Seleziona la subordinata di primo grado.',['So','che','Ada','arriva.'],[1,2,3],'Che Ada arriva dipende da so.');
+// Esplicite e implicite: osserva la forma del verbo e il soggetto.
+c('Esplicite e implicite',2,'In «Quando Ada arriva, Lia saluta», quando Ada arriva è…','esplicita',['implicita','un complemento senza verbo'],'Arriva è una forma verbale di modo finito.');
+c('Esplicite e implicite',2,'In «Dopo aver letto, Ada esce», dopo aver letto è…','implicita',['esplicita','un complemento senza verbo'],'Aver letto è un infinito passato.');
+c('Esplicite e implicite',2,'In «Pur essendo stanca, Ada continua», pur essendo stanca è…','implicita',['esplicita','un complemento senza verbo'],'Essendo è un gerundio.');
+c('Esplicite e implicite',2,'In «Finita la prova, Ada esce», finita la prova è…','implicita',['esplicita','un complemento senza verbo'],'Finita è un participio.');
+c('Esplicite e implicite',3,'In «Finita la prova, Ada esce», il soggetto di finita è…','la prova',['Ada','nessuno'],'La prova è ciò che finisce; il soggetto della reggente è Ada.');
+c('Esplicite e implicite',3,'Quale frase conserva il soggetto di «Ada spera di partire»?','Ada spera che lei stessa partirà.',['Ada spera che Lia parta.','Lia spera che Ada parta.'],'In entrambe Ada è la persona che spera e parte.');
+e('Esplicite e implicite','Completa scegliendo tra finito e indefinito: «Il gerundio è un modo ___».',['indefinito'],'Il gerundio è un modo indefinito.');
+t('Esplicite e implicite','Seleziona la subordinata implicita.',['Dopo','aver','letto,','Ada','esce.'],[0,1,2],'Dopo aver letto contiene un infinito passato.');
+// Principale, coordinate e subordinate: osserva i legami nel periodo.
+c('Principale, coordinate e subordinate',2,'In «Quando Ada arriva, Lia saluta», la principale è…','Lia saluta',['Quando Ada arriva','Ada arriva'],'Quando Ada arriva dipende da Lia saluta.');
+c('Principale, coordinate e subordinate',2,'In «Ada legge e Lia scrive», e Lia scrive è…','coordinata alla principale',['subordinata causale','complemento senza verbo'],'E collega le proposizioni sullo stesso piano.');
+c('Principale, coordinate e subordinate',2,'In «Ada resta perché piove», perché piove è…','subordinata causale',['coordinata conclusiva','complemento senza verbo'],'La subordinata spiega il motivo per cui Ada resta.');
+c('Principale, coordinate e subordinate',2,'In «Ada ha letto e Lia scrive», quanti predicati ci sono?','due',['tre','uno'],'Ha letto è un predicato composto; scrive è un altro predicato.');
+c('Principale, coordinate e subordinate',3,'In «So che Ada legge e che Lia scrive», le subordinate sono…','coordinate fra loro',['una necessariamente subordinata all’altra','prive di verbo'],'Entrambe dipendono da so.');
+c('Principale, coordinate e subordinate',3,'In «So che Ada pensa di partire», di partire è…','subordinata di secondo grado',['principale','coordinata alla principale'],'Dipende dalla subordinata di primo grado che Ada pensa.');
+e('Principale, coordinate e subordinate','Completa scegliendo tra perché e oppure per indicare una causa: «Ada resta ___ piove».',['perché','perche'],'Perché introduce qui una causale.');
+t('Principale, coordinate e subordinate','Seleziona la proposizione principale.',['Quando','Ada','arriva,','Lia','saluta.'],[3,4],'Lia saluta è la principale.');
+// Altre subordinate: relazioni nel contesto.
+c('Altre subordinate',1,'In «Metti il libro dove trovi spazio», la subordinata indica…','luogo',['causa','tempo'],'Dove trovi spazio indica il luogo.');
+c('Altre subordinate',2,'In «Oltre a leggere, Ada scrive», la subordinata aggiunge…','un’azione',['un luogo','una causa'],'Oltre a leggere aggiunge un’azione a scrivere.');
+c('Altre subordinate',2,'In «Invece di uscire, Lia resta», quale rapporto esprime invece di uscire?','contrasto',['luogo','tempo'],'La subordinata contrappone l’uscita alla scelta di restare.');
+c('Altre subordinate',2,'In «Il luogo dove studio è tranquillo», dove studio riprende…','il luogo',['studio','tranquillo'],'Dove riprende il nome luogo: la subordinata è relativa.');
+c('Altre subordinate',2,'In «Ada, credo, arriverà», credo è…','un inciso',['il soggetto','una locativa'],'Credo inserisce un commento.');
+c('Altre subordinate',3,'In «Cerco una persona che mi aiuti», la relativa può esprimere anche…','scopo',['luogo','tempo'],'La ricerca ha lo scopo di ricevere aiuto.');
+c('Altre subordinate',3,'Quale frase contiene un’aggiuntiva?','Oltre a cantare, Lia danza.',['Lia danza dove trova spazio.','Lia danza perché è felice.'],'Oltre a cantare aggiunge un’azione.');
+e('Altre subordinate','Completa con dove o perché: «Siediti ___ trovi posto».',['dove'],'Dove introduce il luogo.');
 window.ATELIER_NEW_PERIODI_CONTESTO=bank;
 })();

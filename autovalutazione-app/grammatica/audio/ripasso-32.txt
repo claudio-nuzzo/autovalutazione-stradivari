@@ -1,0 +1,11 @@
+Una subordinata dipende da una reggente; il suo grado indica quanti passaggi la separano dalla principale.
+
+So → che Lea ha scelto la stoffa → che useremo: primo e secondo grado.
+
+Dipende direttamente dalla principale o da una coordinata indipendente.
+
+Dipende da una subordinata di primo grado.
+
+Qualunque proposizione che abbia una dipendente, anche se è essa stessa subordinata.
+
+Due dipendenti della stessa reggente non formano automaticamente una catena.

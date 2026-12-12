@@ -11,7 +11,7 @@
     "sections": [
       {
         "title": "Come si forma",
-        "text": "Il presente è un tempo semplice: ha una sola parola e non richiede un ausiliare. Nei verbi regolari si toglie la desinenza dell’infinito e si aggiungono le terminazioni della persona. Cantare appartiene alla prima coniugazione; temere alla seconda; dormire alla terza. Le forme di uno stesso verbo costituiscono un paradigma, cioè un modello ordinato. Il soggetto può restare sottinteso perché la terminazione comunica spesso chi agisce; quando non basta, il contesto scioglie il dubbio. Nel parlato capita spesso di omettere il pronome personale.",
+        "text": "Il presente indicativo è un tempo semplice: nelle forme regolari si riconoscono una base verbale e le terminazioni delle sei persone. I modelli cantare, temere e dormire appartengono rispettivamente alle tre coniugazioni. La tabella mostra le forme complete, da leggere insieme ai pronomi personali.\n\nLa terminazione e il contesto spesso permettono di lasciare sottinteso il soggetto: «prepariamo il modello» indica noi. Quando una forma non basta a chiarire chi agisce, il contesto o un soggetto espresso aiutano a risolvere il dubbio.",
         "examples": [
           {
             "sentence": "Io canto nel coro.",
@@ -57,7 +57,7 @@
       },
       {
         "title": "Usi del presente",
-        "text": "Il presente può descrivere ciò che accade nel momento in cui parliamo, ma non si limita a questo uso. Esprime anche un’abitudine ripetuta e una proprietà considerata generalmente valida. Per riconoscerne il valore osserva gli indicatori temporali, come adesso, ogni giorno e sempre. La forma verbale è identica, mentre cambia il rapporto con il tempo. L’indicativo presenta questi contenuti come fatti o come informazioni assunte da chi parla, senza garantire da solo che siano veri.",
+        "text": "Il presente può indicare un fatto nel momento in cui si parla: «Filo disegna». Può esprimere anche un’abitudine («ogni sabato disegno») o una proprietà generale («il cotone assorbe l’acqua»).\n\nIl valore dipende dal contesto e dagli indicatori temporali. L’indicativo presenta il fatto secondo la costruzione scelta; non garantisce da solo che ciò che si afferma sia vero.",
         "examples": [
           {
             "sentence": "Adesso controllo le misure.",
@@ -71,7 +71,7 @@
       },
       {
         "title": "Presente, futuro e racconto",
-        "text": "Con un riferimento futuro chiaro il presente può indicare un programma: domani partiamo. Il futuro semplice, invece, rende esplicita la collocazione successiva e può esprimere anche una previsione. Nei racconti e nei riassunti il presente storico rende vicini fatti passati: nel 1861 nasce il Regno d’Italia. La data impedisce di interpretarli come eventi di oggi. Nello stesso testo mantieni coerente la prospettiva scelta; cambiare tempo senza motivo rende difficile ricostruire la successione dei fatti.",
+        "text": "Con un’indicazione temporale adatta, il presente può riferirsi al futuro: «domani partiamo». In un racconto può rendere più vicino un evento passato: è il presente storico.\n\nConfronta «domani partiamo» e «domani partiremo»: entrambi possono riferirsi a un momento futuro, ma usano forme verbali diverse.",
         "examples": [
           {
             "sentence": "Domani consegniamo il progetto.",
@@ -81,7 +81,7 @@
       },
       {
         "title": "Irregolarità da controllare",
-        "text": "Essere e avere hanno forme proprie: sono, sei, è, siamo, siete, sono; ho, hai, ha, abbiamo, avete, hanno. Anche andare, fare e dire cambiano parte della radice: vado, faccio, dico. Alcuni verbi in -ire inseriscono -isc- in certe persone: finisco, finisci, finisce, finiamo, finite, finiscono. Nei verbi in -care e -gare si conserva il suono duro con h davanti a i: cerchi, paghi. Impara queste famiglie insieme al significato, evitando di inventare forme per analogia.",
+        "text": "Alcuni verbi hanno forme irregolari da riconoscere e memorizzare: essere ha sono, sei, è, siamo, siete, sono; avere ha ho, hai, ha, abbiamo, avete, hanno. Andare, fare e dire presentano forme come vado, faccio e dico.\n\nAlcuni verbi in -ire inseriscono -isc- nelle tre persone singolari e nella terza plurale: finisco, finisci, finisce, finiscono. Le forme di noi e voi sono finiamo e finite. Le forme dell’ortografia possono richiedere attenzione: cucire dà cucio e cuci; per un dubbio consulta il paradigma nel dizionario.",
         "examples": [
           {
             "sentence": "Tu cerchi il disegno e lui finisce il lavoro.",
@@ -91,23 +91,27 @@
       }
     ],
     "diagram": {
-      "title": "Il percorso del ragionamento",
+      "title": "La mappa del presente indicativo",
       "steps": [
         {
-          "label": "Riconosci",
-          "detail": "Il presente indicativo descrive fatti attuali, abitudini e verità generali."
+          "label": "Forma",
+          "detail": "È un tempo semplice: la forma varia secondo la persona."
         },
         {
-          "label": "Costruisci",
-          "detail": "Unisci la radice alle desinenze della persona."
+          "label": "Usi",
+          "detail": "Può indicare un fatto attuale, un’abitudine o una proprietà generale."
         },
         {
-          "label": "Confronta",
-          "detail": "Il contesto distingue azione attuale, abitudine e programma futuro."
+          "label": "Contesto",
+          "detail": "Con domani può riferirsi al futuro; nel racconto può essere presente storico."
         },
         {
-          "label": "Controlla",
-          "detail": "Controlla irregolari, -isc- e grafie come cerchi e paghi."
+          "label": "Irregolari",
+          "detail": "Essere e avere hanno paradigmi propri; andare, fare e dire hanno forme irregolari."
+        },
+        {
+          "label": "Verbi in -ire",
+          "detail": "Alcuni usano -isc- in quattro persone: finisco, finisci, finisce, finiscono."
         }
       ]
     },
@@ -217,7 +221,7 @@
     "sections": [
       {
         "title": "Formazione e modello",
-        "text": "L’imperfetto è un tempo semplice dell’indicativo. Le terminazioni regolari sono -avo, -avi, -ava, -avamo, -avate, -avano per cantare; -evo e le corrispondenti persone per temere; -ivo per dormire. La terminazione contiene il segnale -v- e distingue la persona. Essere segue un modello irregolare: ero, eri, era, eravamo, eravate, erano. Fare, dire e bere conservano una radice più lunga rispetto all’infinito moderno: facevo, dicevo, bevevo. Avere è regolare in questo tempo: avevo. Anche leggevo, leggevamo e leggevano conservano chiaramente la radice del verbo leggere.",
+        "text": "L’imperfetto indicativo è un tempo semplice. Nei modelli regolari le terminazioni delle sei persone contengono normalmente la consonante v: cantavo, cantavi, cantava, cantavamo, cantavate, cantavano. La tabella permette di confrontare le tre coniugazioni.\n\nAlcuni verbi presentano forme irregolari: essere dà ero, eri, era, eravamo, eravate, erano; fare dà facevo, dire dicevo, bere bevevo. Per un dubbio consulta il paradigma.",
         "examples": [
           {
             "sentence": "Da piccolo cantavo spesso.",
@@ -263,7 +267,7 @@
       },
       {
         "title": "Durata, abitudine e descrizione",
-        "text": "L’imperfetto presenta l’azione dall’interno, senza metterne in primo piano l’inizio o la conclusione. È adatto alle abitudini del passato, alle descrizioni di persone e ambienti, agli stati d’animo e alle situazioni che facevano da sfondo. Non significa necessariamente che un’azione sia durata molto: anche un gesto breve può essere ripetuto abitualmente. Gli indicatori ogni estate, di solito e mentre aiutano a riconoscere questi valori, ma bisogna sempre leggere il significato dell’intera frase.",
+        "text": "L’imperfetto può presentare un’azione passata nel suo svolgimento: «Lia cuciva». Può descrivere uno sfondo o una situazione: «il laboratorio era silenzioso». Può anche indicare un’abitudine: «ogni sabato preparavamo i campioni».\n\nGli indicatori temporali e il contesto aiutano a distinguere questi valori; la forma verbale da sola non precisa sempre la durata.",
         "examples": [
           {
             "sentence": "Ogni estate lavoravamo con nostro nonno.",
@@ -277,7 +281,7 @@
       },
       {
         "title": "Confronto con i passati conclusi",
-        "text": "Passato prossimo e passato remoto presentano di solito l’evento come un fatto delimitato; l’imperfetto ne mostra invece lo svolgimento o la ripetizione. In leggevo quando è suonato il telefono, la lettura costituisce lo sfondo e lo squillo introduce l’evento che avanza nel racconto. La distinzione non dipende soltanto dalla distanza cronologica. Si può dire ieri studiavo quando sei arrivato e, parlando di molti anni fa, quel giorno studiai due ore: cambia il modo di osservare il fatto.",
+        "text": "Nel racconto l’imperfetto può fare da sfondo a un evento presentato come concluso: «mentre Lia cuciva, arrivò Marta». Il passato prossimo o il passato remoto possono esprimere l’evento che interviene.\n\nLa scelta dei tempi dipende dalla prospettiva del racconto: non bisogna sostituire automaticamente un tempo con l’altro solo perché compare un avverbio come improvvisamente.",
         "examples": [
           {
             "sentence": "Mentre levigavo il legno, è mancata la corrente.",
@@ -287,7 +291,7 @@
       },
       {
         "title": "Usi particolari e precisione",
-        "text": "Nella lingua parlata l’imperfetto può rendere una richiesta più cortese: volevo un’informazione. Può comparire anche nel gioco, nelle ipotesi e nei racconti immaginati. Riconosci questi usi senza sostituirli automaticamente ai modi richiesti nello scritto sorvegliato. Per un’ipotesi irreale è più chiaro usare se avessi tempo, verrei, anziché se avevo tempo, venivo. Quando produci un testo scolastico, scegli l’imperfetto per il suo preciso valore e controlla la coerenza con gli altri tempi della narrazione.",
+        "text": "L’imperfetto compare anche in usi diversi dalla semplice descrizione del passato. In una richiesta di cortesia, «cercavo un’informazione» può riferirsi al momento presente. Nei racconti di fantasia può introdurre una situazione immaginaria: «facciamo che io ero la sarta».\n\nPer l’analisi indica modo, tempo, persona e numero, poi spiega il valore che la forma assume nella frase.",
         "examples": [
           {
             "sentence": "Volevo chiedere un chiarimento.",
@@ -297,23 +301,27 @@
       }
     ],
     "diagram": {
-      "title": "Il percorso del ragionamento",
+      "title": "La mappa dell’imperfetto indicativo",
       "steps": [
         {
-          "label": "Riconosci",
-          "detail": "L’imperfetto presenta abitudini, descrizioni e azioni in corso nel passato."
+          "label": "Forma",
+          "detail": "È un tempo semplice; nei verbi regolari le terminazioni contengono normalmente v."
         },
         {
-          "label": "Costruisci",
-          "detail": "Forma i verbi regolari con -avo, -evo o -ivo e le altre persone."
+          "label": "Svolgimento",
+          "detail": "Può presentare un’azione nel suo svolgimento o fare da sfondo a un evento."
         },
         {
-          "label": "Confronta",
-          "detail": "Confronta lo sfondo all’imperfetto con l’evento concluso al passato."
+          "label": "Abitudine",
+          "detail": "Può indicare un’azione ripetuta nel passato: ogni sabato cucivamo."
         },
         {
-          "label": "Controlla",
-          "detail": "Riconosci gli usi di cortesia e distinguili dalle ipotesi nello scritto."
+          "label": "Irregolari",
+          "detail": "Essere: ero, eri, era; fare: facevo; dire: dicevo; bere: bevevo."
+        },
+        {
+          "label": "Altri usi",
+          "detail": "Il contesto può dare un valore di cortesia o introdurre una situazione immaginaria."
         }
       ]
     },
@@ -423,7 +431,7 @@
     "sections": [
       {
         "title": "Come costruire le forme",
-        "text": "Il futuro semplice è formato da una sola parola. Le desinenze sono -ò, -ai, -à, -emo, -ete, -anno. Nel modello regolare della prima coniugazione la vocale a diventa e: cantare dà canterò; temere dà temerò e dormire dà dormirò. La prima e la terza persona singolare richiedono l’accento scritto. Non aggiungere un ausiliare: avrò cantato appartiene al futuro anteriore. Il pronome personale può essere omesso se la terminazione e il contesto rendono chiaro il soggetto.",
+        "text": "Il futuro semplice è un tempo semplice. Nei modelli regolari le terminazioni sono -ò, -ai, -à, -emo, -ete, -anno: «canterò», «temerai», «dormiremo». Nei verbi regolari in -are la vocale prima della r diventa e: cantare dà canterò.\n\nLa tabella confronta le sei persone. La prima e la terza persona singolare portano l’accento scritto: canterò, canterà.",
         "examples": [
           {
             "sentence": "Domani canterò nel coro.",
@@ -469,7 +477,7 @@
       },
       {
         "title": "Programmi, previsioni e promesse",
-        "text": "Il futuro serve a comunicare eventi successivi al momento presente: un progetto, una promessa, una decisione o una previsione. La forma verbale non garantisce che il fatto avverrà: il risultato dipende dalla situazione reale. Gli indicatori domani, tra un mese e l’anno prossimo chiariscono la collocazione. Per programmi già stabiliti si usa spesso anche il presente, come domani partiamo. La scelta dipende dal punto di vista: il presente avvicina il programma, il futuro segnala esplicitamente la posteriorità.",
+        "text": "Il futuro semplice può collocare un fatto dopo il momento in cui si parla: «domani presenteremo il modello». Può esprimere programmi, previsioni, promesse o intenzioni; il contesto chiarisce il valore.\n\nPer riferirsi al futuro si può usare anche il presente con un’indicazione temporale: «domani presentiamo il modello». Le due forme non sono identiche, ma possono riferirsi allo stesso momento.",
         "examples": [
           {
             "sentence": "Finiremo il lavoro venerdì.",
@@ -483,7 +491,7 @@
       },
       {
         "title": "Supposizione e confronto fra tempi",
-        "text": "Il futuro può riferirsi al presente quando chi parla formula una supposizione: saranno le otto significa probabilmente sono le otto. Per interpretarlo considera il contesto, non soltanto il nome del tempo. Il futuro anteriore presenta invece un fatto già concluso prima di un altro momento futuro: quando avrò finito, uscirò. Se devi descrivere due azioni future in successione, verifica quale deve essere completata prima e quale avviene dopo; questo rapporto guida la scelta tra semplice e composto.",
+        "text": "Il futuro può anche esprimere una supposizione riferita al presente: «Marta non risponde: sarà occupata». Qui sarà non indica necessariamente un fatto futuro, ma una possibile spiegazione.\n\nNon confondere il futuro semplice con il futuro anteriore: «partirò» è semplice; «sarò partito» è composto e può presentare un fatto come anteriore a un altro momento futuro.",
         "examples": [
           {
             "sentence": "Il negozio è chiuso: saranno in pausa.",
@@ -493,7 +501,7 @@
       },
       {
         "title": "Radici irregolari e ortografia",
-        "text": "Molti verbi frequenti cambiano radice: essere dà sarò; avere avrò; andare andrò; fare farò; dare darò; stare starò; venire verrò; potere potrò; volere vorrò. Le desinenze restano quelle del futuro. Nei verbi in -care e -gare compare h: cercherò, pagherò. Nei verbi in -ciare e -giare si perde di norma la i non accentata: comincerò, mangerò. Studia la prima persona insieme alla radice: riconosciuta questa, puoi completare il paradigma senza imparare sei forme isolate.",
+        "text": "Alcuni verbi hanno basi irregolari: essere dà sarò, avere avrò, andare andrò, dire dirò e venire verrò. Nelle altre persone le forme seguono i rispettivi paradigmi: verrò, verrai, verrà, verremo, verrete, verranno.\n\nControlla l’accento di -ò e -à e distingui il futuro dal condizionale: «dirò» e «direi» sono forme diverse.",
         "examples": [
           {
             "sentence": "Cercherai il materiale e poi verrai qui.",
@@ -503,23 +511,27 @@
       }
     ],
     "diagram": {
-      "title": "Il percorso del ragionamento",
+      "title": "La mappa del futuro semplice",
       "steps": [
         {
-          "label": "Riconosci",
-          "detail": "Il futuro semplice indica un evento successivo o una supposizione."
+          "label": "Forma",
+          "detail": "È un tempo semplice: canterò, temerai, dormiremo."
         },
         {
-          "label": "Costruisci",
-          "detail": "Usa -ò, -ai, -à, -emo, -ete, -anno."
+          "label": "Usi",
+          "detail": "Può indicare programmi, previsioni e promesse riferiti al futuro."
         },
         {
-          "label": "Confronta",
-          "detail": "Distingui il fatto futuro dal fatto già compiuto del futuro anteriore."
+          "label": "Supposizione",
+          "detail": "Può esprimere un’ipotesi sul presente: sarà occupata."
         },
         {
-          "label": "Controlla",
-          "detail": "Controlla accenti e radici irregolari come sar-, avr- e verr-."
+          "label": "Irregolari",
+          "detail": "Sarò, avrò, andrò, dirò, verrò."
+        },
+        {
+          "label": "Accento",
+          "detail": "La prima e la terza persona singolare portano l’accento: canterò, canterà."
         }
       ]
     },
@@ -629,7 +641,7 @@
     "sections": [
       {
         "title": "Formazione del tempo semplice",
-        "text": "Il passato remoto è un tempo semplice dell’indicativo. Il modello cantare presenta cantai, cantasti, cantò, cantammo, cantaste, cantarono; dormire presenta dormii, dormisti, dormì, dormimmo, dormiste, dormirono. Per molti verbi regolari in -ere esistono le serie -ei, -esti, -é, -emmo, -este, -erono e, in vari verbi, -etti, -esti, -ette, -emmo, -este, -ettero. Le alternative non sono disponibili liberamente per ogni verbo: quando hai dubbi controlla il paradigma specifico invece di combinare terminazioni a caso.",
+        "text": "Il passato remoto è un tempo semplice. Le forme regolari cambiano secondo coniugazione e persona: «cantai», «temetti», «dormii». Alcuni verbi della seconda coniugazione hanno forme alternative, come temetti e temei.\n\nLa tabella riporta i paradigmi dei modelli regolari. Controlla l’accento nelle forme che lo richiedono: cantò, temé o temette, dormì.",
         "examples": [
           {
             "sentence": "Il coro cantò due brani.",
@@ -675,7 +687,7 @@
       },
       {
         "title": "Il fatto concluso nel racconto",
-        "text": "Il passato remoto fa avanzare il racconto presentando un fatto come interamente compiuto. È frequente nella narrazione storica, nelle fiabe e nella prosa letteraria, ma compare anche nella lingua parlata di alcune aree italiane. Non indica obbligatoriamente un passato lontanissimo: conta il modo in cui chi parla collega l’evento al presente. Una data antica può accompagnare un passato prossimo, mentre un fatto recente può essere narrato al passato remoto secondo le abitudini linguistiche e la prospettiva del parlante.",
+        "text": "Il passato remoto presenta un fatto passato come concluso nel racconto: «la sarta entrò e salutò». È frequente nella narrazione e in molti testi storici o letterari.\n\nLa scelta fra passato remoto e passato prossimo dipende dal contesto, dal tipo di testo e anche dalle abitudini regionali. Non basta la distanza cronologica per stabilire quale forma sia possibile.",
         "examples": [
           {
             "sentence": "Il viaggiatore entrò e posò la valigia.",
@@ -689,7 +701,7 @@
       },
       {
         "title": "Confronto con imperfetto e passato prossimo",
-        "text": "L’imperfetto descrive lo sfondo o lo svolgimento; il passato remoto mette a fuoco l’evento delimitato. In pioveva quando uscì, la pioggia costituisce lo sfondo e l’uscita è il fatto che interviene. Il passato prossimo può svolgere una funzione narrativa simile al remoto, con un diverso rapporto percepito con il presente e con differenti usi regionali. In un racconto scolastico scegli una prospettiva coerente: alterna i tempi quando cambia la funzione, evitando sostituzioni prive di motivo.",
+        "text": "Nel racconto il passato remoto può presentare un evento concluso accanto a uno sfondo all’imperfetto: «mentre Lia cuciva, Marta entrò». Cuciva presenta l’azione nello svolgimento; entrò introduce un evento nel racconto.\n\nIl passato prossimo può comparire in racconti con impostazioni diverse. Leggi il testo completo prima di sostituire un tempo con l’altro.",
         "examples": [
           {
             "sentence": "La sala era vuota quando arrivarono gli ospiti.",
@@ -699,7 +711,7 @@
       },
       {
         "title": "I principali verbi irregolari",
-        "text": "Molti verbi comuni richiedono una radice irregolare, soprattutto nella prima e terza persona singolare e nella terza plurale: fare dà feci, facesti, fece, facemmo, faceste, fecero; dire dà dissi e disse; leggere dà lessi e lesse; prendere dà presi e prese. Essere ha fui, fosti, fu, fummo, foste, furono; avere ha ebbi, avesti, ebbe, avemmo, aveste, ebbero. Fu non ha accento; cantò e dormì lo richiedono. Per scegliere la grafia, controlla la parola precisa.",
+        "text": "Molti verbi comuni sono irregolari: essere dà fui, fosti, fu, fummo, foste, furono; avere dà ebbi, avesti, ebbe, avemmo, aveste, ebbero. Dire ha dissi, fare ha feci e venire ha venni.\n\nIn caso di dubbio controlla il paradigma completo nel dizionario, soprattutto quando la radice cambia nelle diverse persone.",
         "examples": [
           {
             "sentence": "Lei fece il disegno e loro presero le misure.",
@@ -709,23 +721,27 @@
       }
     ],
     "diagram": {
-      "title": "Il percorso del ragionamento",
+      "title": "La mappa del passato remoto",
       "steps": [
         {
-          "label": "Riconosci",
-          "detail": "Il passato remoto presenta un evento passato come concluso."
+          "label": "Forma",
+          "detail": "È un tempo semplice: cantai, temetti, dormii."
         },
         {
-          "label": "Costruisci",
-          "detail": "Impara un paradigma completo e controlla la persona."
+          "label": "Uso",
+          "detail": "Presenta un fatto passato come concluso nel racconto."
         },
         {
-          "label": "Confronta",
-          "detail": "Distingui l’evento narrato dallo sfondo all’imperfetto."
+          "label": "Confronto",
+          "detail": "Può affiancare l’imperfetto, che presenta uno sfondo o un’azione in svolgimento."
         },
         {
-          "label": "Controlla",
-          "detail": "La scelta rispetto al passato prossimo dipende anche da prospettiva e uso regionale."
+          "label": "Varianti",
+          "detail": "Alcuni verbi in -ere ammettono forme alternative: temetti e temei."
+        },
+        {
+          "label": "Irregolari",
+          "detail": "Essere: fui; avere: ebbi; dire: dissi; venire: venni."
         }
       ]
     },
@@ -835,7 +851,7 @@
     "sections": [
       {
         "title": "Forme e persone",
-        "text": "Il congiuntivo presente è un tempo semplice. Cantare presenta canti, canti, canti, cantiamo, cantiate, cantino; temere presenta tema, tema, tema, temiamo, temiate, temano; dormire presenta dorma, dorma, dorma, dormiamo, dormiate, dormano. Le tre persone singolari coincidono spesso: il soggetto espresso o il contesto permettono di distinguerle. La congiunzione che introduce molte subordinate, ma non fa parte della forma del verbo e non compare davanti a ogni congiuntivo. Essere ha sia e avere abbia. Per le persone plurali controlla bene le terminazioni: cantiate è diverso da cantate.",
+        "text": "Il congiuntivo presente è un tempo semplice. Nei verbi regolari della prima coniugazione le tre persone singolari hanno la stessa forma: «che io canti, che tu canti, che Lia canti». Anche per temere e dormire coincidono: «che io tema, che tu tema, che Lia tema»; «che io dorma, che tu dorma, che Lia dorma».\n\nLa tabella confronta le sei persone. Quando la forma verbale non basta a chiarire il soggetto, il contesto o un pronome espresso possono aiutare.",
         "examples": [
           {
             "sentence": "Spero che tu canti con noi.",
@@ -881,7 +897,7 @@
       },
       {
         "title": "Dove si usa",
-        "text": "Il congiuntivo si trova dopo espressioni come spero che, penso che, temo che, è possibile che, è necessario che. Compare anche dopo congiunzioni come benché, affinché e purché. La scelta dipende dalla costruzione e dal significato della frase: sapere che richiede normalmente l’indicativo, mentre sperare che introduce normalmente il congiuntivo. Evita la scorciatoia secondo cui il congiuntivo esprimerebbe sempre incertezza: in benché sia stanco, continuo a lavorare la stanchezza può essere un fatto noto.",
+        "text": "Il congiuntivo presente compare in molte subordinate dopo espressioni come «spero che», «penso che», «è possibile che», «è necessario che»: «spero che Lia arrivi». Si usa anche in alcune frasi indipendenti, per esempio in un invito cortese: «entri pure».\n\nLa scelta del modo dipende dalla costruzione e dal registro. L’indicativo non rende automaticamente certo un fatto, così come il congiuntivo non indica sempre dubbio: osserva l’intera frase.",
         "examples": [
           {
             "sentence": "Penso che il progetto sia valido.",
@@ -895,7 +911,7 @@
       },
       {
         "title": "Il rapporto con gli altri tempi",
-        "text": "Dopo una reggente al presente, il congiuntivo presente esprime contemporaneità o posteriorità: credo che studi ora, spero che arrivi domani. Non esiste un futuro del congiuntivo. Per un fatto precedente si usa il congiuntivo passato: credo che abbia studiato ieri. Se la reggente è passata, il congiuntivo imperfetto è spesso la scelta per un fatto contemporaneo: pensavo che studiasse. Questi rapporti si ricostruiscono dal significato e dai riferimenti temporali, non sostituendo i tempi in modo meccanico.",
+        "text": "Dopo una reggente al presente, il congiuntivo presente può esprimere contemporaneità o un fatto successivo: «credo che Lia lavori ora», «spero che Lia arrivi domani». Gli indicatori temporali e il contesto aiutano a interpretare il rapporto.\n\nConfronta «spero che arrivi domani» e «spero che sia arrivata»: nel secondo caso il congiuntivo passato presenta l’arrivo come precedente al momento della speranza.",
         "examples": [
           {
             "sentence": "Spero che domani arrivi il materiale.",
@@ -905,7 +921,7 @@
       },
       {
         "title": "Irregolari e controllo della forma",
-        "text": "Molti irregolari conservano una radice riconoscibile dal presente indicativo: faccio dà faccia, dico dà dica, vengo dà venga, posso dà possa. Essere presenta sia, sia, sia, siamo, siate, siano; avere abbia, abbia, abbia, abbiamo, abbiate, abbiano. Nei verbi in -ire con ampliamento compare -isc-: finisca, finiamo, finiate, finiscano. Per un ordine cortese rivolto a Lei si usano forme del congiuntivo: entri pure. Nell’analisi considera anche questa funzione, senza scambiarla per un normale ordine rivolto a tu.",
+        "text": "Essere e avere hanno paradigmi propri: sia, sia, sia, siamo, siate, siano; abbia, abbia, abbia, abbiamo, abbiate, abbiano. Altri verbi presentano forme come faccia, dica, venga, possa.\n\nAlcuni verbi in -ire inseriscono -isc- nelle tre persone singolari e nella terza plurale: preferisca, preferisca, preferisca, preferiscano. Le forme di noi e voi sono preferiamo e preferiate. Nel dubbio consulta il paradigma.",
         "examples": [
           {
             "sentence": "Signora, entri pure e si sieda.",
@@ -915,23 +931,27 @@
       }
     ],
     "diagram": {
-      "title": "Il percorso del ragionamento",
+      "title": "La mappa del congiuntivo presente",
       "steps": [
         {
-          "label": "Riconosci",
-          "detail": "Il congiuntivo presente si usa in molte subordinate di opinione, desiderio o necessità."
+          "label": "Forma",
+          "detail": "È un tempo semplice; le tre persone singolari dei modelli regolari coincidono."
         },
         {
-          "label": "Costruisci",
-          "detail": "Controlla la costruzione: spero che arrivi, so che arriva."
+          "label": "Usi",
+          "detail": "Compare in molte subordinate e in alcune frasi indipendenti: spero che arrivi; entri pure."
         },
         {
-          "label": "Confronta",
-          "detail": "Dopo una reggente presente può indicare contemporaneità o futuro."
+          "label": "Rapporto temporale",
+          "detail": "Il contesto chiarisce se il fatto è contemporaneo o successivo alla reggente."
         },
         {
-          "label": "Controlla",
-          "detail": "Studia sia, abbia e le altre radici irregolari; distingui l’uso di cortesia."
+          "label": "Essere e avere",
+          "detail": "Sia, siamo, siate, siano; abbia, abbiamo, abbiate, abbiano."
+        },
+        {
+          "label": "Irregolari",
+          "detail": "Alcuni verbi usano faccia, dica, venga o -isc-: preferisca."
         }
       ]
     },
@@ -1041,7 +1061,7 @@
     "sections": [
       {
         "title": "Costruire il paradigma",
-        "text": "Il congiuntivo imperfetto è un tempo semplice. Le serie regolari sono -assi, -assi, -asse, -assimo, -aste, -assero per cantare; -essi e le altre persone per temere; -issi per dormire. La prima e la seconda persona singolare coincidono, quindi il contesto o il pronome chiariscono il soggetto. La doppia s è necessaria in forme come cantassi e cantassimo. Essere presenta fossi, fossi, fosse, fossimo, foste, fossero; avere presenta avessi, avessi, avesse, avessimo, aveste, avessero.",
+        "text": "Il congiuntivo imperfetto è un tempo semplice: «cantassi», «temessi», «dormissi». La tabella mostra le sei persone. La prima e la seconda persona singolare coincidono: il contesto o un soggetto espresso possono chiarire chi compie l’azione.\n\nEssere è irregolare: fossi, fossi, fosse, fossimo, foste, fossero. Anche avere ha forme proprie: avessi, avessi, avesse, avessimo, aveste, avessero.",
         "examples": [
           {
             "sentence": "Credevo che tu cantassi nel coro.",
@@ -1087,7 +1107,7 @@
       },
       {
         "title": "Dipendenza da un tempo passato",
-        "text": "Dopo una reggente al passato, il congiuntivo imperfetto presenta spesso un fatto contemporaneo: pensavo che fosse a scuola. Può riferirsi anche a un fatto successivo rispetto a un desiderio o a una richiesta passati: volevo che arrivassi presto. Per un fatto anteriore alla reggente passata si usa invece il congiuntivo trapassato: pensavo che fosse già arrivato. Chiediti prima quale evento viene prima; poi scegli il tempo capace di esprimere quel rapporto senza perdere il punto di vista del racconto.",
+        "text": "Dopo una reggente al passato, il congiuntivo imperfetto può esprimere un fatto contemporaneo o successivo rispetto a quel riferimento: «speravo che Lia arrivasse». Il contesto aiuta a capire il rapporto tra gli eventi.\n\nConfronta «spero che arrivi» e «speravo che arrivasse»: cambia il punto di riferimento della reggente.",
         "examples": [
           {
             "sentence": "Ieri pensavo che Marta fosse in laboratorio.",
@@ -1101,7 +1121,7 @@
       },
       {
         "title": "Ipotesi e desideri nel presente",
-        "text": "Nel periodo ipotetico il congiuntivo imperfetto compare nella frase introdotta da se: se avessi tempo, leggerei. Il risultato è espresso normalmente dal condizionale presente. L’ipotesi può riguardare il presente o il futuro e presentarsi come possibile oppure contraria alla situazione reale. In vorrei che tu venissi il congiuntivo imperfetto dipende da un desiderio al condizionale. In magari fossi al mare esprime direttamente un desiderio. Il nome imperfetto, quindi, non basta a collocare l’azione nel passato.",
+        "text": "Nel periodo ipotetico può presentare una condizione possibile o non realizzata riferita al presente o al futuro: «se avessi tempo, cucirei». Può comparire anche in un desiderio: «magari avessi più tempo!».\n\nL’interpretazione dipende dall’intera frase, non dalla sola forma verbale.",
         "examples": [
           {
             "sentence": "Se avessi tempo, leggerei il manuale.",
@@ -1111,7 +1131,7 @@
       },
       {
         "title": "Forme frequenti e scelta del modo",
-        "text": "Fare dà facessi, dire dicessi e bere bevessi, con radici che ricordano quelle dell’imperfetto indicativo. Evita di sostituire il congiuntivo con il condizionale nella condizione ipotetica: si dice se potessi, verrei. Un se interrogativo ha invece una funzione diversa: mi chiedo se sarebbe utile chiedere aiuto contiene una domanda indiretta, non la condizione di un periodo ipotetico. Per l’analisi scolastica riconosci prima il tipo di frase; una parola introduttiva isolata non determina automaticamente il modo verbale.",
+        "text": "Controlla le forme irregolari e la doppia s di «cantassi», «fossimo» e «avessero». Non confondere «fosse» con l’indicativo «era»: appartengono a modi e costruzioni diverse.",
         "examples": [
           {
             "sentence": "Vorrei che voi faceste una prova.",
@@ -1121,23 +1141,27 @@
       }
     ],
     "diagram": {
-      "title": "Il percorso del ragionamento",
+      "title": "La mappa: congiuntivo imperfetto",
       "steps": [
         {
-          "label": "Riconosci",
-          "detail": "Il congiuntivo imperfetto può dipendere da una reggente passata."
+          "label": "Forma",
+          "detail": "Tempo semplice: cantassi, temessi, dormissi."
         },
         {
-          "label": "Costruisci",
-          "detail": "Forma cantassi, temessi, dormissi e controlla le persone."
+          "label": "Persone",
+          "detail": "Prima e seconda singolare possono coincidere."
         },
         {
-          "label": "Confronta",
-          "detail": "Nell’ipotesi usa se avessi tempo, leggerei."
+          "label": "Riferimento",
+          "detail": "Dopo una reggente al passato può esprimere contemporaneità o posteriorità."
         },
         {
-          "label": "Controlla",
-          "detail": "Il tempo può riferirsi al presente: se fossi libero, verrei ora."
+          "label": "Ipotesi",
+          "detail": "Compare in condizioni come se avessi tempo."
+        },
+        {
+          "label": "Irregolari",
+          "detail": "Essere: fossi; avere: avessi."
         }
       ]
     },
@@ -1247,7 +1271,7 @@
     "sections": [
       {
         "title": "Radice e terminazioni",
-        "text": "Il condizionale presente è un tempo semplice. Le desinenze sono -ei, -esti, -ebbe, -emmo, -este, -ebbero. La radice coincide di solito con quella del futuro: canter- dà canterei, temer- dà temerei e dormir- dà dormirei. Anche molte irregolarità sono condivise: sarò e sarei, avrò e avrei, verrò e verrei, potrò e potrei. La prima persona plurale termina in -emmo, con doppia m: canteremmo. Il futuro canteremo ha invece una sola m. Pronunciare distintamente le due parole può aiutarti a ricordare la differenza nella scrittura.",
+        "text": "Il condizionale presente è un tempo semplice. Le terminazioni regolari sono -ei, -esti, -ebbe, -emmo, -este, -ebbero: «canterei», «temeresti», «dormirebbero». La tabella confronta le tre coniugazioni.\n\nAlcuni verbi hanno basi irregolari: essere dà sarei, avere avrei, andare andrei, venire verrei.",
         "examples": [
           {
             "sentence": "Io canterei volentieri.",
@@ -1293,7 +1317,7 @@
       },
       {
         "title": "Condizione e conseguenza",
-        "text": "In se studiassi, capiresti, il congiuntivo imperfetto presenta la condizione e il condizionale presente esprime la conseguenza. L’ipotesi può essere realizzabile oppure contraria alla situazione attuale: se avessi una bicicletta, arriverei prima può essere detto da chi non la possiede. Il condizionale può comparire anche senza una frase con se quando la condizione si ricava dal contesto: con più tempo migliorerei il disegno. Ricostruire la condizione implicita aiuta a comprendere il valore della forma.",
+        "text": "Il condizionale può esprimere una conseguenza legata a una condizione: «se avessi tempo, cucirei». Nella frase l’ipotesi e la conseguenza si interpretano insieme.\n\nNon usare automaticamente il condizionale dopo se: nello standard, in questo esempio, la condizione è espressa dal congiuntivo imperfetto avessi.",
         "examples": [
           {
             "sentence": "Se provassi ancora, riusciresti.",
@@ -1307,7 +1331,7 @@
       },
       {
         "title": "Cortesia, desiderio e notizia non confermata",
-        "text": "Il condizionale attenua una richiesta: potresti aiutarmi? Esprime anche un desiderio, come vorrei imparare, oppure un consiglio, come dovresti riposare. Nel linguaggio giornalistico può segnalare una notizia attribuita ad altre fonti e non confermata direttamente: il ministro sarebbe in viaggio. In quest’ultimo caso il tempo non indica per forza un evento futuro. Leggi il contesto per distinguere l’uso ipotetico dalla cortesia e dalla presa di distanza rispetto a un’informazione; la forma grammaticale rimane la stessa.",
+        "text": "Il condizionale può rendere una richiesta più cortese («vorrei un consiglio»), esprimere un desiderio o presentare un’informazione come non confermata («secondo la notizia, la mostra aprirebbe domani»). Il contesto chiarisce il valore.",
         "examples": [
           {
             "sentence": "Potresti prestarmi la squadra?",
@@ -1317,7 +1341,7 @@
       },
       {
         "title": "Presente, passato e grafia",
-        "text": "Il condizionale presente può riguardare oggi o domani: verrei ora, partirei domani. Il condizionale passato esprime invece un fatto non realizzato nel passato, come sarei venuto ieri, oppure il futuro visto da un momento passato, come disse che sarebbe venuto. Controlla le doppie nelle desinenze -ebbe ed -ebbero e distingui la prima plurale dal futuro: canteremmo ha mm, canteremo una sola m. Nell’ipotesi introdotta da se non sostituire il congiuntivo con un secondo condizionale: se potessi, verrei.",
+        "text": "Confronta «cucirei» con «avrei cucito»: il primo è condizionale presente, il secondo è condizionale passato. Controlla le forme irregolari e le terminazioni delle sei persone.",
         "examples": [
           {
             "sentence": "Disse che sarebbe venuto, ma ora verrebbe solo con noi.",
@@ -1327,23 +1351,27 @@
       }
     ],
     "diagram": {
-      "title": "Il percorso del ragionamento",
+      "title": "La mappa: condizionale presente",
       "steps": [
         {
-          "label": "Riconosci",
-          "detail": "Il condizionale presente esprime conseguenze ipotetiche, desideri e richieste cortesi."
+          "label": "Forma",
+          "detail": "Tempo semplice: canterei, temeresti, dormirebbero."
         },
         {
-          "label": "Costruisci",
-          "detail": "Aggiungi -ei, -esti, -ebbe, -emmo, -este, -ebbero alla radice adatta."
+          "label": "Condizione",
+          "detail": "Può esprimere una conseguenza: se avessi tempo, cucirei."
         },
         {
-          "label": "Confronta",
-          "detail": "Nell’ipotesi usa se potessi, verrei."
+          "label": "Cortesia",
+          "detail": "Può attenuare una richiesta: vorrei un consiglio."
         },
         {
-          "label": "Controlla",
-          "detail": "Distingui canteremmo dal futuro canteremo e il presente dal condizionale passato."
+          "label": "Notizia",
+          "detail": "Può presentare un’informazione come non confermata."
+        },
+        {
+          "label": "Confronto",
+          "detail": "Cucirei è presente; avrei cucito è passato."
         }
       ]
     },
@@ -1453,7 +1481,7 @@
     "sections": [
       {
         "title": "Le persone dell’imperativo",
-        "text": "L’imperativo ha forme proprie per tu e voi: canta, cantate; temi, temete; dormi, dormite. Per noi si usa una forma con valore di esortazione, come cantiamo. Le forme di cortesia rivolte a Lei e quelle rivolte a loro sono fornite dal congiuntivo presente: canti, cantino. Non esiste una prima persona singolare dell’imperativo: un ordine diretto presuppone un destinatario. Nel modello sono quindi indicate le sei posizioni personali, ma la casella di io rimane priva di forma e questo limite va rispettato.",
+        "text": "L’imperativo ha forme proprie per tu e voi: canta, cantate; temi, temete; dormi, dormite. Per noi si usa una forma con valore di esortazione, come cantiamo. Le forme di cortesia rivolte a Lei e quelle rivolte a loro sono fornite dal congiuntivo presente: canti, cantino. Non esiste una prima persona singolare dell’imperativo: un ordine diretto presuppone un destinatario. Nel modello sono quindi indicate le sei posizioni personali, ma la casella di io rimane priva di forma e questo limite va rispettato.\n\nIn laboratorio «misura il tessuto» dà un’istruzione a una persona; «misurate il tessuto» si rivolge a più persone. Per il divieto rivolto a tu si usa l’infinito: «non tagliare». Il tono e la situazione aiutano a distinguere un ordine da un consiglio.",
         "examples": [
           {
             "sentence": "Apri il quaderno.",
@@ -1537,7 +1565,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "L’imperativo dà ordini, istruzioni, inviti e consigli a chi ascolta."
+          "detail": "Tu: misura; voi: misurate; divieto per tu: non misurare."
         },
         {
           "label": "Costruisci",
@@ -1545,11 +1573,11 @@
         },
         {
           "label": "Confronta",
-          "detail": "Il divieto rivolto a tu usa non più infinito: non correre."
+          "detail": "Il divieto rivolto a tu usa «non» seguito dall’infinito: non correre."
         },
         {
           "label": "Controlla",
-          "detail": "Controlla pronomi, forme di cortesia e grafie come di’, dimmi e dà."
+          "detail": "Controlla pronomi, forme di cortesia e grafie come di’, dimmi e da’."
         }
       ]
     },
@@ -1568,8 +1596,8 @@
     "recap": [
       "L’imperativo dà ordini, istruzioni, inviti e consigli a chi ascolta.",
       "Per tu usa canta; per voi cantate; io non ha un imperativo.",
-      "Il divieto rivolto a tu usa non più infinito: non correre.",
-      "Controlla pronomi, forme di cortesia e grafie come di’, dimmi e dà."
+      "Il divieto rivolto a tu usa «non» seguito dall’infinito: non correre.",
+      "Controlla pronomi, forme di cortesia e grafie come di’, dimmi e da’."
     ],
     "review": [
       {
@@ -1594,14 +1622,14 @@
         }
       },
       "consolidamento": {
-        "focus": "Per tu usa canta; per voi cantate; io non ha un imperativo. Il divieto rivolto a tu usa non più infinito: non correre.",
+        "focus": "Per tu usa canta; per voi cantate; io non ha un imperativo. Il divieto rivolto a tu usa «non» seguito dall’infinito: non correre.",
         "example": {
           "sentence": "Controlla la misura prima del taglio.",
           "explanation": "L’imperativo dà un’istruzione operativa."
         }
       },
       "avanzato": {
-        "focus": "Controlla pronomi, forme di cortesia e grafie come di’, dimmi e dà.",
+        "focus": "Controlla pronomi, forme di cortesia e grafie come di’, dimmi e da’.",
         "example": {
           "sentence": "Dimmi la misura e sii preciso.",
           "explanation": "Dimmi unisce di’ e mi; sii è l’imperativo irregolare di essere."
@@ -1613,7 +1641,7 @@
       "steps": [
         "L’imperativo dà ordini, istruzioni, inviti e consigli a chi ascolta.",
         "Per tu usa canta; per voi cantate; io non ha un imperativo.",
-        "Il divieto rivolto a tu usa non più infinito: non correre."
+        "Il divieto rivolto a tu usa «non» seguito dall’infinito: non correre."
       ],
       "example": {
         "sentence": "Apri il libro, il gatto può aspettare.",
@@ -1659,7 +1687,7 @@
     "sections": [
       {
         "title": "Il punto da cui osservi i fatti",
-        "text": "Il momento in cui parliamo è il primo riferimento: un fatto può essere presente, passato o futuro rispetto a ora. Nei racconti compare anche un secondo riferimento, interno alla storia: quando arrivai, Marta era già uscita. L’uscita precede l’arrivo, ed entrambi precedono il momento in cui la storia viene raccontata. Prima di coniugare, individua questi punti. Un avverbio come ieri aiuta, ma non stabilisce da solo il tempo: ieri studiavo e ieri ho studiato osservano diversamente il medesimo giorno.",
+        "text": "Il momento in cui parliamo è il primo riferimento: un fatto può essere presente, passato o futuro rispetto a ora. Nei racconti compare anche un secondo riferimento, interno alla storia: quando arrivai, Marta era già uscita. L’uscita precede l’arrivo, ed entrambi precedono il momento in cui la storia viene raccontata. Prima di coniugare, individua questi punti. Un avverbio come ieri aiuta, ma non stabilisce da solo il tempo: ieri studiavo e ieri ho studiato osservano diversamente il medesimo giorno.\n\nNel racconto «Quando arrivai, la sarta aveva già preparato il cartamodello», prima avviene la preparazione e poi l’arrivo. Il trapassato colloca il primo fatto rispetto a un riferimento passato; la posizione delle parole non coincide necessariamente con l’ordine degli eventi.",
         "examples": [
           {
             "sentence": "Ora studio; ieri ho studiato; domani studierò.",
@@ -1743,7 +1771,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "Individua il momento presente e il punto di riferimento del racconto."
+          "detail": "Aveva preparato → arrivai: un fatto precedente a un riferimento passato."
         },
         {
           "label": "Costruisci",
@@ -1865,7 +1893,7 @@
     "sections": [
       {
         "title": "Dall’attivo al passivo",
-        "text": "Un verbo transitivo con complemento oggetto può essere trasformato in passivo. Nell’attiva il tecnico controlla la macchina, il tecnico compie l’azione e la macchina è l’oggetto. Nella passiva la macchina è controllata dal tecnico, la macchina diventa soggetto e dal tecnico indica chi compie l’azione. Il significato di base resta lo stesso, ma cambia ciò che mettiamo in evidenza. I verbi intransitivi, come arrivare e dormire, non offrono un complemento oggetto da trasformare in soggetto e normalmente non ammettono questa trasformazione.",
+        "text": "Nella frase attiva «la sarta cuce la gonna», la gonna è complemento oggetto. Nella passiva «la gonna è cucita dalla sarta», la gonna diventa soggetto e dalla sarta indica l’agente. Il fatto descritto resta lo stesso, ma cambia il punto di vista.\n\nLa trasformazione è possibile con costruzioni transitive appropriate. Per confrontare le forme controlla che modo e tempo siano conservati e che il participio concordi con il nuovo soggetto.",
         "examples": [
           {
             "sentence": "Il tecnico controlla la macchina.",
@@ -1911,7 +1939,7 @@
       },
       {
         "title": "Essere e concordanza del participio",
-        "text": "Il passivo si costruisce con essere nel modo e tempo richiesti, seguito dal participio passato del verbo. Il participio concorda in genere e numero con il soggetto: il tavolo è montato, le sedie sono montate. Nei tempi composti si usa la forma composta di essere: è stato montato, erano state montate, sarà stato montato. Il gruppo verbale va letto interamente; è stato riparato è un passato prossimo passivo, non tre azioni diverse. Anche i modi indefiniti ammettono il passivo: essere controllato, essere stato controllato.",
+        "text": "Il passivo si forma spesso con essere e il participio passato del verbo: «è cucita», «è stata cucita». Il participio concorda con il soggetto in genere e numero e l’ausiliare concorda con il soggetto nella persona e nel numero: «la gonna è cucita», «le gonne sono cucite».\n\nNon confondere il tempo del gruppo: «è cucita» è presente; «è stata cucita» è passato prossimo. La tabella mostra il confronto tra forme attive e passive.",
         "examples": [
           {
             "sentence": "Le sedie sono state montate ieri.",
@@ -1925,7 +1953,7 @@
       },
       {
         "title": "Venire, andare e si passivante",
-        "text": "Nei tempi semplici il passivo può essere formato anche con venire e participio: il progetto viene controllato, veniva controllato, verrà controllato, venga controllato. Questa costruzione sottolinea l’azione e aiuta a distinguerla da uno stato: la porta è chiusa può descrivere uno stato; la porta viene chiusa descrive un evento. Venire non sostituisce essere nei tempi composti del passivo: è stato controllato è corretto; è venuto controllato non è il corrispondente passato prossimo passivo. Non cambiare ausiliare mantenendo meccanicamente il resto del gruppo.\n\nAndare con il participio può esprimere necessità nei tempi semplici: il modulo va firmato significa deve essere firmato. Non descrive soltanto un evento futuro. Con i verbi transitivi il si passivante offre un’altra costruzione: si controllano i pezzi equivale a i pezzi vengono controllati. Pezzi è soggetto e richiede il plurale. In si lavora, invece, si è impersonale e non c’è un soggetto che riceve l’azione.",
+        "text": "Nei tempi semplici venire può sostituire essere: «le gonne vengono cucite». Andare + participio può esprimere necessità: «il modello va controllato» significa che deve essere controllato.\n\nIl si passivante compare con un verbo transitivo alla terza persona e concorda con il soggetto: «si vende un abito», «si vendono abiti». Non confonderlo con il si impersonale di «qui si lavora bene».",
         "examples": [
           {
             "sentence": "Il cancello veniva chiuso alle otto.",
@@ -1943,7 +1971,7 @@
       },
       {
         "title": "Agente, causa efficiente e usi del passivo",
-        "text": "Il responsabile dell’azione può essere espresso oppure lasciato implicito: il documento è stato approvato. Nella terminologia scolastica si parla di complemento d’agente per una persona o un animale, di causa efficiente per una forza o causa inanimata: il ramo fu spezzato dal vento. Entrambi sono introdotti normalmente da da. Il passivo è frequente nelle procedure quando interessa il processo più dell’esecutore. Per analizzarlo, conserva il tempo dell’attiva: controllava diventa era controllato, ha controllato diventa è stato controllato. Trasformare cambia la costruzione, non l’ordine degli eventi.",
+        "text": "Il complemento d’agente può indicare chi compie l’azione: «la gonna è cucita dalla sarta». Se l’azione è attribuita a una cosa o a una forza si parla di causa efficiente: «il tessuto è rovinato dalla luce». L’agente può anche rimanere non espresso.\n\nLa forma passiva è utile quando interessa mettere in evidenza ciò che riceve l’azione. Non ogni gruppo introdotto da da è un agente: «esce dall’atelier» indica provenienza.",
         "examples": [
           {
             "sentence": "Il ramo fu spezzato dal vento.",
@@ -1953,31 +1981,27 @@
       }
     ],
     "diagram": {
-      "title": "Il percorso del ragionamento",
+      "title": "La mappa del verbo passivo",
       "steps": [
         {
-          "label": "Riconosci",
-          "detail": "Nel passivo il soggetto riceve l’azione di un verbo transitivo."
+          "label": "Punto di vista",
+          "detail": "L’oggetto dell’attiva può diventare soggetto della passiva."
         },
         {
-          "label": "Costruisci",
-          "detail": "Usa essere nel tempo richiesto e il participio concordato con il soggetto."
+          "label": "Essere",
+          "detail": "Essere + participio: è cucita, è stata cucita."
         },
         {
-          "label": "Confronta",
-          "detail": "Venire forma il passivo nei tempi semplici, non sostituisce essere nei composti."
+          "label": "Accordo",
+          "detail": "Il participio concorda con il soggetto: le gonne sono cucite."
         },
         {
-          "label": "Controlla",
-          "detail": "L’agente o la causa efficiente possono essere espressi con da oppure omessi."
+          "label": "Altre forme",
+          "detail": "Venire nei tempi semplici; andare può esprimere necessità; si può avere valore passivante."
         },
         {
-          "label": "Necessità",
-          "detail": "Andare e participio nei tempi semplici: il modulo va firmato significa deve essere firmato."
-        },
-        {
-          "label": "Si passivante",
-          "detail": "Si controllano i pezzi: il verbo transitivo concorda con pezzi, soggetto. Si lavora è invece impersonale."
+          "label": "Agente",
+          "detail": "Può indicare chi compie l’azione oppure rimanere omesso."
         }
       ]
     },
@@ -2087,7 +2111,7 @@
     "sections": [
       {
         "title": "Il riflessivo proprio",
-        "text": "Nel riflessivo proprio il soggetto compie un’azione che ricade su se stesso: Luca si lava equivale a Luca lava se stesso. Il pronome mi, ti, si, ci, vi, si ha funzione di complemento oggetto e cambia con la persona. Il verbo si coniuga normalmente e il pronome lo accompagna: mi lavo, ti lavi, si lava. Il soggetto può essere espresso o sottinteso. La domanda chi viene lavato? aiuta a riconoscere che esecutore e destinatario dell’azione coincidono.",
+        "text": "Nel riflessivo proprio il soggetto compie un’azione che ricade su se stesso: «Lia si pettina» equivale a «Lia pettina se stessa». La particella è qui complemento oggetto.\n\nLe forme mi, ti, si, ci, vi, si variano con la persona. La tabella mostra la coniugazione di un verbo riflessivo; osserva il rapporto fra soggetto e particella.",
         "examples": [
           {
             "sentence": "Mi lavo prima di uscire.",
@@ -2133,7 +2157,7 @@
       },
       {
         "title": "Riflessivo indiretto e reciproco",
-        "text": "In mi lavo le mani, l’oggetto è le mani e mi significa a me: si parla di riflessivo indiretto o apparente. Nel riflessivo reciproco l’azione passa da una persona all’altra: Anna e Luca si salutano significa che Anna saluta Luca e Luca saluta Anna. Il numero plurale aiuta, ma il contesto resta necessario: i bambini si lavano può indicare che ciascuno lava se stesso oppure che si aiutano a vicenda. Aggiungere se stessi o a vicenda elimina l’ambiguità.",
+        "text": "Nel riflessivo indiretto l’oggetto è espresso separatamente e la particella indica il destinatario: «Lia si allaccia le scarpe» significa «allaccia le scarpe a se stessa». Si è termine; le scarpe è oggetto.\n\nNel reciproco due o più soggetti compiono l’azione l’uno verso l’altro: «Lia e Marta si salutano».",
         "examples": [
           {
             "sentence": "Mi lavo le mani.",
@@ -2147,7 +2171,7 @@
       },
       {
         "title": "Ausiliare e posizione del pronome",
-        "text": "Nei tempi composti le forme riflessive usano essere: mi sono lavato, ci siamo lavate. Il participio concorda con il soggetto. Il pronome precede di solito il verbo finito, ma si unisce all’infinito, al gerundio e all’imperativo affermativo: lavarsi, lavandosi, lavati. Con i servili sono possibili mi devo lavare e devo lavarmi. Nel passato la posizione del pronome influisce sulla scelta dell’ausiliare: mi sono dovuto lavare, ho dovuto lavarmi. Controlla l’intero gruppo prima di analizzarlo.",
+        "text": "I riflessivi formano normalmente i tempi composti con essere: «Lia si è vestita». Nel riflessivo proprio il participio concorda con il soggetto. Nel riflessivo indiretto con oggetto espresso l’accordo può oscillare: «i ragazzi si sono lavati le mani» e «i ragazzi si sono lavate le mani» sono entrambe forme attestate. La particella precede di solito il verbo finito e si unisce a infinito, gerundio o imperativo affermativo: vestirsi, vestendosi, vestiti.\n\nCon un servile sono possibili «si è dovuta alzare» e «ha dovuto alzarsi». Per analizzare la forma considera l’intero gruppo verbale.",
         "examples": [
           {
             "sentence": "Giulia si è preparata; i compagni si sono preparati.",
@@ -2157,7 +2181,7 @@
       },
       {
         "title": "Verbi pronominali e altri si",
-        "text": "Alcuni verbi includono il pronome senza avere un vero significato riflessivo: pentirsi, accorgersi, vergognarsi. In mi accorgo del rumore non significa accorgo me stesso: il pronome appartiene alla forma pronominale del verbo. Anche si mangia bene qui e si vendono libri contengono si, ma non sono riflessivi: il primo è impersonale, il secondo passivante. Per classificare il pronome prova a sostituirlo con se stesso o a vicenda e osserva il significato; la sola presenza di si non basta.",
+        "text": "Non ogni particella si esprime un riflessivo proprio. In «Marta si accorge dell’errore» fa parte del verbo pronominale accorgersi; non significa che Marta accorge se stessa.\n\nIn «qui si lavora bene» il si è impersonale. In «si vendono abiti» ha valore passivo: abiti è soggetto plurale e il verbo concorda con esso.",
         "examples": [
           {
             "sentence": "Mi sono accorto dell’errore.",
@@ -2167,23 +2191,27 @@
       }
     ],
     "diagram": {
-      "title": "Il percorso del ragionamento",
+      "title": "La mappa del verbo riflessivo",
       "steps": [
         {
-          "label": "Riconosci",
-          "detail": "Nel riflessivo proprio il soggetto compie l’azione su se stesso."
+          "label": "Proprio",
+          "detail": "La particella è oggetto: Lia si pettina."
         },
         {
-          "label": "Costruisci",
-          "detail": "Controlla mi, ti, si, ci, vi, si e la persona del verbo."
+          "label": "Indiretto",
+          "detail": "La particella indica il destinatario: Lia si allaccia le scarpe."
         },
         {
-          "label": "Confronta",
-          "detail": "Nei tempi composti usa essere e concorda il participio con il soggetto."
+          "label": "Reciproco",
+          "detail": "Più soggetti compiono l’azione l’uno verso l’altro: si salutano."
         },
         {
-          "label": "Controlla",
-          "detail": "Distingui riflessivo proprio, indiretto, reciproco e verbo pronominale."
+          "label": "Tempi composti",
+          "detail": "Usano normalmente essere; nel riflessivo proprio il participio concorda con il soggetto, mentre nell’indiretto può variare."
+        },
+        {
+          "label": "Altri si",
+          "detail": "Accorgersi è pronominale; si lavora è impersonale; si vendono può essere passivante."
         }
       ]
     },
@@ -2202,7 +2230,7 @@
     "recap": [
       "Nel riflessivo proprio il soggetto compie l’azione su se stesso.",
       "Controlla mi, ti, si, ci, vi, si e la persona del verbo.",
-      "Nei tempi composti usa essere e concorda il participio con il soggetto.",
+      "Nei tempi composti usa normalmente essere; nel riflessivo proprio concorda il participio con il soggetto.",
       "Distingui riflessivo proprio, indiretto, reciproco e verbo pronominale."
     ],
     "review": [
@@ -2212,7 +2240,7 @@
       },
       {
         "question": "Quale ausiliare usano i riflessivi nei tempi composti?",
-        "answer": "Essere, con participio concordato al soggetto."
+        "answer": "Normalmente essere; nel riflessivo proprio il participio concorda con il soggetto."
       },
       {
         "question": "Accorgersi è riflessivo proprio?",
@@ -2228,7 +2256,7 @@
         }
       },
       "consolidamento": {
-        "focus": "Controlla mi, ti, si, ci, vi, si e la persona del verbo. Nei tempi composti usa essere e concorda il participio con il soggetto.",
+        "focus": "Controlla mi, ti, si, ci, vi, si e la persona del verbo. Nei tempi composti usa normalmente essere; nel riflessivo proprio concorda il participio con il soggetto.",
         "example": {
           "sentence": "Mi lavo le mani.",
           "explanation": "Mi equivale ad a me; l’oggetto è le mani."
@@ -2247,7 +2275,7 @@
       "steps": [
         "Nel riflessivo proprio il soggetto compie l’azione su se stesso.",
         "Controlla mi, ti, si, ci, vi, si e la persona del verbo.",
-        "Nei tempi composti usa essere e concorda il participio con il soggetto."
+        "Nei tempi composti usa normalmente essere; nel riflessivo proprio concorda il participio con il soggetto."
       ],
       "example": {
         "sentence": "Mi preparo, ma i capelli non collaborano.",
@@ -2293,7 +2321,7 @@
     "sections": [
       {
         "title": "Il gruppo formato da servile e infinito",
-        "text": "I verbi servili più comuni sono potere, dovere e volere. Quando accompagnano un infinito formano con esso un unico predicato verbale nell’analisi scolastica: posso entrare, devo studiare, voglio imparare. Il servile porta le informazioni di persona, modo e tempo; l’infinito indica l’azione principale. Potere esprime possibilità o permesso, dovere necessità o obbligo, volere intenzione o desiderio. Anche sapere può avere valore servile quando significa essere capaci di fare qualcosa: so nuotare.",
+        "text": "I verbi servili più comuni sono potere, dovere e volere. Quando accompagnano un infinito formano con esso un unico predicato verbale nell’analisi scolastica: posso entrare, devo studiare, voglio imparare. Il servile porta le informazioni di persona, modo e tempo; l’infinito indica l’azione principale. Potere esprime possibilità o permesso, dovere necessità o obbligo, volere intenzione o desiderio. Anche sapere può avere valore servile quando significa essere capaci di fare qualcosa: so nuotare.\n\nIn «devo tagliare il tessuto», devo aggiunge l’idea di necessità all’azione espressa dall’infinito tagliare. In «devo dieci euro», invece, dovere ha significato autonomo. La costruzione concreta aiuta a riconoscerne la funzione.",
         "examples": [
           {
             "sentence": "Posso entrare in aula?",
@@ -2391,7 +2419,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "Potere, dovere e volere accompagnano un infinito con valore servile."
+          "detail": "Servile + infinito → devo tagliare; uso autonomo → devo dieci euro."
         },
         {
           "label": "Costruisci",
@@ -2513,7 +2541,7 @@
     "sections": [
       {
         "title": "Eventi senza soggetto determinato",
-        "text": "I verbi atmosferici, come piovere, nevicare, grandinare e tuonare, sono normalmente impersonali: si usano alla terza persona singolare senza un soggetto espresso o sottinteso da recuperare. Piove non equivale a lui piove e il cielo non va aggiunto come soggetto per completare l’analisi. Anche fa caldo e fa freddo sono espressioni impersonali. Se il verbo è usato in senso figurato può invece avere un soggetto: piovono critiche. Qui critiche è soggetto e il verbo concorda al plurale.",
+        "text": "I verbi atmosferici, come piovere, nevicare, grandinare e tuonare, sono normalmente impersonali: si usano alla terza persona singolare senza un soggetto espresso o sottinteso da recuperare. Piove non equivale a lui piove e il cielo non va aggiunto come soggetto per completare l’analisi. Anche fa caldo e fa freddo sono espressioni impersonali. Se il verbo è usato in senso figurato può invece avere un soggetto: piovono critiche. Qui critiche è soggetto e il verbo concorda al plurale.\n\nIn «oggi piove» non occorre inventare un soggetto personale. In «qui si lavora bene», si presenta l’azione in modo generico; in «si vendono tessuti», tessuti concorda con vendono nella costruzione passivante.",
         "examples": [
           {
             "sentence": "Oggi piove.",
@@ -2597,7 +2625,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "Un uso impersonale non indica un soggetto personale determinato."
+          "detail": "Piove: nessun soggetto personale; si vendono tessuti: costruzione passivante."
         },
         {
           "label": "Costruisci",
@@ -2719,7 +2747,7 @@
     "sections": [
       {
         "title": "Ausiliare al presente e participio",
-        "text": "Il passato prossimo è un tempo composto dell’indicativo: presente di avere o essere più participio passato. Cantare dà ho cantato, dormire ho dormito e partire sono partito. Le forme regolari del participio terminano in -ato, -uto, -ito: parlato, temuto, dormito. Molti participi sono irregolari: fatto, detto, letto, scritto, preso, visto. Per riconoscere il tempo devi leggere il gruppo completo: ho letto è un solo verbo al passato prossimo, mentre ho è da solo presente di avere quando significa possiedo.",
+        "text": "Il passato prossimo si forma con il presente di avere o essere e il participio passato: ho cucito, sono partita. Il gruppo intero indica il tempo verbale; il solo ausiliare non basta. Racconta un fatto passato presentato come compiuto: a volte conta il risultato nel presente, ma il suo uso dipende anche dal contesto e dalle abitudini linguistiche. Può riferirsi anche a eventi lontani.",
         "examples": [
           {
             "sentence": "Ho cantato due brani.",
@@ -2831,7 +2859,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "Forma il passato prossimo con ausiliare al presente e participio passato."
+          "detail": "Presente dell’ausiliare + participio: ho cucito; sono partita."
         },
         {
           "label": "Costruisci",
@@ -2938,7 +2966,7 @@
     "anchor": {
       "sentence": "Ho finito i compiti: il gatto può riprendersi il quaderno.",
       "explanation": "Ho finito è passato prossimo: presente dell’ausiliare avere e participio finito. Il lavoro è presentato come compiuto.",
-      "memory": "Ho più finito: due parole, un solo tempo composto."
+      "memory": "Ho + finito: due parole, un solo tempo composto."
     }
   },
   {
@@ -2953,11 +2981,11 @@
     "sections": [
       {
         "title": "La forma composta",
-        "text": "Il trapassato prossimo si forma con l’imperfetto di avere o essere seguito dal participio passato: avevo cantato, ero partito. L’imperfetto è contenuto nell’ausiliare; il gruppo completo appartiene al trapassato. Il modello di cantare è avevo, avevi, aveva, avevamo, avevate, avevano cantato. Per partire si usa ero, eri, era, eravamo, eravate, erano partito o partiti, con gli accordi richiesti. Il participio conserva le sue eventuali irregolarità: avevo fatto, avevi detto, avevamo scritto. Le due parole esprimono insieme un unico tempo.",
+        "text": "Il trapassato prossimo si forma con l’imperfetto di avere o essere e il participio passato: avevo cucito, ero partita. Colloca un fatto prima di un riferimento già passato, espresso oppure ricavabile dal racconto. In «Quando arrivai, avevo già preparato il cartamodello», prima preparo il cartamodello, poi arrivo.",
         "examples": [
           {
             "sentence": "Avevo cantato prima della premiazione.",
-            "explanation": "Avevo più cantato forma il trapassato prossimo."
+            "explanation": "Avevo + cantato forma il trapassato prossimo."
           },
           {
             "sentence": "Sara era partita prima di noi.",
@@ -3037,7 +3065,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "Il trapassato prossimo indica un fatto precedente a un altro passato."
+          "detail": "Imperfetto dell’ausiliare + participio: avevo preparato, ero partita."
         },
         {
           "label": "Costruisci",
@@ -3090,7 +3118,7 @@
         "focus": "Il trapassato prossimo indica un fatto precedente a un altro passato.",
         "example": {
           "sentence": "Avevo cantato prima della premiazione.",
-          "explanation": "Avevo più cantato forma il trapassato prossimo."
+          "explanation": "Avevo + cantato forma il trapassato prossimo."
         }
       },
       "consolidamento": {
@@ -3124,7 +3152,7 @@
       "rule": "Il trapassato indica un fatto già compiuto prima di un altro passato.",
       "example": {
         "sentence": "Avevo cantato prima della premiazione.",
-        "explanation": "Avevo più cantato forma il trapassato prossimo."
+        "explanation": "Avevo + cantato forma il trapassato prossimo."
       }
     },
     "trackExamples": {
@@ -3159,7 +3187,7 @@
     "sections": [
       {
         "title": "Passato remoto dell’ausiliare e participio",
-        "text": "Il trapassato remoto è un tempo composto: passato remoto di avere o essere più participio passato. Cantare dà ebbi cantato, avesti cantato, ebbe cantato, avemmo cantato, aveste cantato, ebbero cantato. Partire dà fui partito, fosti partito, fu partito, fummo partiti, foste partiti, furono partiti, adattando genere e numero al soggetto. Gli ausiliari sono irregolari al remoto e vanno riconosciuti nel gruppo. Fu non richiede accento. Il participio resta quello del verbo lessicale, anche quando è irregolare: ebbe scritto, ebbero fatto.",
+        "text": "Il trapassato remoto unisce il passato remoto di avere o essere al participio passato: ebbi cucito, fui partita. Si trova soprattutto in testi narrativi e letterari, spesso dopo appena, dopo che o quando, per un fatto compiuto prima di un altro, normalmente al passato remoto: «Appena ebbe finito, uscì». Nel parlato contemporaneo è raro.",
         "examples": [
           {
             "sentence": "Dopo che ebbe cantato, uscì di scena.",
@@ -3243,7 +3271,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "Il trapassato remoto presenta un fatto compiuto prima di un passato remoto."
+          "detail": "Passato remoto dell’ausiliare + participio: ebbe finito, fu partita."
         },
         {
           "label": "Costruisci",
@@ -3365,7 +3393,7 @@
     "sections": [
       {
         "title": "La costruzione del tempo composto",
-        "text": "Il futuro anteriore si forma con il futuro semplice di avere o essere e il participio passato: avrò cantato, sarò partito. La persona si legge nell’ausiliare, mentre il participio esprime l’azione. Il modello cantare usa avrò, avrai, avrà, avremo, avrete, avranno cantato. Con partire si usano sarò, sarai, sarà, saremo, sarete, saranno seguiti dal participio accordato. Le irregolarità dei due elementi rimangono: avrò fatto, avrai scritto, sarà venuto. Controlla gli accenti nelle forme dell’ausiliare avrò, avrà, sarò e sarà.",
+        "text": "Il futuro anteriore si costruisce con il futuro semplice di avere o essere e il participio passato: avrò cucito, sarò partita. Può indicare un fatto che sarà concluso prima di un altro momento futuro: «Quando avrò cucito l’orlo, proverò il capo». Può anche esprimere una supposizione su un fatto già avvenuto: «Non risponde: sarà uscita».",
         "examples": [
           {
             "sentence": "Domani a quest’ora avrò finito.",
@@ -3449,7 +3477,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "Il futuro anteriore presenta un fatto già compiuto rispetto a un riferimento futuro."
+          "detail": "Futuro dell’ausiliare + participio: avrò cucito, sarà uscita."
         },
         {
           "label": "Costruisci",
@@ -3571,7 +3599,7 @@
     "sections": [
       {
         "title": "Presente del congiuntivo e participio",
-        "text": "Il congiuntivo passato è composto dal congiuntivo presente di avere o essere e dal participio passato: abbia cantato, sia partito. Per cantare il paradigma è abbia, abbia, abbia, abbiamo, abbiate, abbiano cantato. Le tre persone singolari condividono la forma, quindi il soggetto e il contesto sono utili per distinguerle. Per partire si usa sia, sia, sia, siamo, siate, siano con il participio accordato. Anche i participi irregolari mantengono la loro forma: abbia scritto, abbia detto, sia venuto. Che può introdurre la frase, ma non appartiene al verbo.",
+        "text": "Il congiuntivo passato è un tempo composto: congiuntivo presente di essere o avere più participio passato. «Che Lia abbia cucito» usa avere; «che Lia sia arrivata» usa essere.\n\nLa tabella confronta le persone dei verbi modello. Considera ausiliare e participio come un unico gruppo verbale.",
         "examples": [
           {
             "sentence": "Credo che Luca abbia cantato ieri.",
@@ -3617,7 +3645,7 @@
       },
       {
         "title": "Anteriorità rispetto al presente",
-        "text": "In penso che abbia studiato, il pensiero appartiene al presente e lo studio è precedente. Il congiuntivo dipende dalla costruzione penso che; il passato esprime il rapporto temporale. Questo tempo compare anche dopo espressioni come temo che, è possibile che, sono contento che e benché. Il contenuto può essere incerto oppure noto: sono contento che tu abbia superato la prova presenta un risultato già conosciuto. Per scegliere il modo considera la reggente o la congiunzione; per scegliere il tempo considera l’ordine dei fatti.",
+        "text": "Dopo una reggente al presente, può presentare un fatto come precedente: «credo che Lia abbia finito». Il completamento è anteriore al momento in cui viene espresso il pensiero.\n\nIl contesto può precisare il tempo: «spero che ieri sia arrivata» distingue l’arrivo passato dalla speranza presente.",
         "examples": [
           {
             "sentence": "Sono contenta che tu abbia superato la prova.",
@@ -3631,7 +3659,7 @@
       },
       {
         "title": "Differenza dal presente e dal trapassato",
-        "text": "Credo che studi descrive uno studio contemporaneo al pensiero presente, oppure abituale. Credo che abbia studiato colloca lo studio prima del pensiero. Se la reggente diventa passata, per l’anteriorità si usa normalmente il congiuntivo trapassato: credevo che avesse studiato. Non basta individuare l’avverbio ieri: devi capire da quale momento il fatto viene osservato. Dopo un’espressione futura il congiuntivo passato può indicare un fatto già completato rispetto a quel riferimento, come sarà importante che abbiate finito entro venerdì.",
+        "text": "Confronta «spero che Lia arrivi» e «spero che Lia sia arrivata»: il primo usa il congiuntivo presente; il secondo presenta l’arrivo come precedente. Il congiuntivo trapassato usa invece l’ausiliare al congiuntivo imperfetto: «fosse arrivata».",
         "examples": [
           {
             "sentence": "Credo che legga ora; credo che abbia letto ieri.",
@@ -3641,7 +3669,7 @@
       },
       {
         "title": "Ausiliari, accordi e forma completa",
-        "text": "La scelta dell’ausiliare segue il verbo: abbia dormito, sia partito, si sia lavato. Con essere il participio concorda con il soggetto: spero che le ragazze siano arrivate. Con avere il soggetto non impone l’accordo: credo che Sara abbia lavorato. Con i pronomi oggetto lo, la, li, le anteposti l’accordo è necessario: penso che le abbia viste. Non confondere abbia cantato con ha cantato: il secondo è indicativo passato prossimo. Entrambi presentano anteriorità rispetto a ora, ma appartengono a costruzioni e modi diversi.",
+        "text": "La scelta dell’ausiliare dipende dal verbo: «abbia cucito», «sia partita». Con essere il participio concorda normalmente con il soggetto: «le modelle siano arrivate». Con i pronomi oggetto lo, la, li e le anteposti si controlla l’accordo: «le abbia cucite».",
         "examples": [
           {
             "sentence": "Credo che le abbia viste; so che le ha viste.",
@@ -3651,23 +3679,27 @@
       }
     ],
     "diagram": {
-      "title": "Il percorso del ragionamento",
+      "title": "La mappa: congiuntivo passato",
       "steps": [
         {
-          "label": "Riconosci",
-          "detail": "Il congiuntivo passato presenta un fatto anteriore rispetto a una reggente presente."
+          "label": "Forma",
+          "detail": "Ausiliare al congiuntivo presente + participio passato."
         },
         {
-          "label": "Costruisci",
-          "detail": "Unisci abbia o sia nelle varie persone al participio passato."
+          "label": "Anteriorità",
+          "detail": "Può indicare un fatto precedente a una reggente al presente."
         },
         {
-          "label": "Confronta",
-          "detail": "Controlla la costruzione che richiede il congiuntivo e l’ordine dei fatti."
+          "label": "Esempi",
+          "detail": "Abbia cucito; sia arrivata."
         },
         {
-          "label": "Controlla",
-          "detail": "Con essere accorda al soggetto; distingui abbia letto da ha letto."
+          "label": "Confronto",
+          "detail": "Arrivi è presente; sia arrivata è passato."
+        },
+        {
+          "label": "Accordo",
+          "detail": "Con essere considera il soggetto; con avere verifica i pronomi oggetto anteposti."
         }
       ]
     },
@@ -3777,7 +3809,7 @@
     "sections": [
       {
         "title": "La struttura del tempo composto",
-        "text": "Il congiuntivo trapassato si forma con il congiuntivo imperfetto di avere o essere seguito dal participio passato: avessi cantato, fossi partito. Cantare presenta avessi, avessi, avesse, avessimo, aveste, avessero cantato. Con essere le forme sono fossi, fossi, fosse, fossimo, foste, fossero e il participio concorda con il soggetto. La prima e la seconda persona singolare coincidono: un soggetto espresso può eliminare il dubbio. I participi irregolari restano tali: avesse fatto, avessero scritto, fosse venuto. L’intero gruppo costituisce un’unica forma verbale composta.",
+        "text": "Il congiuntivo trapassato è un tempo composto: congiuntivo imperfetto di essere o avere più participio passato. «Che Lia avesse cucito» usa avere; «che Lia fosse arrivata» usa essere.\n\nLa tabella mostra le persone. Analizza insieme l’ausiliare e il participio.",
         "examples": [
           {
             "sentence": "Pensavo che tu avessi cantato.",
@@ -3823,7 +3855,7 @@
       },
       {
         "title": "Il passato prima di un altro passato",
-        "text": "Dopo una reggente passata che richiede il congiuntivo, il trapassato presenta un fatto anteriore: speravo che avessi capito. La speranza è passata e la comprensione è collocata prima. Con il congiuntivo imperfetto si esprimerebbe invece una situazione contemporanea o successiva, secondo il significato: speravo che capissi durante la spiegazione. Ricostruisci il rapporto fra gli eventi prima di scegliere il tempo. Nelle subordinate introdotte da benché, come se e altre congiunzioni, la stessa forma mantiene il valore di fatto anteriore rispetto al riferimento.",
+        "text": "Dopo una reggente al passato, può presentare un fatto precedente: «pensavo che Lia fosse già arrivata». L’arrivo è anteriore al momento del pensiero.\n\nVerifica il rapporto temporale nell’intera frase.",
         "examples": [
           {
             "sentence": "Il docente temeva che avessimo perso gli appunti.",
@@ -3837,7 +3869,7 @@
       },
       {
         "title": "L’ipotesi non realizzata nel passato",
-        "text": "Nel periodo ipotetico dell’irrealtà passata si usa il congiuntivo trapassato nella condizione e il condizionale passato nella conseguenza: se avessi studiato, avresti capito. Chi parla considera lo studio non avvenuto e immagina il risultato alternativo. La conseguenza può anche riguardare il presente: se avessi dormito, ora sarei riposato. Il rapporto temporale decide quindi se usare il condizionale passato o presente. Evita il doppio condizionale se avrei studiato, avrei capito: nella condizione introdotta da se serve qui il congiuntivo.",
+        "text": "Nel periodo ipotetico dell’irrealtà nel passato può indicare una condizione non realizzata: «se avessi studiato, avrei capito». Il contesto esprime una possibilità riferita al passato che non si è verificata.\n\nLa conseguenza può essere formulata in modi diversi secondo il significato.",
         "examples": [
           {
             "sentence": "Se avessimo preso l’autobus, saremmo arrivati prima.",
@@ -3847,7 +3879,7 @@
       },
       {
         "title": "Accordi e confronto con forme simili",
-        "text": "L’ausiliare dipende dal verbo: avessi dormito, fossi arrivato, mi fossi preparato. Con essere il participio concorda con il soggetto: pensavo che le allieve fossero uscite. Con avere resta normalmente invariato, salvo accordi con pronomi oggetto anteposti come le avessi incontrate. Distingui avesse letto da aveva letto: il primo è congiuntivo trapassato, il secondo indicativo trapassato prossimo. Entrambi esprimono anteriorità nel passato, ma la costruzione richiede un modo diverso: pensavo che avesse letto, sapevo che aveva letto. L’analisi deve indicare modo e tempo insieme.",
+        "text": "Con essere il participio concorda normalmente con il soggetto: «le modelle fossero arrivate». Con avere controlla i pronomi oggetto anteposti: «le avesse cucite». Non confondere «fosse arrivata» con l’indicativo «era arrivata».",
         "examples": [
           {
             "sentence": "Sapevo che aveva letto; pensavo che avesse letto.",
@@ -3857,23 +3889,27 @@
       }
     ],
     "diagram": {
-      "title": "Il percorso del ragionamento",
+      "title": "La mappa: congiuntivo trapassato",
       "steps": [
         {
-          "label": "Riconosci",
-          "detail": "Il congiuntivo trapassato indica un fatto precedente a un riferimento passato."
+          "label": "Forma",
+          "detail": "Ausiliare al congiuntivo imperfetto + participio passato."
         },
         {
-          "label": "Costruisci",
-          "detail": "Unisci congiuntivo imperfetto dell’ausiliare e participio."
+          "label": "Anteriorità",
+          "detail": "Può indicare un fatto precedente a un riferimento passato."
         },
         {
-          "label": "Confronta",
-          "detail": "Nell’ipotesi passata usa se avessi studiato, avrei capito."
+          "label": "Ipotesi",
+          "detail": "Compare in condizioni non realizzate nel passato: se avessi studiato."
         },
         {
-          "label": "Controlla",
-          "detail": "Distingui avesse letto, congiuntivo, da aveva letto, indicativo."
+          "label": "Confronto",
+          "detail": "Fosse arrivata è congiuntivo; era arrivata è indicativo."
+        },
+        {
+          "label": "Accordo",
+          "detail": "Con essere considera il soggetto; controlla i pronomi oggetto anteposti."
         }
       ]
     },
@@ -3983,7 +4019,7 @@
     "sections": [
       {
         "title": "Condizionale presente e participio",
-        "text": "Il condizionale passato è composto dal condizionale presente di avere o essere e dal participio passato. Cantare dà avrei cantato, avresti cantato, avrebbe cantato, avremmo cantato, avreste cantato, avrebbero cantato. Partire usa sarei, saresti, sarebbe, saremmo, sareste, sarebbero e il participio accordato: Sara sarebbe partita, i ragazzi sarebbero partiti. Il modo e la persona sono espressi dall’ausiliare; il participio mantiene eventuali irregolarità: avrei fatto, avremmo scritto, sarebbe venuto. Leggi il gruppo completo per non attribuire al verbo composto il tempo presente dell’ausiliare.",
+        "text": "Il condizionale passato è un tempo composto: condizionale presente di essere o avere più participio passato. «Avrei cucito» usa avere; «sarei partita» usa essere. La tabella mostra le persone dei verbi modello.",
         "examples": [
           {
             "sentence": "Avrei cantato volentieri.",
@@ -4029,7 +4065,7 @@
       },
       {
         "title": "Conseguenza non realizzata",
-        "text": "Nel periodo ipotetico dell’irrealtà passata il condizionale passato esprime la conseguenza di una condizione non avvenuta: se avessi studiato, avrei capito. Può comparire anche con una condizione implicita: con più tempo avrei finito significa se avessi avuto più tempo. È adatto a desideri, rimpianti e intenzioni rimaste senza risultato: avrei voluto partecipare. Per capire il valore non basta osservare l’ausiliare: cerca il fatto mancato e la condizione, espressa oppure ricavabile dal contesto della conversazione.",
+        "text": "Può esprimere una conseguenza non realizzata nel passato: «se avessi avuto tempo, avrei cucito». La condizione e la conseguenza si interpretano insieme; il contesto chiarisce che cosa non è avvenuto.",
         "examples": [
           {
             "sentence": "Se avessimo prenotato, avremmo trovato posto.",
@@ -4043,7 +4079,7 @@
       },
       {
         "title": "Il futuro visto dal passato",
-        "text": "Il condizionale passato può esprimere posteriorità rispetto a un riferimento passato: ieri Luca disse che sarebbe arrivato oggi. L’arrivo era futuro rispetto al momento in cui Luca parlò. Questo uso non dice, da solo, se il fatto si è poi realizzato: il contesto può aggiungere ed è arrivato oppure ma non è venuto. Nella trasformazione dal discorso diretto al discorso indiretto al passato, verrò diventa spesso sarebbe venuto. Il nome passato riguarda la prospettiva grammaticale e non obbliga l’azione dipendente a precedere la reggente.",
+        "text": "Può indicare un fatto successivo rispetto a un punto di riferimento passato: «Lia disse che sarebbe partita il giorno dopo». La partenza è futura rispetto al momento in cui Lia parlò, anche se il racconto è al passato.",
         "examples": [
           {
             "sentence": "Ieri Anna annunciò che sarebbe partita domani.",
@@ -4053,7 +4089,7 @@
       },
       {
         "title": "Accordi e confronto con il presente",
-        "text": "Gli ausiliari seguono il verbo: avrei dormito, sarei arrivato, mi sarei preparato. Con essere il participio concorda al soggetto; con avere normalmente resta invariato, ma si accorda con lo, la, li, le anteposti: le avrei chiamate. Il condizionale presente esprime una disponibilità o conseguenza attuale: verrei ora se potessi. Il passato può indicare una disponibilità mancata: sarei venuto ieri se avessi potuto. Per scegliere fra le due forme controlla quando avviene la conseguenza. Anche nel linguaggio giornalistico avrebbe dichiarato può segnalare una notizia passata non confermata direttamente.",
+        "text": "La scelta dell’ausiliare dipende dal verbo: «avrei cucito», «sarei partita». Con essere il participio concorda normalmente con il soggetto. Confronta «cucirei» e «avrei cucito»: il primo è semplice, il secondo composto.",
         "examples": [
           {
             "sentence": "Le avrei chiamate ieri, ma non avevo il numero.",
@@ -4063,23 +4099,27 @@
       }
     ],
     "diagram": {
-      "title": "Il percorso del ragionamento",
+      "title": "La mappa: condizionale passato",
       "steps": [
         {
-          "label": "Riconosci",
-          "detail": "Il condizionale passato può esprimere una conseguenza passata non realizzata."
+          "label": "Forma",
+          "detail": "Ausiliare al condizionale presente + participio passato."
         },
         {
-          "label": "Costruisci",
-          "detail": "Unisci condizionale presente dell’ausiliare e participio passato."
+          "label": "Ipotesi passata",
+          "detail": "Può esprimere una conseguenza non realizzata: avrei cucito."
         },
         {
-          "label": "Confronta",
-          "detail": "Esprime anche il futuro nel passato: disse che sarebbe tornato."
+          "label": "Futuro nel passato",
+          "detail": "Disse che sarebbe partita: la partenza è successiva al momento del discorso."
         },
         {
-          "label": "Controlla",
-          "detail": "Controlla il contesto: sarebbe tornato non significa sempre che non tornò."
+          "label": "Ausiliare",
+          "detail": "La scelta dipende dal verbo: avrei cucito, sarei partita."
+        },
+        {
+          "label": "Accordo",
+          "detail": "Con essere il participio concorda normalmente con il soggetto."
         }
       ]
     },
@@ -4189,7 +4229,7 @@
     "sections": [
       {
         "title": "Forma e coniugazione",
-        "text": "L’infinito è un modo indefinito: non esprime direttamente persona e numero. La forma presente è semplice e coincide con quella con cui il verbo è registrato nel dizionario. Le terminazioni -are, -ere e -ire permettono di riconoscere le tre coniugazioni: cantare, temere, dormire. Essere e avere sono irregolari; fare e dire appartengono tradizionalmente alla seconda coniugazione per la loro origine. Non cercare sei persone dell’infinito: la stessa forma può riferirsi a soggetti diversi, che si ricavano dalla frase.",
+        "text": "L’infinito è un modo indefinito: non esprime direttamente persona e numero. La forma presente è semplice e coincide con quella con cui il verbo è registrato nel dizionario. Le terminazioni -are, -ere e -ire permettono di riconoscere le tre coniugazioni: cantare, temere, dormire. Essere e avere sono irregolari; fare e dire appartengono tradizionalmente alla seconda coniugazione per la loro origine. Non cercare sei persone dell’infinito: la stessa forma può riferirsi a soggetti diversi, che si ricavano dalla frase.\n\nIn «voglio cucire», cucire indica l’azione collegata a voglio senza esprimere da solo la persona. In «prometto di cucire domani» la situazione riguarda il futuro: il nome presente della forma non coincide necessariamente con il momento in cui si parla.",
         "examples": [
           {
             "sentence": "Voglio cantare.",
@@ -4241,7 +4281,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "L’infinito presente nomina l’azione senza indicare persona e numero."
+          "detail": "Forma semplice e tempo relativo → prometto di cucire domani."
         },
         {
           "label": "Costruisci",
@@ -4363,7 +4403,7 @@
     "sections": [
       {
         "title": "Due parole, un’unica forma verbale",
-        "text": "L’infinito passato si forma con l’infinito presente di avere o essere più il participio passato: avere cantato, avere letto, essere partito. L’infinito è un modo indefinito: non presenta sei forme personali e il soggetto va ricavato dalla frase. Il participio può però variare quando è richiesta la concordanza: essere partita, essere partiti, essere partite. Sono ammesse anche le forme con caduta della e dell’ausiliare: aver cantato, esser partito. Il presente cantare e il passato avere cantato sono due tempi distinti dello stesso modo.",
+        "text": "L’infinito passato si forma con l’infinito presente di avere o essere più il participio passato: avere cantato, avere letto, essere partito. L’infinito è un modo indefinito: non presenta sei forme personali e il soggetto va ricavato dalla frase. Il participio può però variare quando è richiesta la concordanza: essere partita, essere partiti, essere partite. Sono ammesse anche le forme con caduta della e dell’ausiliare: aver cantato, esser partito. Il presente cantare e il passato avere cantato sono due tempi distinti dello stesso modo.\n\nIn «sono contenta di aver cucito il capo», aver cucito indica un fatto precedente alla soddisfazione. La forma comprende l’infinito dell’ausiliare e il participio: aver cucito è un unico gruppo verbale.",
         "examples": [
           {
             "sentence": "Sono contento di avere cantato.",
@@ -4415,7 +4455,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "L’infinito passato indica un’azione già compiuta rispetto alla reggente."
+          "detail": "Ausiliare all’infinito + participio → aver cucito, essere arrivata."
         },
         {
           "label": "Costruisci",
@@ -4522,7 +4562,7 @@
     "anchor": {
       "sentence": "Sono felice di avere ritrovato la merenda.",
       "explanation": "Avere ritrovato è infinito passato: prima ho trovato la merenda, ora sono felice.",
-      "memory": "Avere più ritrovato: l’azione viene prima."
+      "memory": "Avere + ritrovato: l’azione viene prima."
     }
   },
   {
@@ -4537,7 +4577,7 @@
     "sections": [
       {
         "title": "Come si forma",
-        "text": "Il gerundio è un modo indefinito: non esprime direttamente persona e numero. Il presente è semplice e si forma normalmente con -ando nei verbi in -are e con -endo nei verbi in -ere e -ire: cantando, temendo, dormendo. Le forme sono invariabili e non cambiano secondo il soggetto. Alcuni verbi hanno una radice particolare: fare dà facendo, dire dicendo, bere bevendo; essere dà essendo e avere avendo. I pronomi atoni si uniscono alla forma: guardandolo, lavandosi, preparandoci. Il gerundio passato è invece composto: avendo cantato.",
+        "text": "Il gerundio è un modo indefinito: non esprime direttamente persona e numero. Il presente è semplice e si forma normalmente con -ando nei verbi in -are e con -endo nei verbi in -ere e -ire: cantando, temendo, dormendo. Le forme sono invariabili e non cambiano secondo il soggetto. Alcuni verbi hanno una radice particolare: fare dà facendo, dire dicendo, bere bevendo; essere dà essendo e avere avendo. I pronomi atoni si uniscono alla forma: guardandolo, lavandosi, preparandoci. Il gerundio passato è invece composto: avendo cantato.\n\nIn «Sara controlla il modello confrontando le misure», il gerundio presenta un’azione contemporanea collegata alla reggente. A seconda del contesto può esprimere modo, tempo, causa o un altro rapporto: il significato si ricostruisce nella frase.",
         "examples": [
           {
             "sentence": "Cammino cantando.",
@@ -4589,7 +4629,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "Il gerundio presente è invariabile e collega un’azione alla reggente."
+          "detail": "Forma semplice → confrontando; osserva il rapporto con la reggente."
         },
         {
           "label": "Costruisci",
@@ -4711,7 +4751,7 @@
     "sections": [
       {
         "title": "La forma composta e invariabile",
-        "text": "Il gerundio passato è formato dal gerundio presente di avere o essere e dal participio passato: avendo cantato, essendo partito. Avendo ed essendo restano invariabili, senza distinzione di persona o numero. Con essere può variare il participio secondo il soggetto: essendo arrivata, essendo arrivati, essendo arrivate. I participi irregolari rimangono riconoscibili: avendo fatto, avendo scritto, essendo venuto. Per l’analisi considera insieme ausiliare e participio: avendo finito è gerundio passato, mentre avendo tempo contiene il gerundio presente di avere usato con significato proprio.",
+        "text": "Il gerundio passato è formato dal gerundio presente di avere o essere e dal participio passato: avendo cantato, essendo partito. Avendo ed essendo restano invariabili, senza distinzione di persona o numero. Con essere può variare il participio secondo il soggetto: essendo arrivata, essendo arrivati, essendo arrivate. I participi irregolari rimangono riconoscibili: avendo fatto, avendo scritto, essendo venuto. Per l’analisi considera insieme ausiliare e participio: avendo finito è gerundio passato, mentre avendo tempo contiene il gerundio presente di avere usato con significato proprio.\n\nIn «Avendo controllato le misure, Sara tagliò il tessuto», il controllo precede il taglio. Avendo controllato è formato dal gerundio dell’ausiliare e dal participio; entrambe le azioni sono attribuite a Sara.",
         "examples": [
           {
             "sentence": "Avendo cantato a lungo, Luca era stanco.",
@@ -4749,7 +4789,7 @@
       },
       {
         "title": "Ausiliare, pronomi e confronto con il presente",
-        "text": "L’ausiliare segue il verbo: avendo dormito, essendo partito, essendosi preparato. Con essere il participio concorda con il soggetto. Con avere normalmente resta invariato; con i pronomi oggetto lo, la, li, le anteposti al participio compare l’accordo: avendole viste. I pronomi si uniscono all’ausiliare del gerundio: avendolo letto, essendosi lavata. Il gerundio presente mostra spesso contemporaneità, leggendo imparo; il passato presenta un’azione già conclusa, avendo letto rispondo. Se il rapporto fra i fatti resta poco chiaro, sostituisci il gerundio con dopo che o poiché.",
+        "text": "La scelta dell’ausiliare dipende dal verbo: avendo dormito, essendo partito, essendosi preparato. Con essere il participio concorda con il soggetto. Con avere normalmente resta invariato; con i pronomi oggetto lo, la, li, le anteposti al participio compare l’accordo: avendole viste. I pronomi si uniscono all’ausiliare del gerundio: avendolo letto, essendosi lavata. Il gerundio presente mostra spesso contemporaneità, leggendo imparo; il passato presenta un’azione già conclusa, avendo letto rispondo. Se il rapporto fra i fatti resta poco chiaro, sostituisci il gerundio con dopo che o poiché.",
         "examples": [
           {
             "sentence": "Avendole già viste, riconobbi le compagne.",
@@ -4763,7 +4803,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "Il gerundio passato presenta un’azione precedente a quella della reggente."
+          "detail": "Gerundio dell’ausiliare + participio → avendo controllato."
         },
         {
           "label": "Costruisci",
@@ -4885,7 +4925,7 @@
     "sections": [
       {
         "title": "Una parte dentro un insieme",
-        "text": "Il complemento partitivo esprime un insieme considerato come il tutto da cui si seleziona una parte. In due degli allievi sono assenti, due indica la parte scelta e degli allievi indica il gruppo completo di riferimento. La domanda utile è fra quali persone o cose?, oppure di quale insieme? Il complemento non coincide con la parte selezionata: per l’analisi devi separare due da degli allievi. Il verbo concorda con il nucleo del soggetto, non automaticamente con il nome contenuto nel complemento.",
+        "text": "Il complemento partitivo esprime un insieme considerato come il tutto da cui si seleziona una parte. In due degli allievi sono assenti, due indica la parte scelta e degli allievi indica il gruppo completo di riferimento. La domanda utile è fra quali persone o cose?, oppure di quale insieme? Il complemento non coincide con la parte selezionata: per l’analisi devi separare due da degli allievi. Il verbo concorda con il nucleo del soggetto, non automaticamente con il nome contenuto nel complemento.\n\nNel laboratorio di moda, «tre delle stoffe sono leggere»: tre è la parte scelta, delle stoffe indica l’insieme. La preposizione da sola non basta: in «ho acquistato delle stoffe» delle è un articolo partitivo e il gruppo svolge la funzione di oggetto.",
         "examples": [
           {
             "sentence": "Due degli allievi sono assenti.",
@@ -4937,7 +4977,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "Il partitivo indica l’insieme da cui si sceglie una parte."
+          "detail": "Parte scelta → insieme di riferimento: tre delle stoffe."
         },
         {
           "label": "Costruisci",
@@ -5059,7 +5099,7 @@
     "sections": [
       {
         "title": "La compagnia di persone o animali",
-        "text": "Il complemento di compagnia indica la persona o l’animale insieme a cui si svolge un’azione o ci si trova in una situazione. Risponde alle domande con chi? e insieme a chi? In esco con Amir, con Amir è compagnia; Amir accompagna chi esce. Anche con il cane può esprimere compagnia, perché si tratta di un essere animato che accompagna. Il gruppo è normalmente introdotto da con, insieme a, assieme a oppure in compagnia di. La preposizione va letta insieme al significato del verbo.",
+        "text": "Il complemento di compagnia indica la persona o l’animale insieme a cui si svolge un’azione o ci si trova in una situazione. Risponde alle domande con chi? e insieme a chi? In esco con Amir, con Amir è compagnia; Amir accompagna chi esce. Anche con il cane può esprimere compagnia, perché si tratta di un essere animato che accompagna. Il gruppo è normalmente introdotto da con, insieme a, assieme a oppure in compagnia di. La preposizione va letta insieme al significato del verbo.\n\nPer distinguere le funzioni guarda anche l’azione: in «arrivo con una collega» la collega accompagna chi arriva; in «arrivo con una valigia» la valigia è la cosa portata. In «taglio con le forbici», invece, le forbici sono uno strumento.",
         "examples": [
           {
             "sentence": "Esco con Amir.",
@@ -5111,7 +5151,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "La compagnia indica una persona o un animale che accompagna."
+          "detail": "Con una collega: compagnia; con la valigia: unione; con le forbici per tagliare: mezzo."
         },
         {
           "label": "Costruisci",
@@ -5233,7 +5273,7 @@
     "sections": [
       {
         "title": "Di che cosa è fatto un oggetto",
-        "text": "Il complemento di materia indica la sostanza da cui è costituito un oggetto: una cornice di legno, una statua di marmo, una camicia di lino. Risponde alle domande di che materia? e fatto di che cosa? È introdotto soprattutto da di o in, anche con articolo: una struttura in acciaio, un anello d’oro. La materia può essere espressa in senso figurato, come un cuore di pietra: la costruzione richiama una sostanza per comunicare una caratteristica, senza affermare che il cuore sia realmente di pietra.",
+        "text": "Il complemento di materia indica la sostanza da cui è costituito un oggetto: una cornice di legno, una statua di marmo, una camicia di lino. Risponde alle domande di che materia? e fatto di che cosa? È introdotto soprattutto da di o in, anche con articolo: una struttura in acciaio, un anello d’oro. La materia può essere espressa in senso figurato, come un cuore di pietra: la costruzione richiama una sostanza per comunicare una caratteristica, senza affermare che il cuore sia realmente di pietra.\n\nUna «giacca di lana» indica la sostanza di cui è fatta la giacca; una «giacca di grande eleganza» ne esprime invece una caratteristica. Per decidere, verifica il significato della relazione e non soltanto la presenza di di.",
         "examples": [
           {
             "sentence": "Una cornice di legno.",
@@ -5285,7 +5325,7 @@
       "steps": [
         {
           "label": "Riconosci",
-          "detail": "La materia indica la sostanza di cui è fatto qualcosa."
+          "detail": "Di lana: materia; di grande eleganza: qualità."
         },
         {
           "label": "Costruisci",

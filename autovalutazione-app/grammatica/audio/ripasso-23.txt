@@ -1,0 +1,11 @@
+I complementi di luogo e tempo collocano gli eventi nello spazio e nel tempo, distinguendo posizioni, direzioni, momenti e durate.
+
+Indica dove si trova qualcuno o si svolge un fatto.
+
+Indica una destinazione.
+
+Indicano provenienza e passaggio.
+
+Colloca un fatto in un momento o periodo.
+
+Indica la durata di un fatto.

@@ -35,7 +35,7 @@ const data=[
 ],e:[['Scrivi l’infinito presente di «noi scegliamo».',['scegliere'],'Scegliere è l’infinito del verbo.'],['Scrivi l’infinito presente di «loro finiscono».',['finire'],'Finire è l’infinito del verbo.']],t:[['Seleziona l’infinito.',['Possiamo','aprire','la','finestra','.'],[1],'Aprire è infinito presente.'],['Seleziona l’infinito con pronome unito.',['Voglio','terminarlo','oggi','.'],[1],'Terminarlo unisce terminare e lo.']]},
 {g:'Verbi · infinito passato',c:[
 ['Quale forma è all’infinito passato?','avere scelto',['scegliere','scegliendo'],'Avere scelto unisce infinito dell’ausiliare e participio.'],
-['In «dopo aver finito», il lavoro è…','anteriore al fatto reggente',['necessariamente futuro','sempre contemporaneo'],'L’infinito passato esprime anteriorità.'],
+['In «dopo aver finito», l’azione di finire è…','anteriore al fatto reggente',['necessariamente futuro','sempre contemporaneo'],'L’infinito passato esprime anteriorità.'],
 ['Quale forma usa essere come ausiliare?','essere partiti',['avere letto','avere preso'],'Essere partiti usa l’ausiliare essere.'],
 ['Quale forma concorda con «Anna»?','essere arrivata',['essere arrivato','avere arrivata'],'Con essere il participio concorda con il soggetto.'],
 ['Quale forma è composta?','avere cucito',['cucire','cucendo'],'Avere cucito contiene ausiliare e participio.'],

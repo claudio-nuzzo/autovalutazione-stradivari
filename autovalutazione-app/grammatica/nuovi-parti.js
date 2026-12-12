@@ -25,7 +25,7 @@ const rows = [
 ['Avverbi',2,'In «Forse il corso inizierà presto», quale parola esprime dubbio?','forse',['presto','corso'],'Forse presenta l’inizio come possibile; presto indica tempo.'],
 ['Preposizioni',1,'Quale parola è una preposizione semplice?','con',['che','mentre'],'Con è una preposizione semplice.'],
 ['Preposizioni',2,'Da quali elementi è formata la preposizione articolata «sullo»?','su + lo',['su + il','suo + lo'],'Sullo nasce dall’unione di su e lo.'],
-['Preposizioni',2,'In quale frase «della» è una preposizione articolata?','Il colore della parete è chiaro.',['Ho comprato della vernice.','È rimasta della colla.'],'Della parete specifica di quale parete si parla; nelle altre frasi della ha valore partitivo.'],
+['Preposizioni',2,'In quale frase «della» è una preposizione articolata?','Il colore della parete è chiaro.',['Ho comprato della vernice.','È rimasta della colla.'],'Della parete specifica di quale parete è il colore; nelle altre frasi della ha valore partitivo.'],
 ['Preposizioni',3,'In «Cammino lungo il fiume», «lungo» funziona come…','preposizione impropria',['aggettivo riferito a fiume','verbo'],'Lungo introduce il gruppo nominale il fiume e precisa il percorso.'],
 ['Preposizioni',2,'Quale gruppo contiene una locuzione prepositiva?','davanti alla porta',['la porta davanti','davanti corre'],'Davanti a introduce un complemento; davanti alla porta indica una posizione.'],
 ['Preposizioni',2,'Quale frase usa correttamente la preposizione richiesta dal verbo?','Penso a un nuovo progetto.',['Penso su un nuovo progetto, nel senso di immaginarlo.','Penso da un nuovo progetto.'],'Pensare a qualcosa è la costruzione richiesta quando significa rivolgere il pensiero a qualcosa.'],
