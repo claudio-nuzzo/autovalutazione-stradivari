@@ -155,6 +155,7 @@ assert.equal(teacherQuestions.length,30);
       await page.locator(`[data-module="${i}"]`).click();
       await page.locator(`[data-course-lab="${i}"]`).fill(i === 0 ? 'Ho preparato una scheda.' : `Ho realizzato il laboratorio ${i+1}: selezionato materiali pubblici, prodotto una bozza e controllato la qualità con i criteri indicati.`);
       for(let j=0;j<4;j++)await page.locator(`input[name="course-${i}-${j}"][value="${lessons[i].q[j][2]}"]`).check();
+      if(i === 0) { await page.locator(`[data-course-lab="${i}"]`).fill("   "); await page.locator(`[data-complete-module="${i}"]`).click(); assert.equal(await page.evaluate(()=>StradivariCourse.getResults().modules[0].completed),false); await page.locator(`[data-course-lab="${i}"]`).fill("Ho preparato una scheda."); }
       await page.locator(`[data-complete-module="${i}"]`).click();
     }
     assert.equal(await page.evaluate(()=>StradivariCourse.getResults().completed),true);
@@ -208,7 +209,7 @@ assert.equal(teacherQuestions.length,30);
     const pdf=await loadingTask.promise;
     let text='';for(let i=1;i<=pdf.numPages;i++)text+=(await (await pdf.getPage(i)).getTextContent()).items.map(item=>item.str).join(' ')+'\n';
     await loadingTask.destroy();
-    assert.match(text,/Autoformazione dichiarata/);assert.match(text,/non verificati da un tutor/);assert.match(text,/validazione/);
+    assert.match(text,/Autoformazione dichiarata/);assert.match(text,/non è controllato da un tutor/);assert.match(text,/validazione/);
     assert.doesNotMatch(text,/Soglia:|\/30|superato|insufficiente/);
     await page.locator('#teacherCertificatePdf').click();
     await page.waitForFunction(()=>document.getElementById('teacherCertificatePdf')?.disabled===false);

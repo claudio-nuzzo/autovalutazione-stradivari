@@ -533,7 +533,7 @@
     report.querySelector('h1').textContent = 'Attestazione di partecipazione al corso';
     report.querySelector('.certificate-facts').insertAdjacentHTML('beforeend', '<div><span>Anno scolastico</span><strong>2026/27</strong></div>');
     report.querySelector('.certificate-subtitle').innerHTML = 'Metodo di insegnamento e competenze digitali<br><strong>DigComp 3.0</strong>';
-    report.querySelector('.certificate-copy').innerHTML = 'ha dichiarato di aver svolto il percorso autonomo di autoformazione <strong>Metodo di insegnamento e DigComp 3.0</strong>: riflessione su una lezione e progettazione di un’attività; otto capitoli con attività pratiche; domande di ripasso dopo il corso. Il percorso svolto e gli appunti sono salvati in questo browser.';
+    report.querySelector('.certificate-copy').innerHTML = 'ha dichiarato di aver svolto il percorso autonomo di autoformazione <strong>Metodo di insegnamento e DigComp 3.0</strong>: riflessione su una lezione e progettazione di un’attività; otto capitoli con attività pratiche; domande di ripasso dopo il corso. Il percorso è dichiarato dal docente e non è controllato da un tutor. Gli appunti sono salvati in questo browser.';
     report.querySelector('.certificate-areas p').textContent += ' Progettazione didattica, metacognizione, feedback formativo, inclusione e pratica riflessiva, orientati da DigCompEdu.';
     const button = document.getElementById('teacherCertificatePdf');
     const card = document.querySelector('.teacher-certificate-ready');
@@ -606,7 +606,7 @@
       </article>`;
     if (isTeacher) {
       document.querySelector('#lesson .lesson-cover .kicker').textContent = `Capitolo ${currentModule+1} di ${lessons.length} · ${currentModule<5?21:20} min previsti con laboratorio`;
-      document.querySelector('#lesson .lesson-lab').insertAdjacentHTML('beforeend', `<label class="teach-field">Che cosa hai preparato o provato?<small>Raccontalo con parole tue, senza scrivere nomi o altri dati personali degli alunni.</small><textarea data-course-lab="${currentModule}" maxlength="5000">${escapeHtml(courseLabNotes[currentModule])}</textarea></label>`);
+      document.querySelector('#lesson .lesson-lab').insertAdjacentHTML('beforeend', `<label class="teach-field">Che cosa hai preparato o provato?<small>Scrivi qualche parola per continuare, senza inserire nomi o altri dati personali degli alunni.</small><textarea data-course-lab="${currentModule}" maxlength="5000">${escapeHtml(courseLabNotes[currentModule])}</textarea></label>`);
     }
     if (updateHash) history.replaceState(null, '', `#corso-${currentModule + 1}`);
   }
