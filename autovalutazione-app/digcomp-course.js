@@ -130,7 +130,7 @@
         ['Scegli uno strumento adatto', 'Non scegliere uno strumento solo perché è nuovo. Pensa a che cosa ti serve, a chi lo userà, alla privacy e a quanto costa. A volte carta e penna sono la soluzione migliore.', ['Pensa prima a che cosa ti serve.', 'Controlla chi può accedere ai dati.', 'Valuta anche una soluzione senza tecnologia.']],
         ['Prova e correggi', 'Fai una prova piccola. Guarda che cosa funziona e che cosa no. Correggi il problema e riprova. Annota i passaggi così potrai rifarli o spiegarli a un collega.', ['Prova con un esempio reale.', 'Segna che cosa non funziona.', 'Aggiorna i passaggi dopo la prova.']]
       ],
-      steps: [['Definisci', 'Che cosa ti aspettavi? Che cosa è successo?'], ['Ipotizza', 'Chiediti quale potrebbe essere la causa.'], ['Prova', 'Cambia una cosa e misura.'], ['Documenta', 'Scrivi che cosa ha funzionato e che cosa proverai dopo.']],
+      steps: [['Definisci', 'Che cosa ti aspettavi? Che cosa è successo? Quali limiti devi rispettare?'], ['Ipotizza', 'Chiediti quale potrebbe essere la causa.'], ['Prova', 'Cambia una cosa e misura.'], ['Documenta', 'Scrivi che cosa ha funzionato, quali sono i limiti e che cosa proverai dopo.']],
       studentExample: 'Un file non si apre durante un lavoro di gruppo. Descrivi formato, dispositivo ed errore, prova una modifica alla volta e prepara una soluzione ripetibile.',
       teacherExample: 'Parti da un bisogno didattico. Confronta due opzioni e una soluzione analogica con criteri di efficacia, accessibilità, privacy e sostenibilità.',
       studentActivity: 'Scegli un problema. Scrivi che cosa ti aspettavi, che cosa è successo, che cosa pensi sia la causa e che cosa hai provato. Chiedi a un compagno di ripetere i passaggi.',
