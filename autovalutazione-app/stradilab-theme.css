@@ -122,3 +122,10 @@ footer{padding:25px 0;border-top:1px solid var(--line);background:#efebe4;color:
 .corso-status{padding:5px 10px;border-radius:99px;background:var(--paper);color:var(--muted);font-size:12px;font-weight:700}.corso-status.ok{background:#e7f2e8;color:#2f5333}
 .corso-card.is-soon{border-top-color:var(--gold);opacity:.85}
 .course-base-note{margin:4px 0 14px;padding:12px 16px;border-left:4px solid var(--gold);border-radius:10px;background:#fbf4df;font-size:14px}
+
+/* Le griglie sono uno strumento indipendente dai corsi. */
+.tab.grids-tab { background:#234f79; border-color:#234f79; color:#fff; }
+.tab.grids-tab:hover { background:#193d60; border-color:#193d60; }
+.tab.grids-tab.active { background:#163753; border-color:#163753; color:#fff; box-shadow:0 0 0 3px #a9c8e3; }
+.tab.grids-tab:focus-visible { outline:3px solid #d5a12b; outline-offset:3px; }
+.tab.grids-tab span { font-weight:600; }

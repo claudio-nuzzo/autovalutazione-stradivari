@@ -43,10 +43,9 @@
     const methodTab = document.querySelector('[data-tab="studio"]');
     if (methodTab) methodTab.innerHTML = `<b>01</b>${role === 'docente' ? 'Metodo di insegnamento' : 'Metodo di studio'}`;
     const gridsTab = document.querySelector('[data-tab="ptofo"]');
-    if (gridsTab) gridsTab.innerHTML = '<b>05</b>Griglie di valutazione (PTOF)';
-    document.getElementById('teacherResourcesLabel')?.toggleAttribute('hidden', role !== 'docente');
+    if (gridsTab) gridsTab.innerHTML = 'Griglie di valutazione <span>(PTOF)</span>';
     setText('#tab-ptofo .notice', role === 'docente' ? 'Queste sono le griglie di valutazione (PTOF). Gli allievi possono usarle per autovalutarsi; i docenti possono applicarle nella valutazione e discutere i criteri con la classe. Sono fuori dal corso DigComp e non incidono sull’attestato.' : 'Usa la griglia di valutazione (PTOF) per confrontare il tuo lavoro con i criteri della materia. Il voto apparirà dopo aver completato tutti gli indicatori.');
-    setText('.sidebar-title', role === 'docente' ? 'Corso e strumenti per la classe' : 'I cinque percorsi');
+    setText('.sidebar-title', 'Percorsi');
     document.querySelector('.teacher-tab')?.toggleAttribute('hidden', role !== 'docente');
     if (announce) document.dispatchEvent(new CustomEvent('profilechange', { detail: { role } }));
   }
