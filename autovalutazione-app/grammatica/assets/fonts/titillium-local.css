@@ -1,0 +1,8 @@
+@font-face{font-family:"Titillium Web";src:url("./TitilliumWeb-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Titillium Web";src:url("./TitilliumWeb-SemiBold.ttf") format("truetype");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Titillium Web";src:url("./TitilliumWeb-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Titillium Web";src:url("./TitilliumWeb-Italic.ttf") format("truetype");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Titillium Web";src:url("./TitilliumWeb-Light.ttf") format("truetype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Titillium Web";src:url("./TitilliumWeb-SemiBoldItalic.ttf") format("truetype");font-weight:600;font-style:italic;font-display:swap}
+@font-face{font-family:"Titillium Web";src:url("./TitilliumWeb-BoldItalic.ttf") format("truetype");font-weight:700;font-style:italic;font-display:swap}
+html,body,body *:not(iconify-icon){font-family:"Titillium Web",sans-serif!important}
